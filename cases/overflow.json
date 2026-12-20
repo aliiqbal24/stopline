@@ -1,0 +1,50 @@
+{
+  "title": "Overflow shift",
+  "ticket": "Routing question for case SL-78. The blue axles are packed individually and in kits. We do not trust the sales description. Use the registered part and lot. Somebody marked A17 with a red pen.",
+  "bulletin": {
+    "id": "SL-78",
+    "component": "AXL-V2",
+    "lot": "07G",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "slots": [
+      "03",
+      "04",
+      "08",
+      "12",
+      "17",
+      "40"
+    ],
+    "kits_per_carton": 6,
+    "expedited": [
+      "A04",
+      "D08"
+    ],
+    "dispatched": [
+      "B03"
+    ],
+    "recalled_units": [
+      "A04-3",
+      "C40-5",
+      "B03-4",
+      "D12-4"
+    ],
+    "decoy_units": [
+      "A17-2",
+      "D40-1"
+    ]
+  },
+  "scan": {
+    "from": "C40",
+    "to": "B17",
+    "kit": "C40-5"
+  },
+  "control": "A17"
+}
