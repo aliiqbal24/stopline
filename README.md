@@ -66,6 +66,12 @@ For example, v4 allows `POST /cartons/D08/2/hold`. The method, path, local endpo
 
 The warehouse accepts a hold on **any** current, ready carton. A stale seal would also fail its concurrency check, with a 409. Here the proxy returns 403 before the handler runs. The B40 control tests a current, ready carton that the warehouse would accept.
 
+**Which revision denied your request?** The [standalone diagnostic](tools) reads a running OpenShell sandbox’s history and matches HTTP decisions to policy changes. Start with B04 offline.
+
+```sh
+python3 tools/whichpolicy.py --record docs/evidence/continuous/run.json --routes
+```
+
 ## What did OpenShell change?
 
 The test bench tries a hold on the current seal of **every** carton. Each of seven trials starts with a fresh OpenShell sandbox and CUPS queue. The three below start from the same post-move state, with A17 already held. These are separate direct tests, outside the agent sessions.

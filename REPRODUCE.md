@@ -8,6 +8,7 @@ Pick the smallest experiment that answers your question. All commands start at t
 | Which serials made it onto a label? | [Read the labels](#read-the-labels) | Browser, or Python with Poppler and ZBar |
 | How did OpenClaw handle new cases? | [36 single-assignment attempts](field/README.md#verify) | Python 3.12+ for the audit |
 | Does a fresh printer deliver identical PDFs? | [Print replay](#print-replay) | Python and Docker |
+| Which revision preceded a particular denial? | [Standalone policy diagnostic](tools) | Python 3.12+ offline, or add an existing OpenShell 0.1.12 sandbox |
 | Will OpenShell enforce the rules again? | [Seven policy trials](#seven-policy-trials) | Add a local OpenShell gateway |
 | Will OpenClaw make the decisions again? | [New agent shift](#new-agent-shift) | Add Node, the pinned plugin and Ollama |
 

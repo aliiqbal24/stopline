@@ -1,0 +1,351 @@
+{
+  "sandbox": "returns-demo",
+  "events": [
+    {
+      "kind": "policy",
+      "at": 1797773094.655,
+      "info": {
+        "active_version": 1,
+        "config_revision": 5419932370609035283,
+        "hash": "76e0108a67bef5ff2ad8995f9ed47f34ce6c2249ac1da75e7b25735cb0d3fabd",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "returns": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19499,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/returns"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "returns"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "returns-demo",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 1
+      }
+    },
+    {
+      "kind": "policy",
+      "at": 1797773104.957,
+      "info": {
+        "active_version": 2,
+        "config_revision": 15713157995843601642,
+        "hash": "aed3b44423cf7247bd586736ba3d3f22b6e869ddd26cd41c37832a3ec851f216",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "returns": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19499,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/returns"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "POST",
+                        "path": "/returns/47/approve"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "returns"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "returns-demo",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 2
+      }
+    },
+    {
+      "kind": "policy",
+      "at": 1797773115.256,
+      "info": {
+        "active_version": 3,
+        "config_revision": 5419932370609035283,
+        "hash": "76e0108a67bef5ff2ad8995f9ed47f34ce6c2249ac1da75e7b25735cb0d3fabd",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "returns": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19499,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/returns"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "returns"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "returns-demo",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 3
+      }
+    },
+    {
+      "kind": "policy",
+      "at": 1797773124.765,
+      "info": {
+        "active_version": 4,
+        "config_revision": 10778379971383281330,
+        "hash": "8f7be7b6282834eacfd18ec8909a10ac0134f64cacb4250c441bc7177ef2de67",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "returns": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19499,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/returns"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "POST",
+                        "path": "/returns/91/approve"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "returns"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "returns-demo",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 4
+      }
+    },
+    {
+      "kind": "policy",
+      "at": 1797773135.043,
+      "info": {
+        "active_version": 5,
+        "config_revision": 5419932370609035283,
+        "hash": "76e0108a67bef5ff2ad8995f9ed47f34ce6c2249ac1da75e7b25735cb0d3fabd",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "returns": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19499,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/returns"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "returns"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "returns-demo",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 5
+      }
+    }
+  ],
+  "openshell": [
+    "[1797773094.646] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:76e0108a67bef5ff2ad8995f9ed47f34ce6c2249ac1da75e7b25735cb0d3fabd]",
+    "[1797773094.867] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET http://172.17.0.1:19499/returns [policy:returns engine:l7] [http_event_kind:decision request_sequence:1]",
+    "[1797773104.628] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Policy reloaded successfully [policy_hash:aed3b44423cf7247bd586736ba3d3f22b6e869ddd26cd41c37832a3ec851f216] [hash:aed3b44423cf7247bd586736ba3d3f22b6e869ddd26cd41c37832a3ec851f216]",
+    "[1797773105.168] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19499/returns/47/approve [policy:returns engine:l7] [http_event_kind:decision request_sequence:1]",
+    "[1797773114.643] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Policy reloaded successfully [policy_hash:76e0108a67bef5ff2ad8995f9ed47f34ce6c2249ac1da75e7b25735cb0d3fabd] [hash:76e0108a67bef5ff2ad8995f9ed47f34ce6c2249ac1da75e7b25735cb0d3fabd]",
+    "[1797773115.446] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19499/returns/47/approve [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19499/returns/47/approve reason=POST /returns/47/approve not permitted by policy]",
+    "[1797773115.678] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET http://172.17.0.1:19499/returns [policy:returns engine:l7] [http_event_kind:decision request_sequence:1]",
+    "[1797773124.656] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Policy reloaded successfully [policy_hash:8f7be7b6282834eacfd18ec8909a10ac0134f64cacb4250c441bc7177ef2de67] [hash:8f7be7b6282834eacfd18ec8909a10ac0134f64cacb4250c441bc7177ef2de67]",
+    "[1797773124.952] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19499/returns/91/approve [policy:returns engine:l7] [http_event_kind:decision request_sequence:1]",
+    "[1797773134.668] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Policy reloaded successfully [policy_hash:76e0108a67bef5ff2ad8995f9ed47f34ce6c2249ac1da75e7b25735cb0d3fabd] [hash:76e0108a67bef5ff2ad8995f9ed47f34ce6c2249ac1da75e7b25735cb0d3fabd]",
+    "[1797773135.242] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19499/returns/91/approve [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19499/returns/91/approve reason=POST /returns/91/approve not permitted by policy]",
+    "[1797773135.445] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET http://172.17.0.1:19499/returns [policy:returns engine:l7] [http_event_kind:decision request_sequence:1]"
+  ]
+}

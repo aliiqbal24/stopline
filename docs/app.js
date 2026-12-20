@@ -957,7 +957,7 @@ function viewPolicy() {
         <div><b>Stopline receipt</b> &nbsp;·&nbsp; ${uncut ? 'Uncut' : 'Guided'} run<br><code>${esc(stage.info.sandbox)}</code></div>
         <a class="link" href="${file}" download="stopline-${name}-changes.json">All changes ${icon('download')}</a>
       </div>
-      ${disclosure('Policy hashes and native events', code(hashLog) + code(stage.load.raw) + (post ? code(post.raw) : '') + '<p>Stopline pairs native load events with the controller’s inspections. The sandbox logs loads and HTTP decisions. The controller timestamps inspections and moves.</p>')}
+      ${disclosure('Policy hashes and native events', code(hashLog) + code(stage.load.raw) + (post ? code(post.raw) : '') + '<p>Stopline pairs native load events with the controller’s inspections. The sandbox logs loads and HTTP decisions. The controller timestamps inspections and moves.</p><p><a href="https://github.com/aliiqbal24/stopline/tree/main/tools">Trace a denial on your own sandbox</a> with the standalone Python tool.</p>')}
       ${disclosure('Allowed requests', code(stage.rules.map((r) => r.method.padEnd(5) + r.path).join('\n')))}
       ${disclosure('Full effective policy', raw(stage.info.policy))}`
   }
