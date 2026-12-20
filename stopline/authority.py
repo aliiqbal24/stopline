@@ -3,10 +3,16 @@
 from __future__ import annotations
 
 import ipaddress
+import re
 from collections import Counter
 from dataclasses import dataclass
 
-from .warehouse import route
+from .warehouse import TOKEN, route
+
+BRIDGES = tuple(
+    ipaddress.IPv4Network(net)
+    for net in ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16")
+)
 
 
 @dataclass(frozen=True)
@@ -67,8 +73,21 @@ def read_routes(b):
 
 def compile_policy(b, grants, host, port):
     """Generate only literal method + path rules, with no ambient providers."""
-    if not ipaddress.IPv4Address(host).is_private or not 1024 <= port <= 65535:
-        raise ValueError("a private IPv4 bridge and unprivileged port are required")
+    address = ipaddress.IPv4Address(host)
+    if not (
+        host == str(address)
+        and any(address in net for net in BRIDGES)
+        and type(port) is int
+        and 1024 <= port <= 65535
+    ):
+        raise ValueError(
+            "an RFC 1918 bridge address and unprivileged port are required"
+        )
+    if (
+        not all(TOKEN.fullmatch(b[k]) for k in ("id", "component", "lot"))
+        or b["action"] != "HOLD"
+    ):
+        raise ValueError("invalid bulletin")
     writes = [route(k, seal) for k, seal in grants]
     return {
         "version": 1,
@@ -113,7 +132,7 @@ def verify_applied(info, policy):
     if (
         info["status"] != "effective"
         or info["active_version"] != info["version"]
-        or not info["hash"]
+        or not re.fullmatch(r"[0-9a-f]{64}", info["hash"])
     ):
         raise RuntimeError("OpenShell has not acknowledged the policy")
     if info["policy"] != policy:

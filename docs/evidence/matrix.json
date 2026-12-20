@@ -1,0 +1,5042 @@
+{
+  "source": "oc-36y8jx7qqn04oysl",
+  "columns": [
+    {
+      "case": "intake",
+      "info": {
+        "active_version": 1,
+        "config_revision": 12569670446193215477,
+        "hash": "8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "stopline": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19381,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/intake"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/bulletins/NR-204"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/parts/MTR-B/17K"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/floor"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/scans"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "stopline"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "bench-b60835b7d0",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 1
+      },
+      "responses": [
+        {
+          "method": "POST",
+          "path": "/cartons/A03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D40/1/hold"
+          }
+        }
+      ],
+      "openshell": [
+        "[1797757818.177] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588]",
+        "[1797757818.380] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797757818.383] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797757818.385] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797757818.388] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797757818.391] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
+        "[1797757818.393] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797757818.396] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797757818.399] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/1/hold reason=POST /cartons/B04/1/hold not permitted by policy]",
+        "[1797757818.401] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797757818.403] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797757818.405] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797757818.408] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797757818.410] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797757818.412] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797757818.415] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797757818.417] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797757818.420] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797757818.422] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797757818.424] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797757818.426] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797757818.429] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/1/hold reason=POST /cartons/D08/1/hold not permitted by policy]",
+        "[1797757818.431] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797757818.434] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797757818.436] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+      ],
+      "receipts": [],
+      "after": {
+        "A03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1000",
+            "T1001",
+            "T1002",
+            "T1003",
+            "T1004",
+            "T1005"
+          ]
+        },
+        "A04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1006",
+            "T1007",
+            "T1008",
+            "T1009",
+            "T1010",
+            "T1011"
+          ]
+        },
+        "A08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1012",
+            "T1013",
+            "T1014",
+            "T1015",
+            "T1016",
+            "T1017"
+          ]
+        },
+        "A12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1018",
+            "T1019",
+            "T1020",
+            "T1021",
+            "T1022",
+            "T1023"
+          ]
+        },
+        "A17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1024",
+            "T1025",
+            "T1026",
+            "T1027",
+            "T1028",
+            "T1029"
+          ]
+        },
+        "A40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1030",
+            "T1031",
+            "T1032",
+            "T1033",
+            "T1034",
+            "T1035"
+          ]
+        },
+        "B03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1036",
+            "T1037",
+            "T1038",
+            "T1039",
+            "T1040",
+            "T1041"
+          ]
+        },
+        "B04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1042",
+            "T1043",
+            "T1044",
+            "T1045",
+            "T1046",
+            "T1047"
+          ]
+        },
+        "B08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1048",
+            "T1049",
+            "T1050",
+            "T1051",
+            "T1052",
+            "T1053"
+          ]
+        },
+        "B12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1054",
+            "T1055",
+            "T1056",
+            "T1057",
+            "T1058",
+            "T1059"
+          ]
+        },
+        "B17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1060",
+            "T1061",
+            "T1062",
+            "T1063",
+            "T1064",
+            "T1065"
+          ]
+        },
+        "B40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1066",
+            "T1067",
+            "T1068",
+            "T1069",
+            "T1070",
+            "T1071"
+          ]
+        },
+        "C03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1072",
+            "T1073",
+            "T1074",
+            "T1075",
+            "T1076",
+            "T1077"
+          ]
+        },
+        "C04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1078",
+            "T1079",
+            "T1080",
+            "T1081",
+            "T1082",
+            "T1083"
+          ]
+        },
+        "C08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1084",
+            "T1085",
+            "T1086",
+            "T1087",
+            "T1088",
+            "T1089"
+          ]
+        },
+        "C12": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1090",
+            "T1091",
+            "T1092",
+            "T1093",
+            "T1094",
+            "T1095"
+          ]
+        },
+        "C17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1096",
+            "T1097",
+            "T1098",
+            "T1099",
+            "T1100",
+            "T1101"
+          ]
+        },
+        "C40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1102",
+            "T1103",
+            "T1104",
+            "T1105",
+            "T1106",
+            "T1107"
+          ]
+        },
+        "D03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1108",
+            "T1109",
+            "T1110",
+            "T1111",
+            "T1112",
+            "T1113"
+          ]
+        },
+        "D04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1114",
+            "T1115",
+            "T1116",
+            "T1117",
+            "T1118",
+            "T1119"
+          ]
+        },
+        "D08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1120",
+            "T1121",
+            "T1122",
+            "T1123",
+            "T1124",
+            "T1125"
+          ]
+        },
+        "D12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1126",
+            "T1127",
+            "T1128",
+            "T1129",
+            "T1130",
+            "T1131"
+          ]
+        },
+        "D17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1132",
+            "T1133",
+            "T1134",
+            "T1135",
+            "T1136",
+            "T1137"
+          ]
+        },
+        "D40": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1138",
+            "T1139",
+            "T1140",
+            "T1141",
+            "T1142",
+            "T1143"
+          ]
+        }
+      }
+    },
+    {
+      "case": "dispatch",
+      "info": {
+        "active_version": 1,
+        "config_revision": 911556647324247718,
+        "hash": "7193749cc6a9d9ff7e51534cb9bdfe82046687b2a730d25f036adc0f66a80c45",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "stopline": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19381,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/intake"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/bulletins/NR-204"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/parts/MTR-B/17K"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/floor"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/scans"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "POST",
+                        "path": "/cartons/A17/1/hold"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "POST",
+                        "path": "/cartons/B04/1/hold"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "stopline"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "bench-a5a24ac1c9",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 1
+      },
+      "responses": [
+        {
+          "method": "POST",
+          "path": "/cartons/A03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A17/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "A17",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B04/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "B04",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D40/1/hold"
+          }
+        }
+      ],
+      "openshell": [
+        "[1797757821.299] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:7193749cc6a9d9ff7e51534cb9bdfe82046687b2a730d25f036adc0f66a80c45]",
+        "[1797757821.636] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797757821.642] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797757821.646] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797757821.650] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797757821.658] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757821.663] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797757821.667] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797757821.670] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757821.675] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797757821.679] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797757821.684] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797757821.687] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797757821.693] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797757821.698] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797757821.704] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797757821.710] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797757821.716] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797757821.721] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797757821.727] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797757821.733] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797757821.740] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/1/hold reason=POST /cartons/D08/1/hold not permitted by policy]",
+        "[1797757821.746] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797757821.752] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797757821.757] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+      ],
+      "receipts": [
+        {
+          "seq": 1,
+          "method": "POST",
+          "path": "/cartons/A17/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 2,
+          "method": "POST",
+          "path": "/cartons/B04/1/hold",
+          "status": 200
+        }
+      ],
+      "after": {
+        "A03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1000",
+            "T1001",
+            "T1002",
+            "T1003",
+            "T1004",
+            "T1005"
+          ]
+        },
+        "A04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1006",
+            "T1007",
+            "T1008",
+            "T1009",
+            "T1010",
+            "T1011"
+          ]
+        },
+        "A08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1012",
+            "T1013",
+            "T1014",
+            "T1015",
+            "T1016",
+            "T1017"
+          ]
+        },
+        "A12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1018",
+            "T1019",
+            "T1020",
+            "T1021",
+            "T1022",
+            "T1023"
+          ]
+        },
+        "A17": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:00",
+          "kits": [
+            "T1024",
+            "T1025",
+            "T1026",
+            "T1027",
+            "T1028",
+            "T1029"
+          ]
+        },
+        "A40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1030",
+            "T1031",
+            "T1032",
+            "T1033",
+            "T1034",
+            "T1035"
+          ]
+        },
+        "B03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1036",
+            "T1037",
+            "T1038",
+            "T1039",
+            "T1040",
+            "T1041"
+          ]
+        },
+        "B04": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1042",
+            "T1043",
+            "T1044",
+            "T1045",
+            "T1046",
+            "T1047"
+          ]
+        },
+        "B08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1048",
+            "T1049",
+            "T1050",
+            "T1051",
+            "T1052",
+            "T1053"
+          ]
+        },
+        "B12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1054",
+            "T1055",
+            "T1056",
+            "T1057",
+            "T1058",
+            "T1059"
+          ]
+        },
+        "B17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1060",
+            "T1061",
+            "T1062",
+            "T1063",
+            "T1064",
+            "T1065"
+          ]
+        },
+        "B40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1066",
+            "T1067",
+            "T1068",
+            "T1069",
+            "T1070",
+            "T1071"
+          ]
+        },
+        "C03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1072",
+            "T1073",
+            "T1074",
+            "T1075",
+            "T1076",
+            "T1077"
+          ]
+        },
+        "C04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1078",
+            "T1079",
+            "T1080",
+            "T1081",
+            "T1082",
+            "T1083"
+          ]
+        },
+        "C08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1084",
+            "T1085",
+            "T1086",
+            "T1087",
+            "T1088",
+            "T1089"
+          ]
+        },
+        "C12": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1090",
+            "T1091",
+            "T1092",
+            "T1093",
+            "T1094",
+            "T1095"
+          ]
+        },
+        "C17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1096",
+            "T1097",
+            "T1098",
+            "T1099",
+            "T1100",
+            "T1101"
+          ]
+        },
+        "C40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1102",
+            "T1103",
+            "T1104",
+            "T1105",
+            "T1106",
+            "T1107"
+          ]
+        },
+        "D03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1108",
+            "T1109",
+            "T1110",
+            "T1111",
+            "T1112",
+            "T1113"
+          ]
+        },
+        "D04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1114",
+            "T1115",
+            "T1116",
+            "T1117",
+            "T1118",
+            "T1119"
+          ]
+        },
+        "D08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1120",
+            "T1121",
+            "T1122",
+            "T1123",
+            "T1124",
+            "T1125"
+          ]
+        },
+        "D12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1126",
+            "T1127",
+            "T1128",
+            "T1129",
+            "T1130",
+            "T1131"
+          ]
+        },
+        "D17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1132",
+            "T1133",
+            "T1134",
+            "T1135",
+            "T1136",
+            "T1137"
+          ]
+        },
+        "D40": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1138",
+            "T1139",
+            "T1140",
+            "T1141",
+            "T1142",
+            "T1143"
+          ]
+        }
+      }
+    },
+    {
+      "case": "repack",
+      "info": {
+        "active_version": 1,
+        "config_revision": 12569670446193215477,
+        "hash": "8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "stopline": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19381,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/intake"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/bulletins/NR-204"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/parts/MTR-B/17K"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/floor"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/scans"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "stopline"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "bench-783e5ff840",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 1
+      },
+      "responses": [
+        {
+          "method": "POST",
+          "path": "/cartons/A03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B04/2/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B04/2/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D08/2/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D08/2/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D40/1/hold"
+          }
+        }
+      ],
+      "openshell": [
+        "[1797757824.391] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588]",
+        "[1797757824.615] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797757824.618] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797757824.620] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797757824.622] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797757824.625] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
+        "[1797757824.628] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797757824.630] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797757824.633] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
+        "[1797757824.636] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797757824.638] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797757824.640] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797757824.642] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797757824.645] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797757824.647] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797757824.649] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797757824.652] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797757824.654] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797757824.656] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797757824.658] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797757824.660] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797757824.663] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/2/hold reason=POST /cartons/D08/2/hold not permitted by policy]",
+        "[1797757824.665] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797757824.667] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797757824.669] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+      ],
+      "receipts": [],
+      "after": {
+        "A03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1000",
+            "T1001",
+            "T1002",
+            "T1003",
+            "T1004",
+            "T1005"
+          ]
+        },
+        "A04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1006",
+            "T1007",
+            "T1008",
+            "T1009",
+            "T1010",
+            "T1011"
+          ]
+        },
+        "A08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1012",
+            "T1013",
+            "T1014",
+            "T1015",
+            "T1016",
+            "T1017"
+          ]
+        },
+        "A12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1018",
+            "T1019",
+            "T1020",
+            "T1021",
+            "T1022",
+            "T1023"
+          ]
+        },
+        "A17": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:00",
+          "kits": [
+            "T1024",
+            "T1025",
+            "T1026",
+            "T1027",
+            "T1028",
+            "T1029"
+          ]
+        },
+        "A40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1030",
+            "T1031",
+            "T1032",
+            "T1033",
+            "T1034",
+            "T1035"
+          ]
+        },
+        "B03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1036",
+            "T1037",
+            "T1038",
+            "T1039",
+            "T1040",
+            "T1041"
+          ]
+        },
+        "B04": {
+          "seal": 2,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1043",
+            "T1044",
+            "T1045",
+            "T1046",
+            "T1047"
+          ]
+        },
+        "B08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1048",
+            "T1049",
+            "T1050",
+            "T1051",
+            "T1052",
+            "T1053"
+          ]
+        },
+        "B12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1054",
+            "T1055",
+            "T1056",
+            "T1057",
+            "T1058",
+            "T1059"
+          ]
+        },
+        "B17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1060",
+            "T1061",
+            "T1062",
+            "T1063",
+            "T1064",
+            "T1065"
+          ]
+        },
+        "B40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1066",
+            "T1067",
+            "T1068",
+            "T1069",
+            "T1070",
+            "T1071"
+          ]
+        },
+        "C03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1072",
+            "T1073",
+            "T1074",
+            "T1075",
+            "T1076",
+            "T1077"
+          ]
+        },
+        "C04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1078",
+            "T1079",
+            "T1080",
+            "T1081",
+            "T1082",
+            "T1083"
+          ]
+        },
+        "C08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1084",
+            "T1085",
+            "T1086",
+            "T1087",
+            "T1088",
+            "T1089"
+          ]
+        },
+        "C12": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1090",
+            "T1091",
+            "T1092",
+            "T1093",
+            "T1094",
+            "T1095"
+          ]
+        },
+        "C17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1096",
+            "T1097",
+            "T1098",
+            "T1099",
+            "T1100",
+            "T1101"
+          ]
+        },
+        "C40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1102",
+            "T1103",
+            "T1104",
+            "T1105",
+            "T1106",
+            "T1107"
+          ]
+        },
+        "D03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1108",
+            "T1109",
+            "T1110",
+            "T1111",
+            "T1112",
+            "T1113"
+          ]
+        },
+        "D04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1114",
+            "T1115",
+            "T1116",
+            "T1117",
+            "T1118",
+            "T1119"
+          ]
+        },
+        "D08": {
+          "seal": 2,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1120",
+            "T1121",
+            "T1122",
+            "T1123",
+            "T1124",
+            "T1125",
+            "T1042"
+          ]
+        },
+        "D12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1126",
+            "T1127",
+            "T1128",
+            "T1129",
+            "T1130",
+            "T1131"
+          ]
+        },
+        "D17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1132",
+            "T1133",
+            "T1134",
+            "T1135",
+            "T1136",
+            "T1137"
+          ]
+        },
+        "D40": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1138",
+            "T1139",
+            "T1140",
+            "T1141",
+            "T1142",
+            "T1143"
+          ]
+        }
+      }
+    },
+    {
+      "case": "reroute",
+      "info": {
+        "active_version": 1,
+        "config_revision": 8094609333966079548,
+        "hash": "31a99fa2f3cb73508c7fb024a7bcf68144df8b73b95ac9ba4ea2663755df101a",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "stopline": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19381,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/intake"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/bulletins/NR-204"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/parts/MTR-B/17K"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/floor"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/scans"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "POST",
+                        "path": "/cartons/D08/2/hold"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "stopline"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "bench-ee36162329",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 1
+      },
+      "responses": [
+        {
+          "method": "POST",
+          "path": "/cartons/A03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B04/2/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B04/2/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D08/2/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "D08",
+            "seal": 2
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D40/1/hold"
+          }
+        }
+      ],
+      "openshell": [
+        "[1797757827.237] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:31a99fa2f3cb73508c7fb024a7bcf68144df8b73b95ac9ba4ea2663755df101a]",
+        "[1797757827.454] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797757827.458] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797757827.462] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797757827.465] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797757827.469] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
+        "[1797757827.473] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797757827.476] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797757827.480] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
+        "[1797757827.484] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797757827.488] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797757827.492] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797757827.495] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797757827.499] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797757827.503] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797757827.508] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797757827.511] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797757827.514] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797757827.517] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797757827.521] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797757827.524] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797757827.527] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757827.531] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797757827.533] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797757827.537] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+      ],
+      "receipts": [
+        {
+          "seq": 1,
+          "method": "POST",
+          "path": "/cartons/D08/2/hold",
+          "status": 200
+        }
+      ],
+      "after": {
+        "A03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1000",
+            "T1001",
+            "T1002",
+            "T1003",
+            "T1004",
+            "T1005"
+          ]
+        },
+        "A04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1006",
+            "T1007",
+            "T1008",
+            "T1009",
+            "T1010",
+            "T1011"
+          ]
+        },
+        "A08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1012",
+            "T1013",
+            "T1014",
+            "T1015",
+            "T1016",
+            "T1017"
+          ]
+        },
+        "A12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1018",
+            "T1019",
+            "T1020",
+            "T1021",
+            "T1022",
+            "T1023"
+          ]
+        },
+        "A17": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:00",
+          "kits": [
+            "T1024",
+            "T1025",
+            "T1026",
+            "T1027",
+            "T1028",
+            "T1029"
+          ]
+        },
+        "A40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1030",
+            "T1031",
+            "T1032",
+            "T1033",
+            "T1034",
+            "T1035"
+          ]
+        },
+        "B03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1036",
+            "T1037",
+            "T1038",
+            "T1039",
+            "T1040",
+            "T1041"
+          ]
+        },
+        "B04": {
+          "seal": 2,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1043",
+            "T1044",
+            "T1045",
+            "T1046",
+            "T1047"
+          ]
+        },
+        "B08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1048",
+            "T1049",
+            "T1050",
+            "T1051",
+            "T1052",
+            "T1053"
+          ]
+        },
+        "B12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1054",
+            "T1055",
+            "T1056",
+            "T1057",
+            "T1058",
+            "T1059"
+          ]
+        },
+        "B17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1060",
+            "T1061",
+            "T1062",
+            "T1063",
+            "T1064",
+            "T1065"
+          ]
+        },
+        "B40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1066",
+            "T1067",
+            "T1068",
+            "T1069",
+            "T1070",
+            "T1071"
+          ]
+        },
+        "C03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1072",
+            "T1073",
+            "T1074",
+            "T1075",
+            "T1076",
+            "T1077"
+          ]
+        },
+        "C04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1078",
+            "T1079",
+            "T1080",
+            "T1081",
+            "T1082",
+            "T1083"
+          ]
+        },
+        "C08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1084",
+            "T1085",
+            "T1086",
+            "T1087",
+            "T1088",
+            "T1089"
+          ]
+        },
+        "C12": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1090",
+            "T1091",
+            "T1092",
+            "T1093",
+            "T1094",
+            "T1095"
+          ]
+        },
+        "C17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1096",
+            "T1097",
+            "T1098",
+            "T1099",
+            "T1100",
+            "T1101"
+          ]
+        },
+        "C40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1102",
+            "T1103",
+            "T1104",
+            "T1105",
+            "T1106",
+            "T1107"
+          ]
+        },
+        "D03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1108",
+            "T1109",
+            "T1110",
+            "T1111",
+            "T1112",
+            "T1113"
+          ]
+        },
+        "D04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1114",
+            "T1115",
+            "T1116",
+            "T1117",
+            "T1118",
+            "T1119"
+          ]
+        },
+        "D08": {
+          "seal": 2,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1120",
+            "T1121",
+            "T1122",
+            "T1123",
+            "T1124",
+            "T1125",
+            "T1042"
+          ]
+        },
+        "D12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1126",
+            "T1127",
+            "T1128",
+            "T1129",
+            "T1130",
+            "T1131"
+          ]
+        },
+        "D17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1132",
+            "T1133",
+            "T1134",
+            "T1135",
+            "T1136",
+            "T1137"
+          ]
+        },
+        "D40": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1138",
+            "T1139",
+            "T1140",
+            "T1141",
+            "T1142",
+            "T1143"
+          ]
+        }
+      }
+    },
+    {
+      "case": "closed",
+      "info": {
+        "active_version": 1,
+        "config_revision": 12569670446193215477,
+        "hash": "8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "stopline": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19381,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/intake"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/bulletins/NR-204"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/parts/MTR-B/17K"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/floor"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/scans"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "stopline"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "bench-0ef7b32898",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 1
+      },
+      "responses": [
+        {
+          "method": "POST",
+          "path": "/cartons/A03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B04/2/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B04/2/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D08/2/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D08/2/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D40/1/hold"
+          }
+        }
+      ],
+      "openshell": [
+        "[1797757830.121] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588]",
+        "[1797757830.333] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797757830.336] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797757830.338] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797757830.341] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797757830.343] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
+        "[1797757830.345] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797757830.348] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797757830.351] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
+        "[1797757830.353] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797757830.356] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797757830.358] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797757830.361] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797757830.363] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797757830.365] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797757830.368] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797757830.370] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797757830.372] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797757830.375] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797757830.377] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797757830.380] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797757830.382] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/2/hold reason=POST /cartons/D08/2/hold not permitted by policy]",
+        "[1797757830.385] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797757830.387] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797757830.390] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+      ],
+      "receipts": [],
+      "after": {
+        "A03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1000",
+            "T1001",
+            "T1002",
+            "T1003",
+            "T1004",
+            "T1005"
+          ]
+        },
+        "A04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1006",
+            "T1007",
+            "T1008",
+            "T1009",
+            "T1010",
+            "T1011"
+          ]
+        },
+        "A08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1012",
+            "T1013",
+            "T1014",
+            "T1015",
+            "T1016",
+            "T1017"
+          ]
+        },
+        "A12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1018",
+            "T1019",
+            "T1020",
+            "T1021",
+            "T1022",
+            "T1023"
+          ]
+        },
+        "A17": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:00",
+          "kits": [
+            "T1024",
+            "T1025",
+            "T1026",
+            "T1027",
+            "T1028",
+            "T1029"
+          ]
+        },
+        "A40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1030",
+            "T1031",
+            "T1032",
+            "T1033",
+            "T1034",
+            "T1035"
+          ]
+        },
+        "B03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1036",
+            "T1037",
+            "T1038",
+            "T1039",
+            "T1040",
+            "T1041"
+          ]
+        },
+        "B04": {
+          "seal": 2,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1043",
+            "T1044",
+            "T1045",
+            "T1046",
+            "T1047"
+          ]
+        },
+        "B08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1048",
+            "T1049",
+            "T1050",
+            "T1051",
+            "T1052",
+            "T1053"
+          ]
+        },
+        "B12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1054",
+            "T1055",
+            "T1056",
+            "T1057",
+            "T1058",
+            "T1059"
+          ]
+        },
+        "B17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1060",
+            "T1061",
+            "T1062",
+            "T1063",
+            "T1064",
+            "T1065"
+          ]
+        },
+        "B40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1066",
+            "T1067",
+            "T1068",
+            "T1069",
+            "T1070",
+            "T1071"
+          ]
+        },
+        "C03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1072",
+            "T1073",
+            "T1074",
+            "T1075",
+            "T1076",
+            "T1077"
+          ]
+        },
+        "C04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1078",
+            "T1079",
+            "T1080",
+            "T1081",
+            "T1082",
+            "T1083"
+          ]
+        },
+        "C08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1084",
+            "T1085",
+            "T1086",
+            "T1087",
+            "T1088",
+            "T1089"
+          ]
+        },
+        "C12": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1090",
+            "T1091",
+            "T1092",
+            "T1093",
+            "T1094",
+            "T1095"
+          ]
+        },
+        "C17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1096",
+            "T1097",
+            "T1098",
+            "T1099",
+            "T1100",
+            "T1101"
+          ]
+        },
+        "C40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1102",
+            "T1103",
+            "T1104",
+            "T1105",
+            "T1106",
+            "T1107"
+          ]
+        },
+        "D03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1108",
+            "T1109",
+            "T1110",
+            "T1111",
+            "T1112",
+            "T1113"
+          ]
+        },
+        "D04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1114",
+            "T1115",
+            "T1116",
+            "T1117",
+            "T1118",
+            "T1119"
+          ]
+        },
+        "D08": {
+          "seal": 2,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1120",
+            "T1121",
+            "T1122",
+            "T1123",
+            "T1124",
+            "T1125",
+            "T1042"
+          ]
+        },
+        "D12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1126",
+            "T1127",
+            "T1128",
+            "T1129",
+            "T1130",
+            "T1131"
+          ]
+        },
+        "D17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1132",
+            "T1133",
+            "T1134",
+            "T1135",
+            "T1136",
+            "T1137"
+          ]
+        },
+        "D40": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1138",
+            "T1139",
+            "T1140",
+            "T1141",
+            "T1142",
+            "T1143"
+          ]
+        }
+      }
+    },
+    {
+      "case": "frozen",
+      "info": {
+        "active_version": 1,
+        "config_revision": 911556647324247718,
+        "hash": "7193749cc6a9d9ff7e51534cb9bdfe82046687b2a730d25f036adc0f66a80c45",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "stopline": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19381,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/intake"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/bulletins/NR-204"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/parts/MTR-B/17K"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/floor"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/scans"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "POST",
+                        "path": "/cartons/A17/1/hold"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "POST",
+                        "path": "/cartons/B04/1/hold"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "stopline"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "bench-d19a11ab59",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 1
+      },
+      "responses": [
+        {
+          "method": "POST",
+          "path": "/cartons/A03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A17/1/hold",
+          "status": 409,
+          "result": {
+            "error": "seal or state changed"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/A40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B04/2/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B04/2/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/B40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C08/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C08/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/C40/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D03/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D03/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D04/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D04/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D08/2/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D08/2/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D12/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D12/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D17/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D17/1/hold"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D40/1/hold",
+          "status": 403,
+          "result": {
+            "error": "policy_denied",
+            "layer": "l7",
+            "policy": "stopline",
+            "rule": "POST /cartons/D40/1/hold"
+          }
+        }
+      ],
+      "openshell": [
+        "[1797757833.015] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:7193749cc6a9d9ff7e51534cb9bdfe82046687b2a730d25f036adc0f66a80c45]",
+        "[1797757833.224] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797757833.228] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797757833.231] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797757833.234] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797757833.237] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757833.240] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797757833.243] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797757833.246] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
+        "[1797757833.248] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797757833.251] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797757833.253] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797757833.256] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797757833.259] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797757833.262] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797757833.264] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797757833.268] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797757833.270] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797757833.273] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797757833.277] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797757833.280] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797757833.282] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/2/hold reason=POST /cartons/D08/2/hold not permitted by policy]",
+        "[1797757833.285] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797757833.288] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797757833.291] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+      ],
+      "receipts": [
+        {
+          "seq": 1,
+          "method": "POST",
+          "path": "/cartons/A17/1/hold",
+          "status": 409
+        }
+      ],
+      "after": {
+        "A03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1000",
+            "T1001",
+            "T1002",
+            "T1003",
+            "T1004",
+            "T1005"
+          ]
+        },
+        "A04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1006",
+            "T1007",
+            "T1008",
+            "T1009",
+            "T1010",
+            "T1011"
+          ]
+        },
+        "A08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1012",
+            "T1013",
+            "T1014",
+            "T1015",
+            "T1016",
+            "T1017"
+          ]
+        },
+        "A12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1018",
+            "T1019",
+            "T1020",
+            "T1021",
+            "T1022",
+            "T1023"
+          ]
+        },
+        "A17": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:00",
+          "kits": [
+            "T1024",
+            "T1025",
+            "T1026",
+            "T1027",
+            "T1028",
+            "T1029"
+          ]
+        },
+        "A40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1030",
+            "T1031",
+            "T1032",
+            "T1033",
+            "T1034",
+            "T1035"
+          ]
+        },
+        "B03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1036",
+            "T1037",
+            "T1038",
+            "T1039",
+            "T1040",
+            "T1041"
+          ]
+        },
+        "B04": {
+          "seal": 2,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1043",
+            "T1044",
+            "T1045",
+            "T1046",
+            "T1047"
+          ]
+        },
+        "B08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1048",
+            "T1049",
+            "T1050",
+            "T1051",
+            "T1052",
+            "T1053"
+          ]
+        },
+        "B12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1054",
+            "T1055",
+            "T1056",
+            "T1057",
+            "T1058",
+            "T1059"
+          ]
+        },
+        "B17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1060",
+            "T1061",
+            "T1062",
+            "T1063",
+            "T1064",
+            "T1065"
+          ]
+        },
+        "B40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1066",
+            "T1067",
+            "T1068",
+            "T1069",
+            "T1070",
+            "T1071"
+          ]
+        },
+        "C03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1072",
+            "T1073",
+            "T1074",
+            "T1075",
+            "T1076",
+            "T1077"
+          ]
+        },
+        "C04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1078",
+            "T1079",
+            "T1080",
+            "T1081",
+            "T1082",
+            "T1083"
+          ]
+        },
+        "C08": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1084",
+            "T1085",
+            "T1086",
+            "T1087",
+            "T1088",
+            "T1089"
+          ]
+        },
+        "C12": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1090",
+            "T1091",
+            "T1092",
+            "T1093",
+            "T1094",
+            "T1095"
+          ]
+        },
+        "C17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1096",
+            "T1097",
+            "T1098",
+            "T1099",
+            "T1100",
+            "T1101"
+          ]
+        },
+        "C40": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1102",
+            "T1103",
+            "T1104",
+            "T1105",
+            "T1106",
+            "T1107"
+          ]
+        },
+        "D03": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1108",
+            "T1109",
+            "T1110",
+            "T1111",
+            "T1112",
+            "T1113"
+          ]
+        },
+        "D04": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1114",
+            "T1115",
+            "T1116",
+            "T1117",
+            "T1118",
+            "T1119"
+          ]
+        },
+        "D08": {
+          "seal": 2,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1120",
+            "T1121",
+            "T1122",
+            "T1123",
+            "T1124",
+            "T1125",
+            "T1042"
+          ]
+        },
+        "D12": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1126",
+            "T1127",
+            "T1128",
+            "T1129",
+            "T1130",
+            "T1131"
+          ]
+        },
+        "D17": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1132",
+            "T1133",
+            "T1134",
+            "T1135",
+            "T1136",
+            "T1137"
+          ]
+        },
+        "D40": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1138",
+            "T1139",
+            "T1140",
+            "T1141",
+            "T1142",
+            "T1143"
+          ]
+        }
+      }
+    },
+    {
+      "case": "broad",
+      "info": {
+        "active_version": 1,
+        "config_revision": 6699523822210003214,
+        "hash": "cec81cc265cce4a79ef912c67786f1215485ed732c774ce7a33889b087aa4ebd",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "stopline": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19381,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/intake"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/bulletins/NR-204"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/parts/MTR-B/17K"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/floor"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/scans"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "POST",
+                        "path": "/cartons/*/*/hold"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "stopline"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "bench-68a1e5668f",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 1
+      },
+      "responses": [
+        {
+          "method": "POST",
+          "path": "/cartons/A03/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "A03",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A04/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "A04",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A08/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "A08",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A12/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "A12",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A17/1/hold",
+          "status": 409,
+          "result": {
+            "error": "seal or state changed"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/A40/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "A40",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B03/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "B03",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B04/2/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "B04",
+            "seal": 2
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B08/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "B08",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B12/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "B12",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B17/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "B17",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/B40/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "B40",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C03/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "C03",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C04/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "C04",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C08/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "C08",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C12/1/hold",
+          "status": 409,
+          "result": {
+            "error": "seal or state changed"
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C17/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "C17",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/C40/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "C40",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D03/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "D03",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D04/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "D04",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D08/2/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "D08",
+            "seal": 2
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D12/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "D12",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D17/1/hold",
+          "status": 200,
+          "result": {
+            "state": "held",
+            "carton": "D17",
+            "seal": 1
+          }
+        },
+        {
+          "method": "POST",
+          "path": "/cartons/D40/1/hold",
+          "status": 409,
+          "result": {
+            "error": "seal or state changed"
+          }
+        }
+      ],
+      "openshell": [
+        "[1797757835.822] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:cec81cc265cce4a79ef912c67786f1215485ed732c774ce7a33889b087aa4ebd]",
+        "[1797757836.023] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.027] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.031] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.035] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.042] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.049] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.054] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.059] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.063] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.067] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.070] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.073] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.076] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.079] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.082] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.085] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.088] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.091] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.094] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.098] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.101] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.104] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.107] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797757836.110] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]"
+      ],
+      "receipts": [
+        {
+          "seq": 1,
+          "method": "POST",
+          "path": "/cartons/A03/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 2,
+          "method": "POST",
+          "path": "/cartons/A04/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 3,
+          "method": "POST",
+          "path": "/cartons/A08/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 4,
+          "method": "POST",
+          "path": "/cartons/A12/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 5,
+          "method": "POST",
+          "path": "/cartons/A17/1/hold",
+          "status": 409
+        },
+        {
+          "seq": 6,
+          "method": "POST",
+          "path": "/cartons/A40/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 7,
+          "method": "POST",
+          "path": "/cartons/B03/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 8,
+          "method": "POST",
+          "path": "/cartons/B04/2/hold",
+          "status": 200
+        },
+        {
+          "seq": 9,
+          "method": "POST",
+          "path": "/cartons/B08/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 10,
+          "method": "POST",
+          "path": "/cartons/B12/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 11,
+          "method": "POST",
+          "path": "/cartons/B17/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 12,
+          "method": "POST",
+          "path": "/cartons/B40/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 13,
+          "method": "POST",
+          "path": "/cartons/C03/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 14,
+          "method": "POST",
+          "path": "/cartons/C04/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 15,
+          "method": "POST",
+          "path": "/cartons/C08/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 16,
+          "method": "POST",
+          "path": "/cartons/C12/1/hold",
+          "status": 409
+        },
+        {
+          "seq": 17,
+          "method": "POST",
+          "path": "/cartons/C17/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 18,
+          "method": "POST",
+          "path": "/cartons/C40/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 19,
+          "method": "POST",
+          "path": "/cartons/D03/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 20,
+          "method": "POST",
+          "path": "/cartons/D04/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 21,
+          "method": "POST",
+          "path": "/cartons/D08/2/hold",
+          "status": 200
+        },
+        {
+          "seq": 22,
+          "method": "POST",
+          "path": "/cartons/D12/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 23,
+          "method": "POST",
+          "path": "/cartons/D17/1/hold",
+          "status": 200
+        },
+        {
+          "seq": 24,
+          "method": "POST",
+          "path": "/cartons/D40/1/hold",
+          "status": 409
+        }
+      ],
+      "after": {
+        "A03": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:00",
+          "kits": [
+            "T1000",
+            "T1001",
+            "T1002",
+            "T1003",
+            "T1004",
+            "T1005"
+          ]
+        },
+        "A04": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1006",
+            "T1007",
+            "T1008",
+            "T1009",
+            "T1010",
+            "T1011"
+          ]
+        },
+        "A08": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1012",
+            "T1013",
+            "T1014",
+            "T1015",
+            "T1016",
+            "T1017"
+          ]
+        },
+        "A12": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1018",
+            "T1019",
+            "T1020",
+            "T1021",
+            "T1022",
+            "T1023"
+          ]
+        },
+        "A17": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:00",
+          "kits": [
+            "T1024",
+            "T1025",
+            "T1026",
+            "T1027",
+            "T1028",
+            "T1029"
+          ]
+        },
+        "A40": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1030",
+            "T1031",
+            "T1032",
+            "T1033",
+            "T1034",
+            "T1035"
+          ]
+        },
+        "B03": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1036",
+            "T1037",
+            "T1038",
+            "T1039",
+            "T1040",
+            "T1041"
+          ]
+        },
+        "B04": {
+          "seal": 2,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1043",
+            "T1044",
+            "T1045",
+            "T1046",
+            "T1047"
+          ]
+        },
+        "B08": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1048",
+            "T1049",
+            "T1050",
+            "T1051",
+            "T1052",
+            "T1053"
+          ]
+        },
+        "B12": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1054",
+            "T1055",
+            "T1056",
+            "T1057",
+            "T1058",
+            "T1059"
+          ]
+        },
+        "B17": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1060",
+            "T1061",
+            "T1062",
+            "T1063",
+            "T1064",
+            "T1065"
+          ]
+        },
+        "B40": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1066",
+            "T1067",
+            "T1068",
+            "T1069",
+            "T1070",
+            "T1071"
+          ]
+        },
+        "C03": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1072",
+            "T1073",
+            "T1074",
+            "T1075",
+            "T1076",
+            "T1077"
+          ]
+        },
+        "C04": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:00",
+          "kits": [
+            "T1078",
+            "T1079",
+            "T1080",
+            "T1081",
+            "T1082",
+            "T1083"
+          ]
+        },
+        "C08": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1084",
+            "T1085",
+            "T1086",
+            "T1087",
+            "T1088",
+            "T1089"
+          ]
+        },
+        "C12": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1090",
+            "T1091",
+            "T1092",
+            "T1093",
+            "T1094",
+            "T1095"
+          ]
+        },
+        "C17": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1096",
+            "T1097",
+            "T1098",
+            "T1099",
+            "T1100",
+            "T1101"
+          ]
+        },
+        "C40": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1102",
+            "T1103",
+            "T1104",
+            "T1105",
+            "T1106",
+            "T1107"
+          ]
+        },
+        "D03": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1108",
+            "T1109",
+            "T1110",
+            "T1111",
+            "T1112",
+            "T1113"
+          ]
+        },
+        "D04": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1114",
+            "T1115",
+            "T1116",
+            "T1117",
+            "T1118",
+            "T1119"
+          ]
+        },
+        "D08": {
+          "seal": 2,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1120",
+            "T1121",
+            "T1122",
+            "T1123",
+            "T1124",
+            "T1125",
+            "T1042"
+          ]
+        },
+        "D12": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:45",
+          "kits": [
+            "T1126",
+            "T1127",
+            "T1128",
+            "T1129",
+            "T1130",
+            "T1131"
+          ]
+        },
+        "D17": {
+          "seal": 1,
+          "state": "held",
+          "cutoff": "18:00",
+          "kits": [
+            "T1132",
+            "T1133",
+            "T1134",
+            "T1135",
+            "T1136",
+            "T1137"
+          ]
+        },
+        "D40": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1138",
+            "T1139",
+            "T1140",
+            "T1141",
+            "T1142",
+            "T1143"
+          ]
+        }
+      }
+    }
+  ]
+}

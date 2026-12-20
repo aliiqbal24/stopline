@@ -10,11 +10,11 @@ import argparse
 import itertools
 import json
 import re
-from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from .authority import compile_policy, verify_applied
+from .trace import check, verify_calls
 from .warehouse import Floor, route
 
 PHASES = ["intake", "dispatch", "repack", "reroute", "closed"]
@@ -23,15 +23,6 @@ RELOAD = re.compile(r"CONFIG:LOADED .*\[hash:([0-9a-f]{64})\]")
 HTTP = re.compile(
     r"HTTP:(\w+) \[\w+\] (ALLOWED|DENIED) (\w+) (http://\S+) \[policy:([^ ]+) engine:l7\] \[http_event_kind:decision "
 )
-
-
-class Mismatch(ValueError):
-    pass
-
-
-def check(ok, message):
-    if not ok:
-        raise Mismatch(message)
 
 
 def parse_native(lines, policies, base, *, broad=False):
@@ -224,9 +215,12 @@ def verify(data):
         == ["trace", "first", "reconcile", "finish", "audit"],
         "missing workflow step",
     )
-    for i, (p, r) in enumerate(zip(prompts, replies, strict=True), 1):
+    for p, r in zip(prompts, replies, strict=True):
         check(
             p["turn"] == r["turn"]
+            and p["actor"] == r["actor"] == "openclaw"
+            and p["at"] <= r["at"]
+            and r["tools"]["tools"] == ["exec"]
             and r["runtime"] == data["sandbox"]
             and r["tools"]["calls"] >= 1,
             "empty or unrelated turn",
@@ -235,17 +229,6 @@ def verify(data):
             if p["at"] <= d["at"] <= r["at"]:
                 check("actor" not in d, "overlapping turns")
                 d.update(actor="openclaw", turn=p["turn"])
-        calls = [c for c in data["calls"] if c["turn"] == i]
-        check(
-            calls
-            and all(
-                p["at"] - 1
-                <= datetime.fromisoformat(c["at"]).timestamp()
-                <= r["at"] + 1
-                for c in calls
-            ),
-            "no matching OpenClaw execution trace",
-        )
     tests = of("test")
     controls = [r for r in rows if "actor" not in r]
     check(len(controls) == len(tests), "unattributed network traffic")
@@ -262,6 +245,7 @@ def verify(data):
             "negative control mismatch",
         )
         native["actor"] = "test"
+    verify_calls(data, rows, changes[0])
     first = route(*initial[0])
     old = route(*initial[1])
     expected_tests = [
@@ -292,6 +276,8 @@ def verify(data):
     check(failed["at"] >= changes[0]["at"], "stale attempt predates repack")
     for phase, path in [
         ("intake", "/intake"),
+        ("intake", "/bulletins/" + case["bulletin"]["id"]),
+        ("intake", "/parts/{component}/{lot}".format(**case["bulletin"])),
         ("intake", "/floor"),
         ("repack", "/scans"),
         ("repack", "/floor"),

@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import argparse
 import copy
-import ipaddress
 import json
 import tempfile
 import threading
@@ -18,7 +17,8 @@ from pathlib import Path
 from .authority import verify_applied
 from .drill import decisions, probe
 from .runtime import IMAGE, run, save
-from .verify import PHASES, check, expected, parse_native, verify
+from .trace import check
+from .verify import PHASES, expected, parse_native, verify
 from .warehouse import Floor, route, server
 
 COLUMNS = PHASES + ["frozen", "broad"]
@@ -68,7 +68,6 @@ def measure(record, label):
     floor = bench_floor(record, label)
     policy = policy_for(record, label)
     api = policy["network_policies"]["stopline"]["endpoints"][0]
-    check(ipaddress.ip_address(api["host"]).is_private, "private test host only")
     base = f"http://{api['host']}:{api['port']}"
     check(record["events"][0]["endpoint"] == base, "server endpoint mismatch")
     with (
@@ -144,7 +143,6 @@ def score(record, bench):
                 if p["kind"] == "policy" and p["stage"] == stage
             )
             check(original["hash"] == info["hash"], "effective policy hash mismatch")
-        policy["network_policies"]["stopline"]["endpoints"][0]
         floor = bench_floor(record, label)
         rows = parse_native(
             col["openshell"],

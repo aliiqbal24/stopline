@@ -102,13 +102,51 @@ def config(workspace, policy, model, base, plugin):
     }
 
 
+def extract_calls(history):
+    """Keep paired exec requests and text results, excluding private session metadata."""
+    calls = []
+    waiting = {}
+    turn = 0
+    for row in history["entries"]:
+        if row["type"] != "message":
+            continue
+        m = row["message"]
+        if m["role"] == "user":
+            turn += 1
+        elif m["role"] == "assistant":
+            for x in m["content"]:
+                if not isinstance(x, dict) or x.get("type") != "toolCall":
+                    continue
+                if x["name"] != "exec" or x["id"] in waiting:
+                    raise RuntimeError("unknown or ambiguous tool call")
+                entry = {
+                    "turn": turn,
+                    "at": row["timestamp"],
+                    "command": x["arguments"]["command"],
+                }
+                calls.append(entry)
+                waiting[x["id"]] = entry
+        elif m["role"] == "toolResult":
+            if m.get("toolName") != "exec" or m["toolCallId"] not in waiting:
+                raise RuntimeError("unmatched tool result")
+            request = waiting.pop(m["toolCallId"])
+            request.update(
+                completed=row["timestamp"],
+                output="\n".join(
+                    x["text"] for x in m["content"] if x.get("type") == "text"
+                ),
+            )
+    if waiting:
+        raise RuntimeError("missing tool result")
+    return calls
+
+
 class Engine:
     def __init__(self, work, notify, initial, endpoint, options):
         self.work, self.notify = work, notify
         self.name = None
         self.timeout = options.timeout
         self.session = None
-        self.commands = []
         self.workspace = work / "workspace"
         self.workspace.mkdir()
         for f in ("dock.py", "AGENTS.md"):
@@ -135,6 +173,7 @@ class Engine:
         run("openshell", "policy", "lint", policy)
         self.claw("config", "validate")
         self.stage = None
+        self.version = 0
 
     def claw(self, *a):
         return run(
@@ -161,6 +200,9 @@ class Engine:
             run("openshell", "policy", "get", self.name, "--full", "-o", "json")
         )
         verify_applied(info, policy)
+        if info["sandbox"] != self.name or info["version"] <= self.version:
+            raise RuntimeError("stale or misdirected OpenShell policy receipt")
+        self.version = info["version"]
         self.stage = stage
         self.notify("policy", stage=stage, info=info)
         return info
@@ -226,8 +268,8 @@ class Engine:
         )
 
     def proposal(self):
-        raw = self.inside("cat", "/sandbox/plan.json")
-        if len(raw) > 2048:
+        raw = self.inside("head", "-c", "2049", "/sandbox/plan.json")
+        if len(raw.encode()) > 2048:
             raise ValueError("oversize plan")
         result = json.loads(raw)
         self.notify("proposal", plan=result)
@@ -248,30 +290,7 @@ class Engine:
         history = json.loads(
             (Path(export["outputDir"]) / "session-branch.json").read_text()
         )
-        commands = []
-        turn = 0
-        for row in history["entries"]:
-            if row["type"] != "message":
-                continue
-            m = row["message"]
-            if m["role"] == "user":
-                turn += 1
-            if m["role"] != "assistant":
-                continue
-            for x in m["content"]:
-                if (
-                    isinstance(x, dict)
-                    and x.get("type") == "toolCall"
-                    and x.get("name") == "exec"
-                ):
-                    commands.append(
-                        {
-                            "turn": turn,
-                            "at": row["timestamp"],
-                            "command": x["arguments"]["command"],
-                        }
-                    )
-        return commands
+        return extract_calls(history)
 
     def close(self):
         if self.name:
