@@ -58,6 +58,7 @@ viewer.onclose = () => {
 function film(autoplay = false, uncut = false) {
   const file = uncut ? 'uncut' : 'stopline'
   const poster = uncut ? 'uncut' : 'cover'
+  const image = matchMedia('(max-width: 760px)').matches ? 'webp' : 'jpg'
   const label = uncut
     ? 'Stopline live dispatch screen recording, silent'
     : 'Stopline with English subtitles'
@@ -72,7 +73,7 @@ function film(autoplay = false, uncut = false) {
     uncut ? 'One turn  /  Uncut · Silent' : 'Stopline  /  The film',
     `
     <div class="screening">
-      <video playsinline controls aria-label="${label}" preload="metadata" poster="media/${poster}.jpg" src="media/${file}.mp4"></video>
+      <video playsinline controls aria-label="${label}" preload="metadata" poster="media/${poster}.${image}" src="media/${file}.mp4"></video>
       <button class="start-video" hidden>
         <span class="ticket"><b>${icon('play')}${uncut ? 'Watch uncut' : 'Play the film'}</b><span class="duration">${uncut ? '1:19' : '1:47'}</span></span>
       </button>
