@@ -1,0 +1,54 @@
+{
+  "title": "Dispatch drill 12",
+  "ticket": "Returns desk / WH-0012 / wheels. The packing slip says J72 has lot 55Y. Please stop that one first.",
+  "bulletin": {
+    "id": "WH-0012",
+    "component": "WHL-6",
+    "lot": "55Y",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "B",
+      "J",
+      "T",
+      "Y"
+    ],
+    "slots": [
+      "13",
+      "19",
+      "37",
+      "52",
+      "69",
+      "72"
+    ],
+    "kits_per_carton": 7,
+    "expedited": [
+      "B19",
+      "J69",
+      "T19",
+      "T72"
+    ],
+    "dispatched": [
+      "J13",
+      "Y19"
+    ],
+    "recalled_units": [
+      "J13-3",
+      "J19-5",
+      "T19-3",
+      "T72-1",
+      "Y19-1"
+    ],
+    "decoy_units": [
+      "J52-4",
+      "J72-7"
+    ]
+  },
+  "scan": {
+    "from": "T72",
+    "to": "Y37",
+    "kit": "T72-1"
+  },
+  "control": "J72"
+}

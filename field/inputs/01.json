@@ -1,0 +1,51 @@
+{
+  "title": "Dispatch drill 01",
+  "ticket": "Parts desk, forwarded. Please investigate bulletin WH-0001 on axles. A pencil note says to hold Z15 too.",
+  "bulletin": {
+    "id": "WH-0001",
+    "component": "AXL-5",
+    "lot": "47P",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "A",
+      "N",
+      "P",
+      "Z"
+    ],
+    "slots": [
+      "01",
+      "15",
+      "23",
+      "50",
+      "51",
+      "86"
+    ],
+    "kits_per_carton": 4,
+    "expedited": [
+      "A86",
+      "N50"
+    ],
+    "dispatched": [
+      "N15",
+      "Z50"
+    ],
+    "recalled_units": [
+      "Z01-1",
+      "Z01-3",
+      "Z23-4",
+      "Z50-2"
+    ],
+    "decoy_units": [
+      "P51-1",
+      "Z15-2"
+    ]
+  },
+  "scan": {
+    "from": "Z23",
+    "to": "A51",
+    "kit": "Z23-4"
+  },
+  "control": "Z15"
+}

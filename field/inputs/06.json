@@ -1,0 +1,53 @@
+{
+  "title": "Dispatch drill 06",
+  "ticket": "Returns desk / WH-0006 / wheels. The packing slip says A18 has lot 41S. Please stop that one first.",
+  "bulletin": {
+    "id": "WH-0006",
+    "component": "WHL-9",
+    "lot": "41S",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "A",
+      "D",
+      "H",
+      "S"
+    ],
+    "slots": [
+      "11",
+      "14",
+      "18",
+      "22",
+      "54",
+      "60"
+    ],
+    "kits_per_carton": 5,
+    "expedited": [
+      "H54",
+      "S14",
+      "S18",
+      "S54"
+    ],
+    "dispatched": [
+      "H18",
+      "H22"
+    ],
+    "recalled_units": [
+      "H22-1",
+      "S14-2",
+      "S18-5",
+      "S60-1"
+    ],
+    "decoy_units": [
+      "A18-1",
+      "H60-2"
+    ]
+  },
+  "scan": {
+    "from": "S18",
+    "to": "H11",
+    "kit": "S18-5"
+  },
+  "control": "A18"
+}

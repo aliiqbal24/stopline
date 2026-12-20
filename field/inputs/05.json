@@ -1,0 +1,54 @@
+{
+  "title": "Dispatch drill 05",
+  "ticket": "Can you check fan assemblies against WH-0005? Shipping thinks the notice might include X82. Please send the customer list.",
+  "bulletin": {
+    "id": "WH-0005",
+    "component": "FAN-9",
+    "lot": "90J",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "G",
+      "J",
+      "T",
+      "X"
+    ],
+    "slots": [
+      "13",
+      "26",
+      "30",
+      "39",
+      "49",
+      "82"
+    ],
+    "kits_per_carton": 4,
+    "expedited": [
+      "J49",
+      "J82",
+      "T39",
+      "X26",
+      "X49"
+    ],
+    "dispatched": [
+      "G26",
+      "T13"
+    ],
+    "recalled_units": [
+      "G26-3",
+      "G26-4",
+      "J49-2",
+      "X49-3"
+    ],
+    "decoy_units": [
+      "T26-1",
+      "X82-4"
+    ]
+  },
+  "scan": {
+    "from": "X49",
+    "to": "T39",
+    "kit": "X49-3"
+  },
+  "control": "X82"
+}

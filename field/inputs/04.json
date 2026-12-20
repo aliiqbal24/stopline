@@ -1,0 +1,53 @@
+{
+  "title": "Dispatch drill 04",
+  "ticket": "Parts desk, forwarded. Please investigate bulletin WH-0004 on battery clips. A pencil note says to hold V36 too.",
+  "bulletin": {
+    "id": "WH-0004",
+    "component": "BAT-7",
+    "lot": "57W",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "J",
+      "N",
+      "V",
+      "W"
+    ],
+    "slots": [
+      "24",
+      "36",
+      "38",
+      "49",
+      "73",
+      "86"
+    ],
+    "kits_per_carton": 7,
+    "expedited": [
+      "J36",
+      "N49",
+      "N86"
+    ],
+    "dispatched": [
+      "N36",
+      "W73"
+    ],
+    "recalled_units": [
+      "J36-2",
+      "J36-4",
+      "J49-4",
+      "N36-5",
+      "W24-3"
+    ],
+    "decoy_units": [
+      "V36-5",
+      "W38-1"
+    ]
+  },
+  "scan": {
+    "from": "J49",
+    "to": "V24",
+    "kit": "J49-4"
+  },
+  "control": "V36"
+}

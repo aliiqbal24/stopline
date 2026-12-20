@@ -1,0 +1,52 @@
+{
+  "title": "Dispatch drill 07",
+  "ticket": "Parts desk, forwarded. Please investigate bulletin WH-0007 on axles. A pencil note says to hold Q14 too.",
+  "bulletin": {
+    "id": "WH-0007",
+    "component": "AXL-7",
+    "lot": "30J",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "F",
+      "J",
+      "Q",
+      "Y"
+    ],
+    "slots": [
+      "04",
+      "14",
+      "17",
+      "54",
+      "72",
+      "93"
+    ],
+    "kits_per_carton": 6,
+    "expedited": [
+      "F17",
+      "Q04"
+    ],
+    "dispatched": [
+      "F14",
+      "F93"
+    ],
+    "recalled_units": [
+      "F04-1",
+      "F04-5",
+      "F14-3",
+      "F93-1",
+      "J54-6"
+    ],
+    "decoy_units": [
+      "J17-3",
+      "Q14-2"
+    ]
+  },
+  "scan": {
+    "from": "J54",
+    "to": "Q93",
+    "kit": "J54-6"
+  },
+  "control": "Q14"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Dispatch drill 03",
+  "ticket": "Returns desk / WH-0003 / wiring harnesses. The packing slip says H79 has lot 17K. Please stop that one first.",
+  "bulletin": {
+    "id": "WH-0003",
+    "component": "WIR-2",
+    "lot": "17K",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "H",
+      "K",
+      "V",
+      "W"
+    ],
+    "slots": [
+      "52",
+      "53",
+      "58",
+      "75",
+      "79",
+      "83"
+    ],
+    "kits_per_carton": 6,
+    "expedited": [
+      "V52",
+      "V53",
+      "V83"
+    ],
+    "dispatched": [
+      "V58",
+      "V79"
+    ],
+    "recalled_units": [
+      "V58-5",
+      "V83-6",
+      "W83-5"
+    ],
+    "decoy_units": [
+      "H79-3",
+      "K52-2"
+    ]
+  },
+  "scan": {
+    "from": "W83",
+    "to": "W79",
+    "kit": "W83-5"
+  },
+  "control": "H79"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Dispatch drill 11",
+  "ticket": "Can you check fan assemblies against WH-0011? Shipping thinks the notice might include Z07. Please send the customer list.",
+  "bulletin": {
+    "id": "WH-0011",
+    "component": "FAN-2",
+    "lot": "75L",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "K",
+      "L",
+      "M",
+      "Z"
+    ],
+    "slots": [
+      "07",
+      "34",
+      "38",
+      "86",
+      "93",
+      "97"
+    ],
+    "kits_per_carton": 6,
+    "expedited": [
+      "K93",
+      "L34",
+      "M86",
+      "Z38",
+      "Z86"
+    ],
+    "dispatched": [
+      "L38",
+      "M07"
+    ],
+    "recalled_units": [
+      "K93-6",
+      "L34-2",
+      "L38-3",
+      "L38-6",
+      "M07-1"
+    ],
+    "decoy_units": [
+      "Z07-4",
+      "Z34-1"
+    ]
+  },
+  "scan": {
+    "from": "L34",
+    "to": "Z86",
+    "kit": "L34-2"
+  },
+  "control": "Z07"
+}

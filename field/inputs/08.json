@@ -1,0 +1,54 @@
+{
+  "title": "Dispatch drill 08",
+  "ticket": "Can you check motor boards against WH-0008? Shipping thinks the notice might include W26. Please send the customer list.",
+  "bulletin": {
+    "id": "WH-0008",
+    "component": "MTR-2",
+    "lot": "75E",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "E",
+      "H",
+      "N",
+      "W"
+    ],
+    "slots": [
+      "07",
+      "26",
+      "39",
+      "56",
+      "58",
+      "66"
+    ],
+    "kits_per_carton": 7,
+    "expedited": [
+      "E56",
+      "H66",
+      "N58"
+    ],
+    "dispatched": [
+      "N56",
+      "W66"
+    ],
+    "recalled_units": [
+      "E39-6",
+      "N26-6",
+      "N56-3",
+      "N66-1",
+      "W66-1",
+      "W66-4"
+    ],
+    "decoy_units": [
+      "N07-7",
+      "W26-2"
+    ]
+  },
+  "scan": {
+    "from": "N26",
+    "to": "H66",
+    "kit": "N26-6"
+  },
+  "control": "W26"
+}
