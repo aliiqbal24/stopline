@@ -9,9 +9,11 @@ import os
 import threading
 import time
 import uuid
+from contextlib import nullcontext
 from pathlib import Path
 
 from .authority import check_proposal, compile_policy, match
+from .press import Press
 from .runtime import BASE, DEFAULT_MODEL, Engine, run, save
 from .warehouse import Floor, route, server
 
@@ -69,15 +71,45 @@ class Recorder:
             self.events.append(item)
             with (self.work / "events.ndjson").open("a") as out:
                 out.write(json.dumps(item) + "\n")
-            detail = {
-                "prompt": fields.get("turn"),
-                "reply": fields.get("answer", "").strip()[:240],
-                "receipt": f"{fields.get('method')} {fields.get('path')} → {fields.get('status')}",
-                "policy": f"{fields.get('stage')} v{fields.get('info', {}).get('version')} {fields.get('info', {}).get('hash', '')[:12]}",
-                "test": f"{fields.get('path')} → {fields.get('status')}",
-            }.get(kind)
-            if detail is None:
-                detail = str(fields)[:180]
+            if kind == "start":
+                boxes = fields["cartons"]
+                detail = f"{len(boxes)} cartons / {sum(len(row['kits']) for row in boxes.values())} kits / synthetic inventory"
+            elif kind == "finish":
+                boxes = fields["cartons"]
+                detail = (
+                    "held "
+                    + " ".join(k for k, v in boxes.items() if v["state"] == "held")
+                    + " / human review "
+                    + " ".join(fields["escalate"])
+                )
+            elif kind == "policy":
+                info = fields["info"]
+                rules = info["policy"]["network_policies"]["stopline"]["endpoints"][0][
+                    "rules"
+                ]
+                paths = [
+                    r["allow"]["path"] for r in rules if r["allow"]["method"] == "POST"
+                ]
+                detail = (
+                    f"OpenShell v{info['version']} effective / {fields['stage']} / {info['hash'][:12]} / "
+                    + (" ".join(paths) or "read only")
+                )
+            elif kind in ("test", "receipt"):
+                detail = (
+                    f"{fields['method']:4} {fields['path']:<33} {fields['status']}"
+                    + (" policy_denied" if kind == "test" else "")
+                )
+            elif kind == "reply":
+                detail = f"OpenClaw / {fields['model']} / {fields['tools']['calls']} tool calls"
+            elif kind == "prompt":
+                detail = f"OpenClaw / {fields['turn']}"
+            elif kind == "proposal":
+                plan = fields["plan"]
+                detail = json.dumps(plan, ensure_ascii=True)[:120]
+            elif kind == "scan":
+                detail = f"{fields['kit']}   {fields['origin']} -> {fields['destination']}   both cartons resealed"
+            else:
+                detail = str(fields)[:100]
             print(f"{at - self.start:6.1f}s  {kind:10}  {detail}", flush=True)
 
 
@@ -238,6 +270,14 @@ def run_shift(options, work, rec, case, floor, engine, endpoint):
     save(work / "followup.json", followups)
     logs = decisions(engine.name, [p["hash"] for p in policies])
     calls = engine.transcript()
+    print(f"\nOpenShell / {engine.name} / native decisions for hold requests")
+    for line in logs:
+        if "HTTP:POST" in line and "/hold " in line:
+            print(line.split("[ocsf] ")[1].split(" [http_event_kind:")[0])
+    print("\nOpenClaw / tool results for hold requests")
+    for call in calls:
+        if call["output"].startswith("POST "):
+            print(call["command"], "   ", call["output"].splitlines()[0])
     report = {
         "schema": 1,
         "followup": followups,
@@ -247,6 +287,17 @@ def run_shift(options, work, rec, case, floor, engine, endpoint):
         "calls": calls,
         "openshell": logs,
     }
+    if floor.press:
+        report["press"] = floor.press.print_batch(work / "labels.zip")
+        print("\nCUPS / lpstat -W not-completed -o dispatch")
+        print(*report["press"][-1]["pending"], sep="\n")
+        print(
+            "CUPS printed",
+            len(report["press"][-1]["output"]),
+            "labels and held",
+            len(report["press"][-1]["pending"]),
+            flush=True,
+        )
     save(work / "run.json", report)
     return report
 
@@ -260,6 +311,11 @@ def main():
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--plugin", type=Path, default=os.getenv("STOPLINE_PLUGIN"))
     parser.add_argument("--timeout", type=int, default=300)
+    parser.add_argument(
+        "--press",
+        action="store_true",
+        help="hold real jobs in a dedicated virtual CUPS print queue",
+    )
     options = parser.parse_args()
     work = (
         Path.home()
@@ -277,7 +333,8 @@ def main():
     http = server(floor, options.host, options.port)
     threading.Thread(target=http.serve_forever, daemon=True).start()
     try:
-        report = run_shift(options, work, rec, case, floor, engine, endpoint)
+        with Press(floor) if options.press else nullcontext():
+            report = run_shift(options, work, rec, case, floor, engine, endpoint)
         from .verify import verify
 
         evidence = verify(report)

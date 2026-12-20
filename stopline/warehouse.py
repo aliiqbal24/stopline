@@ -13,7 +13,11 @@ import threading
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from typing import TYPE_CHECKING
 from urllib.parse import urlsplit
+
+if TYPE_CHECKING:
+    from .press import Press
 
 BAY = re.compile(r"[A-Z][0-9]{2}")
 TAG = re.compile(r"[A-Z][0-9]{2}-[1-9][0-9]*")
@@ -93,6 +97,7 @@ class Floor:
     scans: list = field(default_factory=list)
     lock: threading.RLock = field(default_factory=threading.RLock)
     sequence: int = 0
+    press: Press | None = None
 
     def __post_init__(self):
         self.parts, self.cartons = load_case(self.case)
@@ -110,10 +115,15 @@ class Floor:
             if src["state"] != "ready" or dst["state"] != "ready":
                 raise RuntimeError("scanner cannot repack a held or sent carton")
             kit = next(k for k, p in self.parts.items() if p["source"] == s["kit"])
+            src, dst = copy.deepcopy((src, dst))
             src["kits"].remove(kit)
             dst["kits"].append(kit)
             src["seal"] += 1
             dst["seal"] += 1
+            updated = {s["from"]: src, s["to"]: dst}
+            if self.press:
+                self.press.repack(updated)
+            self.cartons.update(updated)
             event = {
                 "kit": kit,
                 "origin": s["from"],
@@ -163,6 +173,8 @@ class Floor:
             )
             if carton["seal"] != int(match[2]) or carton["state"] != before:
                 return 409, {"error": "seal or state changed"}
+            if self.press:
+                self.press.change(match[1], carton, match[3])
             carton["state"] = after
             return 200, {"carton": match[1], "seal": carton["seal"], "state": after}
         return 404, {"error": "unknown route"}

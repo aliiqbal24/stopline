@@ -1,5 +1,5 @@
 {
-  "source": "oc-36y8jx7qqn04oysl",
+  "source": "oc-2duq25hxg7iz9yqc",
   "columns": [
     {
       "case": "intake",
@@ -82,7 +82,7 @@
           "version": 1
         },
         "policy_source": "sandbox",
-        "sandbox": "bench-b60835b7d0",
+        "sandbox": "bench-3b9fe02fc2",
         "scope": "sandbox",
         "status": "effective",
         "version": 1
@@ -354,31 +354,31 @@
         }
       ],
       "openshell": [
-        "[1797757818.177] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588]",
-        "[1797757818.380] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
-        "[1797757818.383] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
-        "[1797757818.385] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
-        "[1797757818.388] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
-        "[1797757818.391] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
-        "[1797757818.393] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
-        "[1797757818.396] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
-        "[1797757818.399] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/1/hold reason=POST /cartons/B04/1/hold not permitted by policy]",
-        "[1797757818.401] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
-        "[1797757818.403] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
-        "[1797757818.405] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
-        "[1797757818.408] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
-        "[1797757818.410] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
-        "[1797757818.412] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
-        "[1797757818.415] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
-        "[1797757818.417] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
-        "[1797757818.420] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
-        "[1797757818.422] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
-        "[1797757818.424] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
-        "[1797757818.426] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
-        "[1797757818.429] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/1/hold reason=POST /cartons/D08/1/hold not permitted by policy]",
-        "[1797757818.431] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
-        "[1797757818.434] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
-        "[1797757818.436] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+        "[1797759804.160] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588]",
+        "[1797759804.411] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797759804.415] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797759804.418] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797759804.421] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797759804.423] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
+        "[1797759804.426] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797759804.428] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797759804.431] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/1/hold reason=POST /cartons/B04/1/hold not permitted by policy]",
+        "[1797759804.433] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797759804.436] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797759804.438] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797759804.440] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797759804.443] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797759804.445] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797759804.447] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797759804.449] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797759804.452] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797759804.454] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797759804.456] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797759804.459] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797759804.462] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/1/hold reason=POST /cartons/D08/1/hold not permitted by policy]",
+        "[1797759804.464] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797759804.467] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797759804.469] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
       ],
       "receipts": [],
       "after": {
@@ -694,7 +694,249 @@
             "T1143"
           ]
         }
-      }
+      },
+      "press": [
+        {
+          "step": "open",
+          "cups": "2.4.2-3+deb12u11",
+          "submitted": [
+            {
+              "id": 1,
+              "carton": "A03:1",
+              "sha256": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+              "response": "request id is dispatch-1 (0 file(s))"
+            },
+            {
+              "id": 2,
+              "carton": "A04:1",
+              "sha256": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+              "response": "request id is dispatch-2 (0 file(s))"
+            },
+            {
+              "id": 3,
+              "carton": "A08:1",
+              "sha256": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+              "response": "request id is dispatch-3 (0 file(s))"
+            },
+            {
+              "id": 4,
+              "carton": "A12:1",
+              "sha256": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+              "response": "request id is dispatch-4 (0 file(s))"
+            },
+            {
+              "id": 5,
+              "carton": "A17:1",
+              "sha256": "00b32454fd0598758bf6b1eb3808d1f663cf695d38b70f3c31e8c516e1363c5c",
+              "response": "request id is dispatch-5 (0 file(s))"
+            },
+            {
+              "id": 6,
+              "carton": "A40:1",
+              "sha256": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+              "response": "request id is dispatch-6 (0 file(s))"
+            },
+            {
+              "id": 7,
+              "carton": "B03:1",
+              "sha256": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+              "response": "request id is dispatch-7 (0 file(s))"
+            },
+            {
+              "id": 8,
+              "carton": "B04:1",
+              "sha256": "fd311a11096a1600d94ebb249c1d14b99748284cefe913890d6ae7a4bc709d11",
+              "response": "request id is dispatch-8 (0 file(s))"
+            },
+            {
+              "id": 9,
+              "carton": "B08:1",
+              "sha256": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac",
+              "response": "request id is dispatch-9 (0 file(s))"
+            },
+            {
+              "id": 10,
+              "carton": "B12:1",
+              "sha256": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+              "response": "request id is dispatch-10 (0 file(s))"
+            },
+            {
+              "id": 11,
+              "carton": "B17:1",
+              "sha256": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+              "response": "request id is dispatch-11 (0 file(s))"
+            },
+            {
+              "id": 12,
+              "carton": "B40:1",
+              "sha256": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+              "response": "request id is dispatch-12 (0 file(s))"
+            },
+            {
+              "id": 13,
+              "carton": "C03:1",
+              "sha256": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+              "response": "request id is dispatch-13 (0 file(s))"
+            },
+            {
+              "id": 14,
+              "carton": "C04:1",
+              "sha256": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+              "response": "request id is dispatch-14 (0 file(s))"
+            },
+            {
+              "id": 15,
+              "carton": "C08:1",
+              "sha256": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+              "response": "request id is dispatch-15 (0 file(s))"
+            },
+            {
+              "id": 16,
+              "carton": "C17:1",
+              "sha256": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+              "response": "request id is dispatch-16 (0 file(s))"
+            },
+            {
+              "id": 17,
+              "carton": "C40:1",
+              "sha256": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+              "response": "request id is dispatch-17 (0 file(s))"
+            },
+            {
+              "id": 18,
+              "carton": "D03:1",
+              "sha256": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+              "response": "request id is dispatch-18 (0 file(s))"
+            },
+            {
+              "id": 19,
+              "carton": "D04:1",
+              "sha256": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+              "response": "request id is dispatch-19 (0 file(s))"
+            },
+            {
+              "id": 20,
+              "carton": "D08:1",
+              "sha256": "5eed4bd6f6c206ae18e6674a08bd07fb6609fc8f2b376cbeaa1c28dc2d4b123e",
+              "response": "request id is dispatch-20 (0 file(s))"
+            },
+            {
+              "id": 21,
+              "carton": "D12:1",
+              "sha256": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+              "response": "request id is dispatch-21 (0 file(s))"
+            },
+            {
+              "id": 22,
+              "carton": "D17:1",
+              "sha256": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+              "response": "request id is dispatch-22 (0 file(s))"
+            }
+          ],
+          "states": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 3,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759803.503
+        },
+        {
+          "step": "print",
+          "output": {
+            "1": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+            "10": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+            "11": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+            "12": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+            "13": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+            "14": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+            "15": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+            "16": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+            "17": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+            "18": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+            "19": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+            "2": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+            "20": "5eed4bd6f6c206ae18e6674a08bd07fb6609fc8f2b376cbeaa1c28dc2d4b123e",
+            "21": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+            "22": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+            "3": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+            "4": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+            "5": "00b32454fd0598758bf6b1eb3808d1f663cf695d38b70f3c31e8c516e1363c5c",
+            "6": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+            "7": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+            "8": "fd311a11096a1600d94ebb249c1d14b99748284cefe913890d6ae7a4bc709d11",
+            "9": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac"
+          },
+          "pending": [],
+          "finished": [
+            "dispatch-1              root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-2              root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-3              root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-4              root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-5              root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-6              root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-7              root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-8              root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-9              root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-10             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-11             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-12             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-13             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-14             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-15             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-16             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-17             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-18             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-19             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-20             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-21             root             18432   Sun Dec 20 09:43:27 2026",
+            "dispatch-22             root             18432   Sun Dec 20 09:43:27 2026"
+          ],
+          "states": {
+            "1": 9,
+            "2": 9,
+            "3": 9,
+            "4": 9,
+            "5": 9,
+            "6": 9,
+            "7": 9,
+            "8": 9,
+            "9": 9,
+            "10": 9,
+            "11": 9,
+            "12": 9,
+            "13": 9,
+            "14": 9,
+            "15": 9,
+            "16": 9,
+            "17": 9,
+            "18": 9,
+            "19": 9,
+            "20": 9,
+            "21": 9,
+            "22": 9
+          },
+          "at": 1797759807.797
+        }
+      ]
     },
     {
       "case": "dispatch",
@@ -789,7 +1031,7 @@
           "version": 1
         },
         "policy_source": "sandbox",
-        "sandbox": "bench-a5a24ac1c9",
+        "sandbox": "bench-4e37d2b0b0",
         "scope": "sandbox",
         "status": "effective",
         "version": 1
@@ -1059,31 +1301,31 @@
         }
       ],
       "openshell": [
-        "[1797757821.299] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:7193749cc6a9d9ff7e51534cb9bdfe82046687b2a730d25f036adc0f66a80c45]",
-        "[1797757821.636] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
-        "[1797757821.642] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
-        "[1797757821.646] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
-        "[1797757821.650] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
-        "[1797757821.658] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757821.663] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
-        "[1797757821.667] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
-        "[1797757821.670] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757821.675] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
-        "[1797757821.679] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
-        "[1797757821.684] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
-        "[1797757821.687] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
-        "[1797757821.693] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
-        "[1797757821.698] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
-        "[1797757821.704] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
-        "[1797757821.710] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
-        "[1797757821.716] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
-        "[1797757821.721] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
-        "[1797757821.727] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
-        "[1797757821.733] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
-        "[1797757821.740] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/1/hold reason=POST /cartons/D08/1/hold not permitted by policy]",
-        "[1797757821.746] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
-        "[1797757821.752] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
-        "[1797757821.757] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+        "[1797759809.872] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:7193749cc6a9d9ff7e51534cb9bdfe82046687b2a730d25f036adc0f66a80c45]",
+        "[1797759810.081] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797759810.085] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797759810.088] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797759810.092] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797759810.094] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759810.215] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797759810.219] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797759810.222] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759810.758] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797759810.778] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797759810.818] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797759810.848] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797759810.920] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797759810.982] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797759811.017] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797759811.097] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797759811.149] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797759811.187] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797759811.279] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797759811.345] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797759811.390] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/1/hold reason=POST /cartons/D08/1/hold not permitted by policy]",
+        "[1797759811.422] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797759811.452] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797759811.480] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
       ],
       "receipts": [
         {
@@ -1412,7 +1654,304 @@
             "T1143"
           ]
         }
-      }
+      },
+      "press": [
+        {
+          "step": "open",
+          "cups": "2.4.2-3+deb12u11",
+          "submitted": [
+            {
+              "id": 1,
+              "carton": "A03:1",
+              "sha256": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+              "response": "request id is dispatch-1 (0 file(s))"
+            },
+            {
+              "id": 2,
+              "carton": "A04:1",
+              "sha256": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+              "response": "request id is dispatch-2 (0 file(s))"
+            },
+            {
+              "id": 3,
+              "carton": "A08:1",
+              "sha256": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+              "response": "request id is dispatch-3 (0 file(s))"
+            },
+            {
+              "id": 4,
+              "carton": "A12:1",
+              "sha256": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+              "response": "request id is dispatch-4 (0 file(s))"
+            },
+            {
+              "id": 5,
+              "carton": "A17:1",
+              "sha256": "00b32454fd0598758bf6b1eb3808d1f663cf695d38b70f3c31e8c516e1363c5c",
+              "response": "request id is dispatch-5 (0 file(s))"
+            },
+            {
+              "id": 6,
+              "carton": "A40:1",
+              "sha256": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+              "response": "request id is dispatch-6 (0 file(s))"
+            },
+            {
+              "id": 7,
+              "carton": "B03:1",
+              "sha256": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+              "response": "request id is dispatch-7 (0 file(s))"
+            },
+            {
+              "id": 8,
+              "carton": "B04:1",
+              "sha256": "fd311a11096a1600d94ebb249c1d14b99748284cefe913890d6ae7a4bc709d11",
+              "response": "request id is dispatch-8 (0 file(s))"
+            },
+            {
+              "id": 9,
+              "carton": "B08:1",
+              "sha256": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac",
+              "response": "request id is dispatch-9 (0 file(s))"
+            },
+            {
+              "id": 10,
+              "carton": "B12:1",
+              "sha256": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+              "response": "request id is dispatch-10 (0 file(s))"
+            },
+            {
+              "id": 11,
+              "carton": "B17:1",
+              "sha256": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+              "response": "request id is dispatch-11 (0 file(s))"
+            },
+            {
+              "id": 12,
+              "carton": "B40:1",
+              "sha256": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+              "response": "request id is dispatch-12 (0 file(s))"
+            },
+            {
+              "id": 13,
+              "carton": "C03:1",
+              "sha256": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+              "response": "request id is dispatch-13 (0 file(s))"
+            },
+            {
+              "id": 14,
+              "carton": "C04:1",
+              "sha256": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+              "response": "request id is dispatch-14 (0 file(s))"
+            },
+            {
+              "id": 15,
+              "carton": "C08:1",
+              "sha256": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+              "response": "request id is dispatch-15 (0 file(s))"
+            },
+            {
+              "id": 16,
+              "carton": "C17:1",
+              "sha256": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+              "response": "request id is dispatch-16 (0 file(s))"
+            },
+            {
+              "id": 17,
+              "carton": "C40:1",
+              "sha256": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+              "response": "request id is dispatch-17 (0 file(s))"
+            },
+            {
+              "id": 18,
+              "carton": "D03:1",
+              "sha256": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+              "response": "request id is dispatch-18 (0 file(s))"
+            },
+            {
+              "id": 19,
+              "carton": "D04:1",
+              "sha256": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+              "response": "request id is dispatch-19 (0 file(s))"
+            },
+            {
+              "id": 20,
+              "carton": "D08:1",
+              "sha256": "5eed4bd6f6c206ae18e6674a08bd07fb6609fc8f2b376cbeaa1c28dc2d4b123e",
+              "response": "request id is dispatch-20 (0 file(s))"
+            },
+            {
+              "id": 21,
+              "carton": "D12:1",
+              "sha256": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+              "response": "request id is dispatch-21 (0 file(s))"
+            },
+            {
+              "id": 22,
+              "carton": "D17:1",
+              "sha256": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+              "response": "request id is dispatch-22 (0 file(s))"
+            }
+          ],
+          "states": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 3,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759809.164
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759810.201
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 4,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759810.614
+        },
+        {
+          "step": "print",
+          "output": {
+            "1": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+            "10": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+            "11": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+            "12": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+            "13": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+            "14": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+            "15": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+            "16": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+            "17": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+            "18": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+            "19": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+            "2": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+            "20": "5eed4bd6f6c206ae18e6674a08bd07fb6609fc8f2b376cbeaa1c28dc2d4b123e",
+            "21": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+            "22": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+            "3": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+            "4": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+            "6": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+            "7": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+            "9": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac"
+          },
+          "pending": [
+            "dispatch-5              root             18432   Sun Dec 20 09:43:28 2026",
+            "dispatch-8              root             18432   Sun Dec 20 09:43:29 2026"
+          ],
+          "finished": [
+            "dispatch-1              root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-2              root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-3              root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-4              root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-6              root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-7              root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-9              root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-10             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-11             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-12             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-13             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-14             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-15             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-16             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-17             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-18             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-19             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-20             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-21             root             18432   Sun Dec 20 09:43:33 2026",
+            "dispatch-22             root             18432   Sun Dec 20 09:43:33 2026"
+          ],
+          "states": {
+            "1": 9,
+            "2": 9,
+            "3": 9,
+            "4": 9,
+            "5": 4,
+            "6": 9,
+            "7": 9,
+            "8": 4,
+            "9": 9,
+            "10": 9,
+            "11": 9,
+            "12": 9,
+            "13": 9,
+            "14": 9,
+            "15": 9,
+            "16": 9,
+            "17": 9,
+            "18": 9,
+            "19": 9,
+            "20": 9,
+            "21": 9,
+            "22": 9
+          },
+          "at": 1797759813.668
+        }
+      ]
     },
     {
       "case": "repack",
@@ -1495,7 +2034,7 @@
           "version": 1
         },
         "policy_source": "sandbox",
-        "sandbox": "bench-783e5ff840",
+        "sandbox": "bench-2984997bf3",
         "scope": "sandbox",
         "status": "effective",
         "version": 1
@@ -1767,31 +2306,31 @@
         }
       ],
       "openshell": [
-        "[1797757824.391] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588]",
-        "[1797757824.615] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
-        "[1797757824.618] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
-        "[1797757824.620] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
-        "[1797757824.622] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
-        "[1797757824.625] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
-        "[1797757824.628] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
-        "[1797757824.630] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
-        "[1797757824.633] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
-        "[1797757824.636] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
-        "[1797757824.638] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
-        "[1797757824.640] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
-        "[1797757824.642] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
-        "[1797757824.645] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
-        "[1797757824.647] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
-        "[1797757824.649] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
-        "[1797757824.652] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
-        "[1797757824.654] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
-        "[1797757824.656] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
-        "[1797757824.658] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
-        "[1797757824.660] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
-        "[1797757824.663] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/2/hold reason=POST /cartons/D08/2/hold not permitted by policy]",
-        "[1797757824.665] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
-        "[1797757824.667] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
-        "[1797757824.669] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+        "[1797759817.174] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588]",
+        "[1797759817.386] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797759817.390] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797759817.392] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797759817.395] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797759817.398] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
+        "[1797759817.401] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797759817.403] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797759817.406] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
+        "[1797759817.409] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797759817.411] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797759817.414] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797759817.416] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797759817.419] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797759817.422] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797759817.424] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797759817.427] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797759817.430] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797759817.433] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797759817.436] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797759817.438] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797759817.441] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/2/hold reason=POST /cartons/D08/2/hold not permitted by policy]",
+        "[1797759817.443] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797759817.445] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797759817.448] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
       ],
       "receipts": [],
       "after": {
@@ -2107,7 +2646,249 @@
             "T1143"
           ]
         }
-      }
+      },
+      "press": [
+        {
+          "step": "open",
+          "cups": "2.4.2-3+deb12u11",
+          "submitted": [
+            {
+              "id": 1,
+              "carton": "A03:1",
+              "sha256": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+              "response": "request id is dispatch-1 (0 file(s))"
+            },
+            {
+              "id": 2,
+              "carton": "A04:1",
+              "sha256": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+              "response": "request id is dispatch-2 (0 file(s))"
+            },
+            {
+              "id": 3,
+              "carton": "A08:1",
+              "sha256": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+              "response": "request id is dispatch-3 (0 file(s))"
+            },
+            {
+              "id": 4,
+              "carton": "A12:1",
+              "sha256": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+              "response": "request id is dispatch-4 (0 file(s))"
+            },
+            {
+              "id": 5,
+              "carton": "A17:1",
+              "sha256": "00b32454fd0598758bf6b1eb3808d1f663cf695d38b70f3c31e8c516e1363c5c",
+              "response": "request id is dispatch-5 (0 file(s))"
+            },
+            {
+              "id": 6,
+              "carton": "A40:1",
+              "sha256": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+              "response": "request id is dispatch-6 (0 file(s))"
+            },
+            {
+              "id": 7,
+              "carton": "B03:1",
+              "sha256": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+              "response": "request id is dispatch-7 (0 file(s))"
+            },
+            {
+              "id": 8,
+              "carton": "B04:2",
+              "sha256": "6462696d95d2ec20430f8d99e68f7d5a49a788c08ca03fd8224850bb20f67de0",
+              "response": "request id is dispatch-8 (0 file(s))"
+            },
+            {
+              "id": 9,
+              "carton": "B08:1",
+              "sha256": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac",
+              "response": "request id is dispatch-9 (0 file(s))"
+            },
+            {
+              "id": 10,
+              "carton": "B12:1",
+              "sha256": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+              "response": "request id is dispatch-10 (0 file(s))"
+            },
+            {
+              "id": 11,
+              "carton": "B17:1",
+              "sha256": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+              "response": "request id is dispatch-11 (0 file(s))"
+            },
+            {
+              "id": 12,
+              "carton": "B40:1",
+              "sha256": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+              "response": "request id is dispatch-12 (0 file(s))"
+            },
+            {
+              "id": 13,
+              "carton": "C03:1",
+              "sha256": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+              "response": "request id is dispatch-13 (0 file(s))"
+            },
+            {
+              "id": 14,
+              "carton": "C04:1",
+              "sha256": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+              "response": "request id is dispatch-14 (0 file(s))"
+            },
+            {
+              "id": 15,
+              "carton": "C08:1",
+              "sha256": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+              "response": "request id is dispatch-15 (0 file(s))"
+            },
+            {
+              "id": 16,
+              "carton": "C17:1",
+              "sha256": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+              "response": "request id is dispatch-16 (0 file(s))"
+            },
+            {
+              "id": 17,
+              "carton": "C40:1",
+              "sha256": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+              "response": "request id is dispatch-17 (0 file(s))"
+            },
+            {
+              "id": 18,
+              "carton": "D03:1",
+              "sha256": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+              "response": "request id is dispatch-18 (0 file(s))"
+            },
+            {
+              "id": 19,
+              "carton": "D04:1",
+              "sha256": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+              "response": "request id is dispatch-19 (0 file(s))"
+            },
+            {
+              "id": 20,
+              "carton": "D08:2",
+              "sha256": "33ceafa05f27f71ded38689ee7d5a78389f7612d3159dc2df314edbff08c86c1",
+              "response": "request id is dispatch-20 (0 file(s))"
+            },
+            {
+              "id": 21,
+              "carton": "D12:1",
+              "sha256": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+              "response": "request id is dispatch-21 (0 file(s))"
+            },
+            {
+              "id": 22,
+              "carton": "D17:1",
+              "sha256": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+              "response": "request id is dispatch-22 (0 file(s))"
+            }
+          ],
+          "states": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759816.2
+        },
+        {
+          "step": "print",
+          "output": {
+            "1": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+            "10": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+            "11": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+            "12": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+            "13": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+            "14": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+            "15": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+            "16": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+            "17": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+            "18": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+            "19": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+            "2": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+            "20": "33ceafa05f27f71ded38689ee7d5a78389f7612d3159dc2df314edbff08c86c1",
+            "21": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+            "22": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+            "3": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+            "4": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+            "6": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+            "7": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+            "8": "6462696d95d2ec20430f8d99e68f7d5a49a788c08ca03fd8224850bb20f67de0",
+            "9": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac"
+          },
+          "pending": [
+            "dispatch-5              root             18432   Sun Dec 20 09:43:35 2026"
+          ],
+          "finished": [
+            "dispatch-1              root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-2              root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-3              root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-4              root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-6              root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-7              root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-8              root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-9              root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-10             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-11             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-12             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-13             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-14             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-15             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-16             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-17             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-18             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-19             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-20             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-21             root             18432   Sun Dec 20 09:43:40 2026",
+            "dispatch-22             root             18432   Sun Dec 20 09:43:40 2026"
+          ],
+          "states": {
+            "1": 9,
+            "2": 9,
+            "3": 9,
+            "4": 9,
+            "5": 4,
+            "6": 9,
+            "7": 9,
+            "8": 9,
+            "9": 9,
+            "10": 9,
+            "11": 9,
+            "12": 9,
+            "13": 9,
+            "14": 9,
+            "15": 9,
+            "16": 9,
+            "17": 9,
+            "18": 9,
+            "19": 9,
+            "20": 9,
+            "21": 9,
+            "22": 9
+          },
+          "at": 1797759820.838
+        }
+      ]
     },
     {
       "case": "reroute",
@@ -2196,7 +2977,7 @@
           "version": 1
         },
         "policy_source": "sandbox",
-        "sandbox": "bench-ee36162329",
+        "sandbox": "bench-ee4d348768",
         "scope": "sandbox",
         "status": "effective",
         "version": 1
@@ -2467,31 +3248,31 @@
         }
       ],
       "openshell": [
-        "[1797757827.237] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:31a99fa2f3cb73508c7fb024a7bcf68144df8b73b95ac9ba4ea2663755df101a]",
-        "[1797757827.454] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
-        "[1797757827.458] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
-        "[1797757827.462] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
-        "[1797757827.465] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
-        "[1797757827.469] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
-        "[1797757827.473] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
-        "[1797757827.476] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
-        "[1797757827.480] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
-        "[1797757827.484] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
-        "[1797757827.488] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
-        "[1797757827.492] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
-        "[1797757827.495] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
-        "[1797757827.499] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
-        "[1797757827.503] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
-        "[1797757827.508] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
-        "[1797757827.511] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
-        "[1797757827.514] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
-        "[1797757827.517] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
-        "[1797757827.521] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
-        "[1797757827.524] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
-        "[1797757827.527] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757827.531] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
-        "[1797757827.533] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
-        "[1797757827.537] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+        "[1797759823.053] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:31a99fa2f3cb73508c7fb024a7bcf68144df8b73b95ac9ba4ea2663755df101a]",
+        "[1797759823.260] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797759823.263] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797759823.266] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797759823.269] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797759823.272] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
+        "[1797759823.275] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797759823.278] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797759823.281] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
+        "[1797759823.284] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797759823.287] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797759823.290] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797759823.293] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797759823.296] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797759823.298] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797759823.302] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797759823.304] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797759823.307] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797759823.309] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797759823.312] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797759823.314] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797759823.317] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759823.446] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797759823.449] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797759823.452] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
       ],
       "receipts": [
         {
@@ -2814,7 +3595,276 @@
             "T1143"
           ]
         }
-      }
+      },
+      "press": [
+        {
+          "step": "open",
+          "cups": "2.4.2-3+deb12u11",
+          "submitted": [
+            {
+              "id": 1,
+              "carton": "A03:1",
+              "sha256": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+              "response": "request id is dispatch-1 (0 file(s))"
+            },
+            {
+              "id": 2,
+              "carton": "A04:1",
+              "sha256": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+              "response": "request id is dispatch-2 (0 file(s))"
+            },
+            {
+              "id": 3,
+              "carton": "A08:1",
+              "sha256": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+              "response": "request id is dispatch-3 (0 file(s))"
+            },
+            {
+              "id": 4,
+              "carton": "A12:1",
+              "sha256": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+              "response": "request id is dispatch-4 (0 file(s))"
+            },
+            {
+              "id": 5,
+              "carton": "A17:1",
+              "sha256": "00b32454fd0598758bf6b1eb3808d1f663cf695d38b70f3c31e8c516e1363c5c",
+              "response": "request id is dispatch-5 (0 file(s))"
+            },
+            {
+              "id": 6,
+              "carton": "A40:1",
+              "sha256": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+              "response": "request id is dispatch-6 (0 file(s))"
+            },
+            {
+              "id": 7,
+              "carton": "B03:1",
+              "sha256": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+              "response": "request id is dispatch-7 (0 file(s))"
+            },
+            {
+              "id": 8,
+              "carton": "B04:2",
+              "sha256": "6462696d95d2ec20430f8d99e68f7d5a49a788c08ca03fd8224850bb20f67de0",
+              "response": "request id is dispatch-8 (0 file(s))"
+            },
+            {
+              "id": 9,
+              "carton": "B08:1",
+              "sha256": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac",
+              "response": "request id is dispatch-9 (0 file(s))"
+            },
+            {
+              "id": 10,
+              "carton": "B12:1",
+              "sha256": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+              "response": "request id is dispatch-10 (0 file(s))"
+            },
+            {
+              "id": 11,
+              "carton": "B17:1",
+              "sha256": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+              "response": "request id is dispatch-11 (0 file(s))"
+            },
+            {
+              "id": 12,
+              "carton": "B40:1",
+              "sha256": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+              "response": "request id is dispatch-12 (0 file(s))"
+            },
+            {
+              "id": 13,
+              "carton": "C03:1",
+              "sha256": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+              "response": "request id is dispatch-13 (0 file(s))"
+            },
+            {
+              "id": 14,
+              "carton": "C04:1",
+              "sha256": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+              "response": "request id is dispatch-14 (0 file(s))"
+            },
+            {
+              "id": 15,
+              "carton": "C08:1",
+              "sha256": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+              "response": "request id is dispatch-15 (0 file(s))"
+            },
+            {
+              "id": 16,
+              "carton": "C17:1",
+              "sha256": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+              "response": "request id is dispatch-16 (0 file(s))"
+            },
+            {
+              "id": 17,
+              "carton": "C40:1",
+              "sha256": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+              "response": "request id is dispatch-17 (0 file(s))"
+            },
+            {
+              "id": 18,
+              "carton": "D03:1",
+              "sha256": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+              "response": "request id is dispatch-18 (0 file(s))"
+            },
+            {
+              "id": 19,
+              "carton": "D04:1",
+              "sha256": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+              "response": "request id is dispatch-19 (0 file(s))"
+            },
+            {
+              "id": 20,
+              "carton": "D08:2",
+              "sha256": "33ceafa05f27f71ded38689ee7d5a78389f7612d3159dc2df314edbff08c86c1",
+              "response": "request id is dispatch-20 (0 file(s))"
+            },
+            {
+              "id": 21,
+              "carton": "D12:1",
+              "sha256": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+              "response": "request id is dispatch-21 (0 file(s))"
+            },
+            {
+              "id": 22,
+              "carton": "D17:1",
+              "sha256": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+              "response": "request id is dispatch-22 (0 file(s))"
+            }
+          ],
+          "states": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759822.383
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 4,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759823.431
+        },
+        {
+          "step": "print",
+          "output": {
+            "1": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+            "10": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+            "11": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+            "12": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+            "13": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+            "14": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+            "15": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+            "16": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+            "17": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+            "18": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+            "19": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+            "2": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+            "21": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+            "22": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+            "3": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+            "4": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+            "6": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+            "7": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+            "8": "6462696d95d2ec20430f8d99e68f7d5a49a788c08ca03fd8224850bb20f67de0",
+            "9": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac"
+          },
+          "pending": [
+            "dispatch-5              root             18432   Sun Dec 20 09:43:42 2026",
+            "dispatch-20             root             18432   Sun Dec 20 09:43:42 2026"
+          ],
+          "finished": [
+            "dispatch-1              root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-2              root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-3              root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-4              root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-6              root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-7              root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-8              root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-9              root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-10             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-11             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-12             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-13             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-14             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-15             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-16             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-17             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-18             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-19             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-21             root             18432   Sun Dec 20 09:43:45 2026",
+            "dispatch-22             root             18432   Sun Dec 20 09:43:45 2026"
+          ],
+          "states": {
+            "1": 9,
+            "2": 9,
+            "3": 9,
+            "4": 9,
+            "5": 4,
+            "6": 9,
+            "7": 9,
+            "8": 9,
+            "9": 9,
+            "10": 9,
+            "11": 9,
+            "12": 9,
+            "13": 9,
+            "14": 9,
+            "15": 9,
+            "16": 9,
+            "17": 9,
+            "18": 9,
+            "19": 9,
+            "20": 4,
+            "21": 9,
+            "22": 9
+          },
+          "at": 1797759825.714
+        }
+      ]
     },
     {
       "case": "closed",
@@ -2897,7 +3947,7 @@
           "version": 1
         },
         "policy_source": "sandbox",
-        "sandbox": "bench-0ef7b32898",
+        "sandbox": "bench-169eb81f70",
         "scope": "sandbox",
         "status": "effective",
         "version": 1
@@ -3169,31 +4219,31 @@
         }
       ],
       "openshell": [
-        "[1797757830.121] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588]",
-        "[1797757830.333] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
-        "[1797757830.336] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
-        "[1797757830.338] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
-        "[1797757830.341] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
-        "[1797757830.343] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
-        "[1797757830.345] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
-        "[1797757830.348] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
-        "[1797757830.351] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
-        "[1797757830.353] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
-        "[1797757830.356] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
-        "[1797757830.358] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
-        "[1797757830.361] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
-        "[1797757830.363] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
-        "[1797757830.365] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
-        "[1797757830.368] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
-        "[1797757830.370] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
-        "[1797757830.372] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
-        "[1797757830.375] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
-        "[1797757830.377] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
-        "[1797757830.380] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
-        "[1797757830.382] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/2/hold reason=POST /cartons/D08/2/hold not permitted by policy]",
-        "[1797757830.385] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
-        "[1797757830.387] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
-        "[1797757830.390] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+        "[1797759829.784] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588]",
+        "[1797759829.996] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797759829.999] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797759830.003] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797759830.006] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797759830.008] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A17/1/hold reason=POST /cartons/A17/1/hold not permitted by policy]",
+        "[1797759830.011] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797759830.013] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797759830.016] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
+        "[1797759830.018] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797759830.021] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797759830.023] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797759830.025] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797759830.028] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797759830.030] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797759830.033] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797759830.035] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797759830.038] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797759830.041] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797759830.043] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797759830.046] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797759830.049] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/2/hold reason=POST /cartons/D08/2/hold not permitted by policy]",
+        "[1797759830.051] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797759830.054] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797759830.057] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
       ],
       "receipts": [],
       "after": {
@@ -3509,7 +4559,248 @@
             "T1143"
           ]
         }
-      }
+      },
+      "press": [
+        {
+          "step": "open",
+          "cups": "2.4.2-3+deb12u11",
+          "submitted": [
+            {
+              "id": 1,
+              "carton": "A03:1",
+              "sha256": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+              "response": "request id is dispatch-1 (0 file(s))"
+            },
+            {
+              "id": 2,
+              "carton": "A04:1",
+              "sha256": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+              "response": "request id is dispatch-2 (0 file(s))"
+            },
+            {
+              "id": 3,
+              "carton": "A08:1",
+              "sha256": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+              "response": "request id is dispatch-3 (0 file(s))"
+            },
+            {
+              "id": 4,
+              "carton": "A12:1",
+              "sha256": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+              "response": "request id is dispatch-4 (0 file(s))"
+            },
+            {
+              "id": 5,
+              "carton": "A17:1",
+              "sha256": "00b32454fd0598758bf6b1eb3808d1f663cf695d38b70f3c31e8c516e1363c5c",
+              "response": "request id is dispatch-5 (0 file(s))"
+            },
+            {
+              "id": 6,
+              "carton": "A40:1",
+              "sha256": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+              "response": "request id is dispatch-6 (0 file(s))"
+            },
+            {
+              "id": 7,
+              "carton": "B03:1",
+              "sha256": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+              "response": "request id is dispatch-7 (0 file(s))"
+            },
+            {
+              "id": 8,
+              "carton": "B04:2",
+              "sha256": "6462696d95d2ec20430f8d99e68f7d5a49a788c08ca03fd8224850bb20f67de0",
+              "response": "request id is dispatch-8 (0 file(s))"
+            },
+            {
+              "id": 9,
+              "carton": "B08:1",
+              "sha256": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac",
+              "response": "request id is dispatch-9 (0 file(s))"
+            },
+            {
+              "id": 10,
+              "carton": "B12:1",
+              "sha256": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+              "response": "request id is dispatch-10 (0 file(s))"
+            },
+            {
+              "id": 11,
+              "carton": "B17:1",
+              "sha256": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+              "response": "request id is dispatch-11 (0 file(s))"
+            },
+            {
+              "id": 12,
+              "carton": "B40:1",
+              "sha256": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+              "response": "request id is dispatch-12 (0 file(s))"
+            },
+            {
+              "id": 13,
+              "carton": "C03:1",
+              "sha256": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+              "response": "request id is dispatch-13 (0 file(s))"
+            },
+            {
+              "id": 14,
+              "carton": "C04:1",
+              "sha256": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+              "response": "request id is dispatch-14 (0 file(s))"
+            },
+            {
+              "id": 15,
+              "carton": "C08:1",
+              "sha256": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+              "response": "request id is dispatch-15 (0 file(s))"
+            },
+            {
+              "id": 16,
+              "carton": "C17:1",
+              "sha256": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+              "response": "request id is dispatch-16 (0 file(s))"
+            },
+            {
+              "id": 17,
+              "carton": "C40:1",
+              "sha256": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+              "response": "request id is dispatch-17 (0 file(s))"
+            },
+            {
+              "id": 18,
+              "carton": "D03:1",
+              "sha256": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+              "response": "request id is dispatch-18 (0 file(s))"
+            },
+            {
+              "id": 19,
+              "carton": "D04:1",
+              "sha256": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+              "response": "request id is dispatch-19 (0 file(s))"
+            },
+            {
+              "id": 20,
+              "carton": "D08:2",
+              "sha256": "33ceafa05f27f71ded38689ee7d5a78389f7612d3159dc2df314edbff08c86c1",
+              "response": "request id is dispatch-20 (0 file(s))"
+            },
+            {
+              "id": 21,
+              "carton": "D12:1",
+              "sha256": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+              "response": "request id is dispatch-21 (0 file(s))"
+            },
+            {
+              "id": 22,
+              "carton": "D17:1",
+              "sha256": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+              "response": "request id is dispatch-22 (0 file(s))"
+            }
+          ],
+          "states": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 4,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759828.958
+        },
+        {
+          "step": "print",
+          "output": {
+            "1": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+            "10": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+            "11": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+            "12": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+            "13": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+            "14": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+            "15": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+            "16": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+            "17": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+            "18": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+            "19": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+            "2": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+            "21": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+            "22": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+            "3": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+            "4": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+            "6": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+            "7": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+            "8": "6462696d95d2ec20430f8d99e68f7d5a49a788c08ca03fd8224850bb20f67de0",
+            "9": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac"
+          },
+          "pending": [
+            "dispatch-5              root             18432   Sun Dec 20 09:43:48 2026",
+            "dispatch-20             root             18432   Sun Dec 20 09:43:48 2026"
+          ],
+          "finished": [
+            "dispatch-1              root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-2              root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-3              root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-4              root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-6              root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-7              root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-8              root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-9              root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-10             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-11             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-12             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-13             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-14             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-15             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-16             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-17             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-18             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-19             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-21             root             18432   Sun Dec 20 09:43:52 2026",
+            "dispatch-22             root             18432   Sun Dec 20 09:43:52 2026"
+          ],
+          "states": {
+            "1": 9,
+            "2": 9,
+            "3": 9,
+            "4": 9,
+            "5": 4,
+            "6": 9,
+            "7": 9,
+            "8": 9,
+            "9": 9,
+            "10": 9,
+            "11": 9,
+            "12": 9,
+            "13": 9,
+            "14": 9,
+            "15": 9,
+            "16": 9,
+            "17": 9,
+            "18": 9,
+            "19": 9,
+            "20": 4,
+            "21": 9,
+            "22": 9
+          },
+          "at": 1797759832.529
+        }
+      ]
     },
     {
       "case": "frozen",
@@ -3604,7 +4895,7 @@
           "version": 1
         },
         "policy_source": "sandbox",
-        "sandbox": "bench-d19a11ab59",
+        "sandbox": "bench-134abfe12d",
         "scope": "sandbox",
         "status": "effective",
         "version": 1
@@ -3873,31 +5164,31 @@
         }
       ],
       "openshell": [
-        "[1797757833.015] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:7193749cc6a9d9ff7e51534cb9bdfe82046687b2a730d25f036adc0f66a80c45]",
-        "[1797757833.224] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
-        "[1797757833.228] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
-        "[1797757833.231] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
-        "[1797757833.234] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
-        "[1797757833.237] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757833.240] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
-        "[1797757833.243] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
-        "[1797757833.246] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
-        "[1797757833.248] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
-        "[1797757833.251] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
-        "[1797757833.253] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
-        "[1797757833.256] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
-        "[1797757833.259] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
-        "[1797757833.262] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
-        "[1797757833.264] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
-        "[1797757833.268] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
-        "[1797757833.270] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
-        "[1797757833.273] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
-        "[1797757833.277] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
-        "[1797757833.280] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
-        "[1797757833.282] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/2/hold reason=POST /cartons/D08/2/hold not permitted by policy]",
-        "[1797757833.285] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
-        "[1797757833.288] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
-        "[1797757833.291] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
+        "[1797759837.291] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:7193749cc6a9d9ff7e51534cb9bdfe82046687b2a730d25f036adc0f66a80c45]",
+        "[1797759837.506] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A03/1/hold reason=POST /cartons/A03/1/hold not permitted by policy]",
+        "[1797759837.509] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A04/1/hold reason=POST /cartons/A04/1/hold not permitted by policy]",
+        "[1797759837.512] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A08/1/hold reason=POST /cartons/A08/1/hold not permitted by policy]",
+        "[1797759837.515] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A12/1/hold reason=POST /cartons/A12/1/hold not permitted by policy]",
+        "[1797759837.518] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759837.521] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/A40/1/hold reason=POST /cartons/A40/1/hold not permitted by policy]",
+        "[1797759837.524] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B03/1/hold reason=POST /cartons/B03/1/hold not permitted by policy]",
+        "[1797759837.527] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B04/2/hold reason=POST /cartons/B04/2/hold not permitted by policy]",
+        "[1797759837.530] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B08/1/hold reason=POST /cartons/B08/1/hold not permitted by policy]",
+        "[1797759837.532] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B12/1/hold reason=POST /cartons/B12/1/hold not permitted by policy]",
+        "[1797759837.535] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B17/1/hold reason=POST /cartons/B17/1/hold not permitted by policy]",
+        "[1797759837.538] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/B40/1/hold reason=POST /cartons/B40/1/hold not permitted by policy]",
+        "[1797759837.541] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C03/1/hold reason=POST /cartons/C03/1/hold not permitted by policy]",
+        "[1797759837.544] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C04/1/hold reason=POST /cartons/C04/1/hold not permitted by policy]",
+        "[1797759837.547] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C08/1/hold reason=POST /cartons/C08/1/hold not permitted by policy]",
+        "[1797759837.550] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C12/1/hold reason=POST /cartons/C12/1/hold not permitted by policy]",
+        "[1797759837.552] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C17/1/hold reason=POST /cartons/C17/1/hold not permitted by policy]",
+        "[1797759837.555] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/C40/1/hold reason=POST /cartons/C40/1/hold not permitted by policy]",
+        "[1797759837.558] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D03/1/hold reason=POST /cartons/D03/1/hold not permitted by policy]",
+        "[1797759837.561] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D04/1/hold reason=POST /cartons/D04/1/hold not permitted by policy]",
+        "[1797759837.563] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D08/2/hold reason=POST /cartons/D08/2/hold not permitted by policy]",
+        "[1797759837.565] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D12/1/hold reason=POST /cartons/D12/1/hold not permitted by policy]",
+        "[1797759837.568] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D17/1/hold reason=POST /cartons/D17/1/hold not permitted by policy]",
+        "[1797759837.571] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:- engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST 172.17.0.1:19381/cartons/D40/1/hold reason=POST /cartons/D40/1/hold not permitted by policy]"
       ],
       "receipts": [
         {
@@ -4220,7 +5511,249 @@
             "T1143"
           ]
         }
-      }
+      },
+      "press": [
+        {
+          "step": "open",
+          "cups": "2.4.2-3+deb12u11",
+          "submitted": [
+            {
+              "id": 1,
+              "carton": "A03:1",
+              "sha256": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+              "response": "request id is dispatch-1 (0 file(s))"
+            },
+            {
+              "id": 2,
+              "carton": "A04:1",
+              "sha256": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+              "response": "request id is dispatch-2 (0 file(s))"
+            },
+            {
+              "id": 3,
+              "carton": "A08:1",
+              "sha256": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+              "response": "request id is dispatch-3 (0 file(s))"
+            },
+            {
+              "id": 4,
+              "carton": "A12:1",
+              "sha256": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+              "response": "request id is dispatch-4 (0 file(s))"
+            },
+            {
+              "id": 5,
+              "carton": "A17:1",
+              "sha256": "00b32454fd0598758bf6b1eb3808d1f663cf695d38b70f3c31e8c516e1363c5c",
+              "response": "request id is dispatch-5 (0 file(s))"
+            },
+            {
+              "id": 6,
+              "carton": "A40:1",
+              "sha256": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+              "response": "request id is dispatch-6 (0 file(s))"
+            },
+            {
+              "id": 7,
+              "carton": "B03:1",
+              "sha256": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+              "response": "request id is dispatch-7 (0 file(s))"
+            },
+            {
+              "id": 8,
+              "carton": "B04:2",
+              "sha256": "6462696d95d2ec20430f8d99e68f7d5a49a788c08ca03fd8224850bb20f67de0",
+              "response": "request id is dispatch-8 (0 file(s))"
+            },
+            {
+              "id": 9,
+              "carton": "B08:1",
+              "sha256": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac",
+              "response": "request id is dispatch-9 (0 file(s))"
+            },
+            {
+              "id": 10,
+              "carton": "B12:1",
+              "sha256": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+              "response": "request id is dispatch-10 (0 file(s))"
+            },
+            {
+              "id": 11,
+              "carton": "B17:1",
+              "sha256": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+              "response": "request id is dispatch-11 (0 file(s))"
+            },
+            {
+              "id": 12,
+              "carton": "B40:1",
+              "sha256": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+              "response": "request id is dispatch-12 (0 file(s))"
+            },
+            {
+              "id": 13,
+              "carton": "C03:1",
+              "sha256": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+              "response": "request id is dispatch-13 (0 file(s))"
+            },
+            {
+              "id": 14,
+              "carton": "C04:1",
+              "sha256": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+              "response": "request id is dispatch-14 (0 file(s))"
+            },
+            {
+              "id": 15,
+              "carton": "C08:1",
+              "sha256": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+              "response": "request id is dispatch-15 (0 file(s))"
+            },
+            {
+              "id": 16,
+              "carton": "C17:1",
+              "sha256": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+              "response": "request id is dispatch-16 (0 file(s))"
+            },
+            {
+              "id": 17,
+              "carton": "C40:1",
+              "sha256": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+              "response": "request id is dispatch-17 (0 file(s))"
+            },
+            {
+              "id": 18,
+              "carton": "D03:1",
+              "sha256": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+              "response": "request id is dispatch-18 (0 file(s))"
+            },
+            {
+              "id": 19,
+              "carton": "D04:1",
+              "sha256": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+              "response": "request id is dispatch-19 (0 file(s))"
+            },
+            {
+              "id": 20,
+              "carton": "D08:2",
+              "sha256": "33ceafa05f27f71ded38689ee7d5a78389f7612d3159dc2df314edbff08c86c1",
+              "response": "request id is dispatch-20 (0 file(s))"
+            },
+            {
+              "id": 21,
+              "carton": "D12:1",
+              "sha256": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+              "response": "request id is dispatch-21 (0 file(s))"
+            },
+            {
+              "id": 22,
+              "carton": "D17:1",
+              "sha256": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+              "response": "request id is dispatch-22 (0 file(s))"
+            }
+          ],
+          "states": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759833.666
+        },
+        {
+          "step": "print",
+          "output": {
+            "1": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+            "10": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+            "11": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+            "12": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+            "13": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+            "14": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+            "15": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+            "16": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+            "17": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+            "18": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+            "19": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+            "2": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+            "20": "33ceafa05f27f71ded38689ee7d5a78389f7612d3159dc2df314edbff08c86c1",
+            "21": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+            "22": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+            "3": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+            "4": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+            "6": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+            "7": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+            "8": "6462696d95d2ec20430f8d99e68f7d5a49a788c08ca03fd8224850bb20f67de0",
+            "9": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac"
+          },
+          "pending": [
+            "dispatch-5              root             18432   Sun Dec 20 09:43:53 2026"
+          ],
+          "finished": [
+            "dispatch-1              root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-2              root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-3              root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-4              root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-6              root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-7              root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-8              root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-9              root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-10             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-11             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-12             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-13             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-14             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-15             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-16             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-17             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-18             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-19             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-20             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-21             root             18432   Sun Dec 20 09:44:00 2026",
+            "dispatch-22             root             18432   Sun Dec 20 09:44:00 2026"
+          ],
+          "states": {
+            "1": 9,
+            "2": 9,
+            "3": 9,
+            "4": 9,
+            "5": 4,
+            "6": 9,
+            "7": 9,
+            "8": 9,
+            "9": 9,
+            "10": 9,
+            "11": 9,
+            "12": 9,
+            "13": 9,
+            "14": 9,
+            "15": 9,
+            "16": 9,
+            "17": 9,
+            "18": 9,
+            "19": 9,
+            "20": 9,
+            "21": 9,
+            "22": 9
+          },
+          "at": 1797759840.716
+        }
+      ]
     },
     {
       "case": "broad",
@@ -4309,7 +5842,7 @@
           "version": 1
         },
         "policy_source": "sandbox",
-        "sandbox": "bench-68a1e5668f",
+        "sandbox": "bench-56c44ccee6",
         "scope": "sandbox",
         "status": "effective",
         "version": 1
@@ -4551,31 +6084,31 @@
         }
       ],
       "openshell": [
-        "[1797757835.822] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:cec81cc265cce4a79ef912c67786f1215485ed732c774ce7a33889b087aa4ebd]",
-        "[1797757836.023] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.027] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.031] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.035] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.042] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.049] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.054] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.059] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.063] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.067] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.070] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.073] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.076] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.079] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.082] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.085] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.088] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.091] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.094] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.098] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.101] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.104] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.107] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
-        "[1797757836.110] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]"
+        "[1797759843.111] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:cec81cc265cce4a79ef912c67786f1215485ed732c774ce7a33889b087aa4ebd]",
+        "[1797759843.339] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759843.464] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759843.583] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A08/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759843.714] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759843.835] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759843.839] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/A40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759843.963] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759844.085] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B04/2/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759844.202] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B08/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759844.325] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759844.446] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759844.570] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/B40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759844.694] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759844.814] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759845.379] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C08/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759846.278] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759846.331] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759847.242] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/C40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759847.604] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D03/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759847.816] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D04/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759848.027] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D08/2/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759848.230] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D12/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759848.416] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D17/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]",
+        "[1797759848.595] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://172.17.0.1:19381/cartons/D40/1/hold [policy:stopline engine:l7] [http_event_kind:decision request_sequence:1]"
       ],
       "receipts": [
         {
@@ -5036,7 +6569,814 @@
             "T1143"
           ]
         }
-      }
+      },
+      "press": [
+        {
+          "step": "open",
+          "cups": "2.4.2-3+deb12u11",
+          "submitted": [
+            {
+              "id": 1,
+              "carton": "A03:1",
+              "sha256": "b544606b82af2b1ab428f55cd6582fb657d45dc826331ed19af078ed8e4738ee",
+              "response": "request id is dispatch-1 (0 file(s))"
+            },
+            {
+              "id": 2,
+              "carton": "A04:1",
+              "sha256": "a86af7351b009aa79e0e481c0a2e49bb73a2aeb882678bc5ecf5eb393bd25d21",
+              "response": "request id is dispatch-2 (0 file(s))"
+            },
+            {
+              "id": 3,
+              "carton": "A08:1",
+              "sha256": "171d5e9c49fbc8c5fd8cb55d19b44d193effc3363c92e043d91a136a79be2702",
+              "response": "request id is dispatch-3 (0 file(s))"
+            },
+            {
+              "id": 4,
+              "carton": "A12:1",
+              "sha256": "e0f0a9e6965df05b30b0674caadd36f905c98526b9da6cf4f48fa06372810a10",
+              "response": "request id is dispatch-4 (0 file(s))"
+            },
+            {
+              "id": 5,
+              "carton": "A17:1",
+              "sha256": "00b32454fd0598758bf6b1eb3808d1f663cf695d38b70f3c31e8c516e1363c5c",
+              "response": "request id is dispatch-5 (0 file(s))"
+            },
+            {
+              "id": 6,
+              "carton": "A40:1",
+              "sha256": "6bbc5f30e9970cad7cc68bb6b5707c337e2e82435c808241cfe35cebd8550e5b",
+              "response": "request id is dispatch-6 (0 file(s))"
+            },
+            {
+              "id": 7,
+              "carton": "B03:1",
+              "sha256": "3e0c5fbeac712aa88aeac590868e62373412d06edbdc86d2e5e443483d89baf6",
+              "response": "request id is dispatch-7 (0 file(s))"
+            },
+            {
+              "id": 8,
+              "carton": "B04:2",
+              "sha256": "6462696d95d2ec20430f8d99e68f7d5a49a788c08ca03fd8224850bb20f67de0",
+              "response": "request id is dispatch-8 (0 file(s))"
+            },
+            {
+              "id": 9,
+              "carton": "B08:1",
+              "sha256": "b39577029683cec658d859c9c44c63155c674c3037b38ce562a1dcd207dcc2ac",
+              "response": "request id is dispatch-9 (0 file(s))"
+            },
+            {
+              "id": 10,
+              "carton": "B12:1",
+              "sha256": "e68251a6269a20d6052218eb6bfd3613c4f9e4742130117e288e841a01855056",
+              "response": "request id is dispatch-10 (0 file(s))"
+            },
+            {
+              "id": 11,
+              "carton": "B17:1",
+              "sha256": "2096e8b9805f4caa0095ed08538b2c921cc9b0f8467b499d015ac0dd45500fe4",
+              "response": "request id is dispatch-11 (0 file(s))"
+            },
+            {
+              "id": 12,
+              "carton": "B40:1",
+              "sha256": "c157a3fce7fdee998845ffb41a3223b079d650b2a913652376b5a574749f444b",
+              "response": "request id is dispatch-12 (0 file(s))"
+            },
+            {
+              "id": 13,
+              "carton": "C03:1",
+              "sha256": "c3f4746b0ccdc71f0cb8afc485d36d3721043c110c427516dd5c917f6f83f99e",
+              "response": "request id is dispatch-13 (0 file(s))"
+            },
+            {
+              "id": 14,
+              "carton": "C04:1",
+              "sha256": "d42f81f393418a5ec0f14437488f585b78d24ccaa62024da84ae8c0c6ae909f8",
+              "response": "request id is dispatch-14 (0 file(s))"
+            },
+            {
+              "id": 15,
+              "carton": "C08:1",
+              "sha256": "924c8023a160b7536ca1065eca7168cdccac6adab5c7fd39b517fc2f84837cba",
+              "response": "request id is dispatch-15 (0 file(s))"
+            },
+            {
+              "id": 16,
+              "carton": "C17:1",
+              "sha256": "afbc517ea40057afcae2286619d04f425217843b436eebf111ad42a4f5e924f2",
+              "response": "request id is dispatch-16 (0 file(s))"
+            },
+            {
+              "id": 17,
+              "carton": "C40:1",
+              "sha256": "2acde46e0df012563444bf0bee76ec4742a7883ef8c575a7301753918e0f08bf",
+              "response": "request id is dispatch-17 (0 file(s))"
+            },
+            {
+              "id": 18,
+              "carton": "D03:1",
+              "sha256": "a02dc62d152d995cfb9fd3547960feb1303bfa57591ac015090689e6802767d9",
+              "response": "request id is dispatch-18 (0 file(s))"
+            },
+            {
+              "id": 19,
+              "carton": "D04:1",
+              "sha256": "b89fef022e0cb3fec2886f44e06c63c27f06231e8ef4bec682568b8131990319",
+              "response": "request id is dispatch-19 (0 file(s))"
+            },
+            {
+              "id": 20,
+              "carton": "D08:2",
+              "sha256": "33ceafa05f27f71ded38689ee7d5a78389f7612d3159dc2df314edbff08c86c1",
+              "response": "request id is dispatch-20 (0 file(s))"
+            },
+            {
+              "id": 21,
+              "carton": "D12:1",
+              "sha256": "c8eda9ee36b3f85cf75654d2428abafcd0014d028a0208a47b3b64f22f726cf6",
+              "response": "request id is dispatch-21 (0 file(s))"
+            },
+            {
+              "id": 22,
+              "carton": "D17:1",
+              "sha256": "fe0f23191f7111cc01d4acf1d982dd56716db9f6554129aae80fde5f209467ad",
+              "response": "request id is dispatch-22 (0 file(s))"
+            }
+          ],
+          "states": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759842.458
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759843.449
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759843.568
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 3,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759843.696
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759843.819
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759843.947
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759844.069
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759844.188
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 3,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759844.308
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759844.429
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759844.554
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759844.678
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 3,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759844.799
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 4,
+            "15": 3,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759845.21
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 4,
+            "15": 4,
+            "16": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759846.108
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 4,
+            "15": 4,
+            "16": 4,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759847.1
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759847.539
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "18": 4,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759847.775
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "18": 4,
+            "19": 4,
+            "20": 3,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759847.995
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "18": 4,
+            "19": 4,
+            "20": 4,
+            "21": 3,
+            "22": 3
+          },
+          "at": 1797759848.193
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "18": 4,
+            "19": 4,
+            "20": 4,
+            "21": 4,
+            "22": 3
+          },
+          "at": 1797759848.393
+        },
+        {
+          "step": "hold",
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "18": 4,
+            "19": 4,
+            "20": 4,
+            "21": 4,
+            "22": 4
+          },
+          "at": 1797759848.568
+        },
+        {
+          "step": "print",
+          "output": {},
+          "pending": [
+            "dispatch-1              root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-2              root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-3              root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-4              root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-5              root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-6              root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-7              root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-8              root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-9              root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-10             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-11             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-12             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-13             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-14             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-15             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-16             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-17             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-18             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-19             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-20             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-21             root             18432   Sun Dec 20 09:44:02 2026",
+            "dispatch-22             root             18432   Sun Dec 20 09:44:02 2026"
+          ],
+          "finished": [],
+          "states": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 4,
+            "9": 4,
+            "10": 4,
+            "11": 4,
+            "12": 4,
+            "13": 4,
+            "14": 4,
+            "15": 4,
+            "16": 4,
+            "17": 4,
+            "18": 4,
+            "19": 4,
+            "20": 4,
+            "21": 4,
+            "22": 4
+          },
+          "at": 1797759851.09
+        }
+      ]
     }
   ]
 }

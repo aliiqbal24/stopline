@@ -1,0 +1,15 @@
+#!/bin/sh
+# CUPS virtual printer. Only copy the stream CUPS actually delivers.
+set -eu
+if [ "$#" -eq 0 ]; then
+    echo 'direct stopline:/ "Stopline" "Stopline virtual label printer"'
+    exit 0
+fi
+case "$1" in *[!0-9]*|'') exit 1;; esac
+dest="/srv/printed/$1.pdf"
+if [ "$#" -eq 6 ]; then
+    cat "$6" > "$dest.part"
+else
+    cat > "$dest.part"
+fi
+mv "$dest.part" "$dest"

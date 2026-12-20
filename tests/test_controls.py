@@ -217,3 +217,79 @@ class TestBarrier(unittest.TestCase):
         engine.engage.assert_called_once_with("intake", self.compile())
         self.assertEqual(floor.receipts, [])
         self.assertEqual(engine.proposal.call_count, 3)
+
+
+class TestPress(unittest.TestCase):
+    def test_complete_recording_and_archive(self):
+        from stopline.press import printed, verify_archive, verify_collection
+
+        verify(LIVE)
+        history = LIVE["press"]
+        verify_archive(history, EVIDENCE / "labels.zip")
+        self.assertEqual(len(printed(history)), 20)
+        self.assertNotIn("D08:2", printed(history))
+        self.assertNotIn("A17:1", printed(history))
+        self.assertIn("B04:2", printed(history))
+        self.assertEqual(verify_collection(MATRIX["columns"], EVIDENCE / "prints"), 24)
+        trials = {c["case"]: printed(c["press"]) for c in MATRIX["columns"]}
+        self.assertEqual(printed(history), trials["reroute"])
+        self.assertEqual(trials["broad"], {})
+        self.assertEqual(set(trials["frozen"]) - set(trials["reroute"]), {"D08:2"})
+        self.assertEqual(
+            LIVE["case"],
+            json.loads((EVIDENCE.parents[1] / "cases/night-shift.json").read_text()),
+        )
+
+    def test_deleted_warehouse_label(self):
+        doc = copy.deepcopy(LIVE)
+        doc["press"][-1]["output"].popitem()
+        with self.assertRaises(ValueError):
+            verify(doc)
+
+    def test_reprinting_an_old_seal_is_caught(self):
+        doc = copy.deepcopy(LIVE)
+        row = next(j for j in doc["press"][0]["submitted"] if j["carton"] == "B04:1")
+        doc["press"][-1]["output"][str(row["id"])] = row["sha256"]
+        with self.assertRaises(ValueError):
+            verify(doc)
+
+    def test_wrong_queue_state(self):
+        doc = copy.deepcopy(LIVE)
+        doc["press"][-1]["pending"] = []
+        with self.assertRaises(ValueError):
+            verify(doc)
+
+    def test_corrupt_archive(self):
+        from zipfile import ZipFile
+
+        from stopline.press import verify_archive
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "changed.zip"
+            with ZipFile(path, "w") as out, ZipFile(EVIDENCE / "labels.zip") as src:
+                for name in src.namelist():
+                    out.writestr(
+                        name, src.read(name) + (b"o" if name == "B04-2.pdf" else b"")
+                    )
+            with self.assertRaises(ValueError):
+                verify_archive(LIVE["press"], path)
+
+    def test_printer_failed_before_hold(self):
+        f = Floor(LIVE["case"])
+        f.press = Mock()
+        f.press.change.side_effect = RuntimeError("printer disconnected")
+        before = f.snapshot()
+        with self.assertRaises(RuntimeError):
+            f.request("POST", "/cartons/A17/1/hold")
+        self.assertEqual(f.snapshot(), before)
+        self.assertEqual(f.receipts, [])
+
+    def test_printer_failed_before_swap(self):
+        f = Floor(LIVE["case"])
+        before = f.snapshot()
+        f.press = Mock()
+        f.press.repack.side_effect = RuntimeError("printer disconnected")
+        with self.assertRaises(RuntimeError):
+            f.repack()
+        self.assertEqual(f.snapshot(), before)
+        self.assertEqual(f.scans, [])

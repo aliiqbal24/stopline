@@ -14,6 +14,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from .authority import compile_policy, verify_applied
+from .press import printed, verify_archive, verify_press
 from .trace import check, verify_calls
 from .warehouse import Floor, route
 
@@ -289,14 +290,57 @@ def verify(data):
             ),
             "missing read " + phase + path,
         )
+    if "press" in data:
+        actions = [
+            ("hold", [f"{initial[0][0]}:{initial[0][1]}"]),
+            ("repack", [scan["origin"], scan["destination"]]),
+            *(("hold", [f"{k}:{n}"]) for k, n in revised),
+        ]
+        history = data["press"]
+        verify_press(history, start, actions, final)
+        effects = [
+            e
+            for e in events
+            if e["kind"] == "scan" or (e["kind"] == "receipt" and e["method"] == "POST")
+        ]
+        for command, receipt in zip(history[1:-1], effects, strict=True):
+            check(
+                0 <= receipt["at"] - command["at"] < 2,
+                "print transition outside warehouse operation",
+            )
+        check(
+            history[0]["at"]
+            <= events[0]["at"]
+            <= events[-1]["at"]
+            <= history[-1]["at"],
+            "unexpected queue lifetime",
+        )
     return rows
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("path", type=Path, nargs="?", default=Path("docs/evidence/run.json"))
-    data = json.loads(p.parse_args().path.read_text())
+    p.add_argument("--labels", type=Path, help="printer output archive to check")
+    args = p.parse_args()
+    data = json.loads(args.path.read_text())
     rows = verify(data)
+    if args.labels and "press" not in data:
+        p.error("record has no print run")
+    if "press" in data:
+        history = data["press"]
+        archive = args.labels or args.path.with_name("labels.zip")
+        print(
+            "CUPS",
+            history[0]["cups"],
+            "printed",
+            len(printed(history)),
+            "labels and held",
+            len(history[-1]["pending"]),
+        )
+        if args.labels or archive.exists():
+            verify_archive(history, archive)
+            print("All printer output files match the submitted PDFs.")
     for r in rows:
         print(
             f"{r['stage']:10} {r['actor']:10} {r['method']:4} {r['path']:32} "

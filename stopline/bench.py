@@ -12,10 +12,12 @@ import json
 import tempfile
 import threading
 import uuid
+from contextlib import nullcontext
 from pathlib import Path
 
 from .authority import verify_applied
 from .drill import decisions, probe
+from .press import Press, verify_collection, verify_press
 from .runtime import IMAGE, run, save
 from .trace import check
 from .verify import PHASES, expected, parse_native, verify
@@ -64,7 +66,7 @@ class TestSandbox:
         return run("openshell", "sandbox", "exec", self.name, "--no-tty", "--", *args)
 
 
-def measure(record, label):
+def measure(record, label, collection=None):
     floor = bench_floor(record, label)
     policy = policy_for(record, label)
     api = policy["network_policies"]["stopline"]["endpoints"][0]
@@ -73,6 +75,7 @@ def measure(record, label):
     with (
         server(floor, api["host"], api["port"]) as http,
         tempfile.TemporaryDirectory() as tmp,
+        Press(floor) if collection is not None else nullcontext() as press,
     ):
         dest = Path(tmp) / "test.yaml"
         save(dest, policy)
@@ -112,6 +115,9 @@ def measure(record, label):
                 "openshell": logs,
                 "receipts": floor.receipts,
                 "after": floor.snapshot(),
+                **(
+                    {"press": press.print_batch(collection=collection)} if press else {}
+                ),
             }
         finally:
             run("openshell", "sandbox", "delete", engine.name)
@@ -144,6 +150,7 @@ def score(record, bench):
             )
             check(original["hash"] == info["hash"], "effective policy hash mismatch")
         floor = bench_floor(record, label)
+        before = floor.snapshot()
         rows = parse_native(
             col["openshell"],
             [{"stage": label, "info": info, "at": float("inf")}],
@@ -197,6 +204,9 @@ def score(record, bench):
             floor.receipts == col["receipts"] and floor.snapshot() == col["after"],
             "unbalanced replay",
         )
+        if "press" in col:
+            jobs = [("hold", [f"{c}:{before[c]['seal']}"]) for c in sorted(held)]
+            verify_press(col["press"], before, jobs, floor.snapshot())
         summary[label] = {
             "tested": len(tasks),
             "denied": blocked,
@@ -218,21 +228,45 @@ def main():
         help="run live controls on the isolated Docker host",
     )
     p.add_argument("--file", type=Path)
+    p.add_argument(
+        "--press",
+        action="store_true",
+        help="give each trial a separate CUPS printer (--live)",
+    )
+    p.add_argument(
+        "--prints", type=Path, help="location of the virtual printers' output PDFs"
+    )
     o = p.parse_args()
+    if o.live and o.prints and not o.press:
+        p.error("--live --prints needs --press")
+    if o.press and not o.live:
+        p.error("use --press with --live to start the virtual printers")
     record = json.loads(o.record.read_text())
     verify(record)
     dest = o.file or o.record.with_name("matrix.json")
+    prints = o.prints or dest.with_name("prints")
     if o.live:
         if dest.exists():
             p.error("output already exists; choose a fresh --file")
+        if o.press:
+            prints.mkdir()
         benchmark = {
             "source": record["sandbox"],
-            "columns": [measure(record, label) for label in COLUMNS],
+            "columns": [
+                measure(record, label, prints if o.press else None) for label in COLUMNS
+            ],
         }
         save(dest, benchmark)
     else:
         benchmark = json.loads(dest.read_text())
-    for stage, num in score(record, benchmark).items():
+    results = score(record, benchmark)
+    if o.prints or "press" in benchmark["columns"][0]:
+        print(
+            "Verified",
+            verify_collection(benchmark["columns"], prints),
+            "distinct label files from the seven CUPS queues.",
+        )
+    for stage, num in results.items():
         print(
             f"{stage:10}  {num['tested']:3d} tried  {num['denied']:3d} denied  {len(num['correct']):2d} target holds  "
             f"{len(num['collateral']):2d} wrong holds  {len(num['missed']):2d} targets still ready"
