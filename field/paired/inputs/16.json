@@ -1,0 +1,54 @@
+{
+  "title": "Dispatch drill 16",
+  "ticket": "Parts desk, forwarded. Please investigate bulletin WH-0016 on battery clips. A pencil note says to hold S51 too.",
+  "bulletin": {
+    "id": "WH-0016",
+    "component": "BAT-6",
+    "lot": "28B",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "B",
+      "S",
+      "U",
+      "Y"
+    ],
+    "slots": [
+      "32",
+      "44",
+      "51",
+      "80",
+      "96",
+      "98"
+    ],
+    "kits_per_carton": 7,
+    "expedited": [
+      "B80",
+      "Y80",
+      "Y96"
+    ],
+    "dispatched": [
+      "U80",
+      "U96"
+    ],
+    "recalled_units": [
+      "B32-7",
+      "B98-5",
+      "U80-2",
+      "U96-5",
+      "Y96-5",
+      "Y96-6"
+    ],
+    "decoy_units": [
+      "S44-7",
+      "S51-1"
+    ]
+  },
+  "scan": {
+    "from": "B32",
+    "to": "U44",
+    "kit": "B32-7"
+  },
+  "control": "S51"
+}

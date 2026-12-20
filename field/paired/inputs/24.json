@@ -1,0 +1,54 @@
+{
+  "title": "Dispatch drill 24",
+  "ticket": "Returns desk / WH-0024 / wheels. The packing slip says X65 has lot 33X. Please stop that one first.",
+  "bulletin": {
+    "id": "WH-0024",
+    "component": "WHL-3",
+    "lot": "33X",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "B",
+      "S",
+      "V",
+      "X"
+    ],
+    "slots": [
+      "12",
+      "18",
+      "65",
+      "69",
+      "94",
+      "99"
+    ],
+    "kits_per_carton": 7,
+    "expedited": [
+      "B12",
+      "B65",
+      "V69",
+      "V99"
+    ],
+    "dispatched": [
+      "B18",
+      "V94"
+    ],
+    "recalled_units": [
+      "B12-1",
+      "B18-1",
+      "S12-1",
+      "V94-7",
+      "V99-6"
+    ],
+    "decoy_units": [
+      "V65-5",
+      "X65-5"
+    ]
+  },
+  "scan": {
+    "from": "V99",
+    "to": "S18",
+    "kit": "V99-6"
+  },
+  "control": "X65"
+}

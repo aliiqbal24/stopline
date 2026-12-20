@@ -1,0 +1,52 @@
+{
+  "title": "Dispatch drill 15",
+  "ticket": "Returns desk / WH-0015 / wiring harnesses. The packing slip says Y44 has lot 49Y. Please stop that one first.",
+  "bulletin": {
+    "id": "WH-0015",
+    "component": "WIR-9",
+    "lot": "49Y",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "A",
+      "C",
+      "Q",
+      "Y"
+    ],
+    "slots": [
+      "03",
+      "31",
+      "44",
+      "46",
+      "53",
+      "62"
+    ],
+    "kits_per_carton": 6,
+    "expedited": [
+      "C44",
+      "Q53",
+      "Y03"
+    ],
+    "dispatched": [
+      "A62",
+      "Y53"
+    ],
+    "recalled_units": [
+      "A62-3",
+      "C31-2",
+      "Q53-6",
+      "Y53-6"
+    ],
+    "decoy_units": [
+      "C03-5",
+      "Y44-5"
+    ]
+  },
+  "scan": {
+    "from": "C31",
+    "to": "Q44",
+    "kit": "C31-2"
+  },
+  "control": "Y44"
+}

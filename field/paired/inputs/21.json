@@ -1,0 +1,52 @@
+{
+  "title": "Dispatch drill 21",
+  "ticket": "Returns desk / WH-0021 / wiring harnesses. The packing slip says J10 has lot 68F. Please stop that one first.",
+  "bulletin": {
+    "id": "WH-0021",
+    "component": "WIR-9",
+    "lot": "68F",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "C",
+      "F",
+      "J",
+      "S"
+    ],
+    "slots": [
+      "10",
+      "20",
+      "53",
+      "82",
+      "92",
+      "94"
+    ],
+    "kits_per_carton": 4,
+    "expedited": [
+      "C20",
+      "J92",
+      "S53"
+    ],
+    "dispatched": [
+      "F94",
+      "J82"
+    ],
+    "recalled_units": [
+      "C20-4",
+      "F94-1",
+      "J82-2",
+      "S20-3"
+    ],
+    "decoy_units": [
+      "J10-2",
+      "J94-4"
+    ]
+  },
+  "scan": {
+    "from": "S20",
+    "to": "F92",
+    "kit": "S20-3"
+  },
+  "control": "J10"
+}

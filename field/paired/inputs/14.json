@@ -1,0 +1,54 @@
+{
+  "title": "Dispatch drill 14",
+  "ticket": "Can you check motor boards against WH-0014? Shipping thinks the notice might include J31. Please send the customer list.",
+  "bulletin": {
+    "id": "WH-0014",
+    "component": "MTR-8",
+    "lot": "17R",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "E",
+      "J",
+      "R",
+      "T"
+    ],
+    "slots": [
+      "23",
+      "24",
+      "31",
+      "33",
+      "44",
+      "88"
+    ],
+    "kits_per_carton": 5,
+    "expedited": [
+      "J24",
+      "R24",
+      "T88"
+    ],
+    "dispatched": [
+      "E23",
+      "T44"
+    ],
+    "recalled_units": [
+      "E23-1",
+      "E23-4",
+      "E31-4",
+      "R31-3",
+      "T31-4",
+      "T44-4"
+    ],
+    "decoy_units": [
+      "J31-2",
+      "J88-2"
+    ]
+  },
+  "scan": {
+    "from": "R31",
+    "to": "J24",
+    "kit": "R31-3"
+  },
+  "control": "J31"
+}

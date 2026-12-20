@@ -1,0 +1,52 @@
+{
+  "title": "Dispatch drill 13",
+  "ticket": "Parts desk, forwarded. Please investigate bulletin WH-0013 on axles. A pencil note says to hold J54 too.",
+  "bulletin": {
+    "id": "WH-0013",
+    "component": "AXL-2",
+    "lot": "64M",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "H",
+      "J",
+      "M",
+      "R"
+    ],
+    "slots": [
+      "10",
+      "29",
+      "54",
+      "71",
+      "72",
+      "83"
+    ],
+    "kits_per_carton": 4,
+    "expedited": [
+      "M83",
+      "R71"
+    ],
+    "dispatched": [
+      "H29",
+      "J10"
+    ],
+    "recalled_units": [
+      "H29-1",
+      "J10-2",
+      "J83-1",
+      "J83-3",
+      "M29-1"
+    ],
+    "decoy_units": [
+      "H83-3",
+      "J54-1"
+    ]
+  },
+  "scan": {
+    "from": "M29",
+    "to": "R10",
+    "kit": "M29-1"
+  },
+  "control": "J54"
+}

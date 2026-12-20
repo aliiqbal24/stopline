@@ -1,0 +1,54 @@
+{
+  "title": "Dispatch drill 22",
+  "ticket": "Parts desk, forwarded. Please investigate bulletin WH-0022 on battery clips. A pencil note says to hold Q52 too.",
+  "bulletin": {
+    "id": "WH-0022",
+    "component": "BAT-2",
+    "lot": "19Q",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "M",
+      "Q",
+      "S",
+      "W"
+    ],
+    "slots": [
+      "01",
+      "52",
+      "80",
+      "88",
+      "89",
+      "96"
+    ],
+    "kits_per_carton": 5,
+    "expedited": [
+      "M52",
+      "M96",
+      "S52"
+    ],
+    "dispatched": [
+      "M89",
+      "Q80"
+    ],
+    "recalled_units": [
+      "M01-1",
+      "M89-1",
+      "Q80-5",
+      "S52-2",
+      "S52-3",
+      "S80-3"
+    ],
+    "decoy_units": [
+      "Q52-3",
+      "S96-5"
+    ]
+  },
+  "scan": {
+    "from": "M01",
+    "to": "Q96",
+    "kit": "M01-1"
+  },
+  "control": "Q52"
+}

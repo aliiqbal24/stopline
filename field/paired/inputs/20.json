@@ -1,0 +1,54 @@
+{
+  "title": "Dispatch drill 20",
+  "ticket": "Can you check motor boards against WH-0020? Shipping thinks the notice might include S33. Please send the customer list.",
+  "bulletin": {
+    "id": "WH-0020",
+    "component": "MTR-4",
+    "lot": "96T",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "A",
+      "C",
+      "S",
+      "T"
+    ],
+    "slots": [
+      "05",
+      "33",
+      "59",
+      "68",
+      "79",
+      "85"
+    ],
+    "kits_per_carton": 7,
+    "expedited": [
+      "S85",
+      "T59",
+      "T79"
+    ],
+    "dispatched": [
+      "C05",
+      "C79"
+    ],
+    "recalled_units": [
+      "C05-2",
+      "C79-5",
+      "C79-7",
+      "S68-4",
+      "S79-6",
+      "T33-3"
+    ],
+    "decoy_units": [
+      "C68-5",
+      "S33-2"
+    ]
+  },
+  "scan": {
+    "from": "S79",
+    "to": "S85",
+    "kit": "S79-6"
+  },
+  "control": "S33"
+}

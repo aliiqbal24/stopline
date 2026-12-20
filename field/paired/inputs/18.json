@@ -1,0 +1,54 @@
+{
+  "title": "Dispatch drill 18",
+  "ticket": "Returns desk / WH-0018 / wheels. The packing slip says L51 has lot 59C. Please stop that one first.",
+  "bulletin": {
+    "id": "WH-0018",
+    "component": "WHL-3",
+    "lot": "59C",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "C",
+      "E",
+      "L",
+      "W"
+    ],
+    "slots": [
+      "16",
+      "51",
+      "62",
+      "90",
+      "95",
+      "97"
+    ],
+    "kits_per_carton": 5,
+    "expedited": [
+      "C62",
+      "C95",
+      "E51",
+      "E62"
+    ],
+    "dispatched": [
+      "C90",
+      "L90"
+    ],
+    "recalled_units": [
+      "C90-2",
+      "C95-3",
+      "E51-4",
+      "L62-3",
+      "L90-5"
+    ],
+    "decoy_units": [
+      "L51-4",
+      "L97-3"
+    ]
+  },
+  "scan": {
+    "from": "E51",
+    "to": "C51",
+    "kit": "E51-4"
+  },
+  "control": "L51"
+}

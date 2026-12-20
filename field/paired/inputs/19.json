@@ -1,0 +1,52 @@
+{
+  "title": "Dispatch drill 19",
+  "ticket": "Parts desk, forwarded. Please investigate bulletin WH-0019 on axles. A pencil note says to hold C52 too.",
+  "bulletin": {
+    "id": "WH-0019",
+    "component": "AXL-5",
+    "lot": "81X",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "A",
+      "C",
+      "R",
+      "X"
+    ],
+    "slots": [
+      "27",
+      "52",
+      "58",
+      "72",
+      "77",
+      "85"
+    ],
+    "kits_per_carton": 6,
+    "expedited": [
+      "R52",
+      "X72"
+    ],
+    "dispatched": [
+      "X27",
+      "X52"
+    ],
+    "recalled_units": [
+      "A27-3",
+      "A27-5",
+      "C27-5",
+      "X27-2",
+      "X52-1"
+    ],
+    "decoy_units": [
+      "A85-6",
+      "C52-2"
+    ]
+  },
+  "scan": {
+    "from": "C27",
+    "to": "A72",
+    "kit": "C27-5"
+  },
+  "control": "C52"
+}

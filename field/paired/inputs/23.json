@@ -1,0 +1,55 @@
+{
+  "title": "Dispatch drill 23",
+  "ticket": "Can you check fan assemblies against WH-0023? Shipping thinks the notice might include C78. Please send the customer list.",
+  "bulletin": {
+    "id": "WH-0023",
+    "component": "FAN-5",
+    "lot": "93Z",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "B",
+      "C",
+      "H",
+      "Z"
+    ],
+    "slots": [
+      "04",
+      "20",
+      "37",
+      "78",
+      "91",
+      "96"
+    ],
+    "kits_per_carton": 6,
+    "expedited": [
+      "C20",
+      "C37",
+      "H37",
+      "H91",
+      "Z78"
+    ],
+    "dispatched": [
+      "H78",
+      "Z37"
+    ],
+    "recalled_units": [
+      "C37-1",
+      "H78-3",
+      "H78-6",
+      "Z37-5",
+      "Z78-5"
+    ],
+    "decoy_units": [
+      "C04-4",
+      "C78-3"
+    ]
+  },
+  "scan": {
+    "from": "Z78",
+    "to": "H91",
+    "kit": "Z78-5"
+  },
+  "control": "C78"
+}

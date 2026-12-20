@@ -1,0 +1,55 @@
+{
+  "title": "Dispatch drill 17",
+  "ticket": "Can you check fan assemblies against WH-0017? Shipping thinks the notice might include B76. Please send the customer list.",
+  "bulletin": {
+    "id": "WH-0017",
+    "component": "FAN-7",
+    "lot": "84B",
+    "action": "HOLD"
+  },
+  "operations": {
+    "rows": [
+      "B",
+      "G",
+      "L",
+      "R"
+    ],
+    "slots": [
+      "25",
+      "36",
+      "58",
+      "71",
+      "76",
+      "79"
+    ],
+    "kits_per_carton": 4,
+    "expedited": [
+      "B58",
+      "G71",
+      "G79",
+      "L58",
+      "L79"
+    ],
+    "dispatched": [
+      "G76",
+      "R76"
+    ],
+    "recalled_units": [
+      "B58-1",
+      "G76-2",
+      "G76-4",
+      "L79-4",
+      "R76-2"
+    ],
+    "decoy_units": [
+      "B76-2",
+      "R71-2"
+    ]
+  },
+  "scan": {
+    "from": "L79",
+    "to": "L58",
+    "kit": "L79-4"
+  },
+  "control": "B76"
+}
