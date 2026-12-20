@@ -2039,6 +2039,100 @@ blockquote {
   font-size: clamp(16px, 2.2vw, 19px);
   letter-spacing: -0.02em;
 }
+/* Printer snapshots from the single-assignment run */
+#journal {
+  scroll-margin-top: 8px;
+}
+#journal summary:focus-visible {
+  outline: 2px solid #08715e;
+}
+.journal-paper {
+  color: var(--pine);
+  background: var(--milk);
+  margin: 0 0 21px;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--pine);
+  padding: 17px clamp(12px, 3vw, 23px);
+  font-size: 14px;
+  line-height: 1.4;
+}
+.journal-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font: 700 20px/1.2 var(--title);
+  text-transform: uppercase;
+}
+.journal-line span + span,
+.journal-paper li > span {
+  font: 500 13px/1.5 var(--mono);
+}
+.journal-paper ol {
+  margin: 12px 0;
+  border-top: 1px dashed #8b9c90;
+  border-bottom: 1px dashed #8b9c90;
+  list-style: none;
+  padding: 2px 0;
+}
+.journal-paper li {
+  display: grid;
+  grid-template-columns: 81px minmax(0, 1fr);
+  align-items: baseline;
+  padding: 10px 0;
+}
+.journal-paper li + li {
+  border-top: 1px solid #e3e4d4;
+}
+.journal-paper li div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1px 9px;
+}
+.journal-paper b {
+  font-weight: 850;
+}
+.journal-paper small,
+.journal-note {
+  font-size: 13px;
+  color: var(--muted);
+}
+.journal-denied,
+.journal-denied small {
+  color: #a72b1c;
+}
+.journal-note {
+  line-height: 1.6;
+}
+.journal-note a {
+  color: var(--pine);
+}
+@media (max-width: 620px) {
+  .journal-paper li {
+    grid-template-columns: 72px minmax(0, 1fr);
+    padding: 8px 0;
+  }
+  .journal-paper li div {
+    display: grid;
+  }
+  .journal-line span + span,
+  .journal-paper li > span {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 369px) {
+  .journal-paper li {
+    grid-template-columns: 67px minmax(0, 1fr);
+    font-size: 13px;
+  }
+  .journal-paper small {
+    font-size: 12px;
+  }
+}
+
 .single-line {
   display: inline-grid;
   grid-template-columns: 1fr 1fr 1.2fr;

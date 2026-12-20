@@ -48,7 +48,8 @@ viewer.onclose = () => {
   content.replaceChildren()
   if (new URLSearchParams(location.search).has('watch') || location.hash === '#film')
     history.replaceState(null, '', location.pathname)
-  if (['#console', '#session', '#one-turn', '#uncut'].includes(location.hash)) pointTo('run')
+  if (['#console', '#session', '#one-turn', '#one-turn/queue', '#uncut'].includes(location.hash))
+    pointTo('run')
   if (location.hash === '#prints') pointTo('print')
   if (location.hash.startsWith('#scan')) linkTrial()
   if (location.hash.startsWith('#policy/')) pointTo('run/' + run.stages[stageIndex].stage)
@@ -622,6 +623,58 @@ function enableCheck() {
   }
 }
 
+// Five CUPS snapshots, with the rejected POST shown on the same clock.
+// No printer state is inferred at the time of that decision.
+function printJournal({ data, rows, jobs }) {
+  const [first] = data.press
+  const last = data.press.at(-1)
+  const elapsed = (t) => (t - first.at).toFixed(3)
+  const entries = data.press.map(({ at, step, states, submitted }) => {
+    const count = (s) => Object.values(states).filter((v) => v === s).length
+    if (step === 'open') return { at, title: 'Queue opened', note: `${count(3)} jobs waiting` }
+    if (step === 'repack')
+      return {
+        at,
+        title: 'Replaced two labels',
+        note: submitted.map((j) => `#${j.id} ${j.carton}`).join(' / '),
+      }
+    if (step === 'hold') {
+      const j = [...jobs.values()].find((j) => j.steps.some((s) => s.at === at && s.state === 4))
+      return { at, title: `Held ${j.carton}`, note: `Job #${j.id} · ${count(3)} waiting` }
+    }
+    return { at, title: `${count(9)} printed`, note: `${count(4)} held · ${count(7)} canceled` }
+  })
+  for (const r of rows.filter((r) => r.method === 'POST' && !r.allowed)) {
+    entries.push({
+      at: r.at,
+      title: `OpenShell denied ${r.job.carton}`,
+      note: `${r.status} · No receipt`,
+      blocked: true,
+    })
+  }
+  const list = entries
+    .sort((a, b) => a.at - b.at)
+    .map(
+      ({ at, title, note, blocked }) => `
+        <li class="${blocked ? 'journal-denied' : ''}">
+          <span>${elapsed(at)} s</span>
+          <div><b>${esc(title)}</b><small>${esc(note)}</small></div>
+        </li>`,
+    )
+    .join('')
+  const expanded = location.hash === '#one-turn/queue'
+  return `<details id="journal" ${expanded ? 'open' : ''}>
+    <summary>Print journal · ${Number(elapsed(last.at))} seconds</summary>
+    <div class="journal-paper">
+      <div class="journal-line"><span>CUPS / Dispatch</span><span>One turn</span></div>
+      <ol>${list}</ol>
+      <div class="journal-note">Time from the first CUPS snapshot. The denial comes from OpenShell’s log.
+        The repack canceled the original B04 and D08 jobs. <a href="evidence/prints/B04-2.pdf" target="_blank" rel="noopener">B04’s replacement printed.</a>
+      </div>
+    </div>
+  </details>`
+}
+
 function viewOneTurn() {
   const { prompt, reply, calls } = single.turns[0]
   const writes = single.rows.filter((r) => r.method === 'POST')
@@ -653,6 +706,7 @@ function viewOneTurn() {
     <h4>Three hold requests from ${esc(reply.model)}</h4>
     <p>The first proposal missed A17. The controller kept writes off. OpenClaw revised its plan and received access to exactly two holds.</p>
     ${decisions}
+    ${printJournal(single)}
     <div class="handoff">
       <h4>One kit still needs a person</h4>
       <p>The model says the train moved “after policy denial” in one place and “before” in another. The scanner settles it. The move came first. Stopline builds the handoff from warehouse records and flags the kit that already left.</p>
@@ -671,6 +725,14 @@ function viewOneTurn() {
       <a href="trials/">36 more shifts</a>
     </div>`,
   )
+  const journal = $('#journal')
+  if (journal.open) {
+    journal.scrollIntoView({ block: 'start', behavior: 'instant' })
+    journal.querySelector('summary').focus({ preventScroll: true })
+  }
+  journal.ontoggle = () => {
+    if (journal.isConnected) pointTo(journal.open ? 'one-turn/queue' : 'one-turn')
+  }
   $('#show-uncut').onclick = () => {
     pointTo('uncut')
     film(true, true)
