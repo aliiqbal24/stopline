@@ -2733,3 +2733,368 @@ dialog.reader {
     padding: 0 2px;
   }
 }
+
+/* Compare the effective grants and the event order in either recording. */
+dialog.change-view {
+  width: min(840px, 94vw);
+  height: min(92dvh, 734px);
+}
+@media (max-width: 735px) {
+  dialog.change-view {
+    height: min(92dvh, 840px);
+  }
+}
+.change-view #dialog-body,
+#change-report {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.change-nav,
+#change-report > .change-download,
+#change-report > details {
+  flex: none;
+}
+#change-report {
+  min-width: 0;
+}
+.change-card {
+  flex: 1 0 auto;
+}
+.change-view .close {
+  margin-right: 0;
+}
+.change-view .dialog-head {
+  min-height: 62px;
+}
+.change-view #dialog-body {
+  padding-top: 18px;
+}
+.change-nav,
+.versions,
+.sources,
+.change-download {
+  display: flex;
+  align-items: center;
+}
+.change-nav,
+.change-download {
+  justify-content: space-between;
+  gap: 12px;
+}
+.versions,
+.sources {
+  padding: 3px;
+  border: 1px solid #a4ad9c;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 800;
+  gap: 2px;
+}
+.change-nav button {
+  border-radius: 4px;
+  padding: 9px 13px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.change-nav button:hover {
+  background: #e9e8d7;
+}
+.change-nav button[aria-pressed='true'] {
+  background: var(--pine);
+  color: var(--milk);
+}
+.change-nav button:focus-visible {
+  outline-offset: 1px;
+}
+.sources button[aria-pressed='true'] {
+  background: var(--sun);
+  color: var(--dark);
+}
+.change-card {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  margin-top: 18px;
+  border-radius: 7px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px #1530220a;
+}
+.routing,
+.chronology {
+  padding: 24px 26px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.routing {
+  background: linear-gradient(122deg, #0c463b, #042b26);
+  color: var(--milk);
+}
+.routing > span,
+.when,
+.route-reads,
+.route-lines b {
+  text-transform: uppercase;
+  font: 500 12px/1.4 var(--mono);
+  letter-spacing: 0.06em;
+}
+.routing > span {
+  color: var(--sun);
+}
+.routing h4 {
+  font: 800 clamp(32px, 5vw, 44px)/1.03 var(--title);
+  text-transform: uppercase;
+  margin: 6px 0 17px;
+}
+.route-lines {
+  padding-top: 12px;
+  border-top: 1px dashed #55827a;
+}
+.route-lines b {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 11px;
+  color: #c8dfd4;
+}
+.amend {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  line-height: 1.68;
+}
+.amend code {
+  overflow-wrap: anywhere;
+}
+.amend span {
+  font-size: 19px;
+  line-height: 1;
+  font-weight: 850;
+  color: var(--mint);
+}
+.amend.drop span {
+  color: #ffa287;
+}
+.route-reads {
+  padding-top: 17px;
+  margin-top: auto;
+  color: #cce3db;
+  font-size: 11px;
+}
+.chronology {
+  background: #f1efdf;
+  border: 1px solid #d2d4c3;
+  border-left: 0;
+  border-radius: 0 7px 7px 0;
+}
+.when {
+  color: #41574e;
+}
+.chronology ol {
+  margin: 12px 0 16px;
+  padding: 0;
+  font-size: 14px;
+  list-style: none;
+  font-weight: 720;
+}
+.chronology li {
+  display: flex;
+  align-items: baseline;
+  gap: 15px;
+  padding: 7px 0;
+}
+.chronology time {
+  flex: none;
+  font: 500 13px/1.5 var(--mono);
+  color: #3c594c;
+}
+.chronology li + li {
+  border-top: 1px solid #d3d6c3;
+}
+.chronology li.denied {
+  color: #ab2c18;
+}
+#dialog-body p.elapsed {
+  margin: auto 0 0;
+  border-top: 1px dashed #a2ac97;
+  padding-top: 13px;
+  font-size: 14px;
+}
+.elapsed strong {
+  font-weight: 850;
+}
+.change-download {
+  padding: 18px 1px 20px;
+  font-size: 14px;
+}
+.change-download .link {
+  white-space: nowrap;
+  font-size: 14px;
+}
+.change-download code {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  color: #3e6156;
+}
+@media (max-width: 880px) {
+  .change-nav button {
+    padding-inline: 8px;
+  }
+  .change-nav {
+    gap: 8px;
+  }
+  .routing,
+  .chronology {
+    padding: 22px 19px;
+  }
+  .versions span {
+    display: none;
+  }
+  .versions {
+    flex: 1;
+  }
+  .versions button {
+    flex: 1;
+  }
+  .sources button {
+    padding-inline: 17px;
+  }
+  .chronology ol {
+    font-size: 13px;
+  }
+  .chronology time {
+    font-size: 12px;
+  }
+  .chronology li {
+    gap: 10px;
+  }
+  .amend {
+    font-size: 13px;
+  }
+}
+@media (max-width: 735px) {
+  .change-view .dialog-head {
+    margin: 0 18px;
+    min-height: 54px;
+  }
+  .change-view .dialog-head h3 {
+    font-size: 18px;
+  }
+  .change-view #dialog-body {
+    padding: 14px 18px 24px;
+  }
+  .change-card {
+    display: flex;
+    flex-direction: column;
+    margin-top: 12px;
+  }
+  .routing,
+  .chronology {
+    padding: 16px 19px;
+  }
+  .routing h4 {
+    margin: 3px 0 10px;
+  }
+  .route-lines {
+    padding-top: 9px;
+  }
+  .route-reads {
+    padding-top: 9px;
+  }
+  .chronology {
+    border: 1px solid #d2d4c3;
+    border-top: 0;
+    border-radius: 0 0 7px 7px;
+  }
+  .chronology ol {
+    margin: 5px 0 8px;
+  }
+  .chronology li {
+    padding: 5px 0;
+  }
+  .chronology li time {
+    font-size: 12px;
+  }
+  #dialog-body p.elapsed {
+    padding-top: 9px;
+    font-size: 13px;
+  }
+  .change-download {
+    padding-block: 12px;
+    font-size: 13px;
+  }
+  .change-download code {
+    font-size: 11px;
+  }
+  .change-download .link {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .sources button {
+    padding-inline: 11px;
+  }
+}
+@media (max-width: 444px) {
+  .change-view .dialog-head {
+    margin-inline: 14px;
+  }
+  .change-view .dialog-head h3 {
+    font-size: 16px;
+  }
+  .change-view #dialog-body {
+    padding-inline: 12px;
+  }
+  .change-nav button {
+    padding-inline: 5px;
+  }
+  .sources button {
+    padding-inline: 8px;
+  }
+  .versions,
+  .sources {
+    font-size: 12px;
+  }
+  .routing,
+  .chronology {
+    padding: 14px;
+  }
+  .chronology ol {
+    font-size: 12px;
+  }
+  .chronology li time {
+    font-size: 11px;
+  }
+  .chronology li {
+    gap: 9px;
+  }
+  .change-download {
+    gap: 5px;
+  }
+  .change-download .link {
+    font-size: 12px;
+  }
+  .change-download code {
+    font-size: 10px;
+  }
+}
+@media (max-width: 355px) {
+  .change-nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .sources button {
+    flex: 1;
+  }
+  .chronology li time {
+    font-size: 10px;
+  }
+  .chronology li {
+    gap: 7px;
+  }
+  .amend {
+    font-size: 12px;
+  }
+  .change-download .link svg {
+    display: none;
+  }
+}

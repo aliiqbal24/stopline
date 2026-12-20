@@ -53,6 +53,8 @@ The forwarded message says to stop B40. The lot number matches, but the part is 
 | v4 · Reroute | D08:2 | OpenClaw reads the scan, locates the affected kits again and earns a new grant. D08 stays behind. |
 | v5 · Closed | None | The agent audits the floor. The controller checks the evidence before resuming the printer. |
 
+[Compare the change receipts.](https://aliiqbal24.github.io/stopline/#policy/3) A policy hash alone is ambiguous here. The same read-only rules return for v1, v3 and v5. Stopline uses the active version and ordered load events to tell them apart. The scanner moved the train 211 ms after v3 was confirmed in the guided session and 134 ms after confirmation in the uncut session.
+
 For example, v4 allows `POST /cartons/D08/2/hold`. The method, path, local endpoint and Python binary are part of the grant. The controller checks the active version, sandbox identity and exact policy after each change. The verifier matches the effective policy hashes to OpenShell’s native configuration events.
 
 The warehouse accepts a hold on **any** current, ready carton. A stale seal would also fail its concurrency check, with a 409. Here the proxy returns 403 before the handler runs. The B40 control tests a current, ready carton that the warehouse would accept.

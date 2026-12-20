@@ -1,4 +1,4 @@
-import { recordings, compareLabels } from './records.js'
+import { recordings, compareLabels, policyChange } from './records.js'
 
 const $ = (selector) => document.querySelector(selector)
 const $$ = (selector) => [...document.querySelectorAll(selector)]
@@ -51,6 +51,7 @@ viewer.onclose = () => {
   if (['#console', '#session', '#one-turn', '#uncut'].includes(location.hash)) pointTo('run')
   if (location.hash === '#prints') pointTo('print')
   if (location.hash.startsWith('#scan')) linkTrial()
+  if (location.hash.startsWith('#policy/')) pointTo('run/' + run.stages[stageIndex].stage)
 }
 
 function film(autoplay = false, uncut = false) {
@@ -424,18 +425,7 @@ const dialogs = {
   solo: viewOneTurn,
   scan: viewScanner,
   proof: viewProof,
-  policy() {
-    const stage = run.stages[stageIndex]
-    show(
-      'OpenShell  /  Policy v' + stage.info.version,
-      `<p>${story[stageIndex].name}. These rules were effective inside sandbox <code>${esc(stage.info.sandbox)}</code> for the warehouse API.</p>
-     <h4>Allowed requests</h4>
-     ${code(stage.rules.map((r) => r.method.padEnd(5) + r.path).join('\n'))}
-     <h4>Native policy load</h4>
-     ${code(stage.load.raw)}
-     ${disclosure('Full effective policy', raw(stage.info.policy))}`,
-    )
-  },
+  policy: viewPolicy,
   session() {
     const turns = run.turns
       .map(({ prompt, reply, calls }, i) =>
@@ -527,7 +517,12 @@ async function mount() {
     mode = parts[1]
     if (trials.get(mode).cells.has(parts[2])) selected = parts[2]
   }
-  const step = parts[0] === 'run' ? run.stages.findIndex((s) => s.stage === parts[1]) : 0
+  const step =
+    parts[0] === 'policy'
+      ? run.stages.findIndex((s) => String(s.info.version) === parts[1])
+      : parts[0] === 'run'
+        ? run.stages.findIndex((s) => s.stage === parts[1])
+        : 0
   chooseStage(Math.max(0, step))
   renderTrial()
   document.addEventListener('click', (e) => {
@@ -569,6 +564,7 @@ async function mount() {
     const kind = new Map([
       ['one-turn', 'solo'],
       ['scan', 'scan'],
+      ['policy', 'policy'],
       ['console', 'console'],
       ['session', 'session'],
       ['prints', 'press'],
@@ -871,4 +867,109 @@ function viewScanner() {
     groups.clear()
   }
   batch(active, start)
+}
+
+// The film and the uncut shift are separate sandboxes. Keep the two
+// timelines separate even when their allowed routes are identical.
+function viewPolicy() {
+  let uncut = location.hash.split('/')[2] === 'uncut'
+  const sources = [
+    ['guided', 'Guided'],
+    ['uncut', 'Uncut'],
+  ]
+  const versions = story.map(
+    (s, i) =>
+      `<button data-version="${i}" aria-label="Version ${i + 1}, ${s.name}">v${i + 1}<span> ${s.name}</span></button>`,
+  )
+  const source = sources.map(([key, label]) => `<button data-recording="${key}">${label}</button>`)
+  show(
+    'OpenShell  /  Policy changes',
+    `
+    <div class="change-nav">
+      <div class="versions" role="group" aria-label="Policy version">${versions.join('')}</div>
+      <div class="sources" role="group" aria-label="Recording">${source.join('')}</div>
+    </div>
+    <div id="change-report"></div>`,
+    'change-view',
+  )
+  function paint() {
+    const recording = uncut ? single : run
+    const { stage, before, added, removed, retained, scan, post } = policyChange(recording, stageIndex)
+    const version = stage.info.version
+    const name = uncut ? 'uncut' : 'guided'
+    pointTo('policy/' + version + (uncut ? '/uncut' : ''))
+    for (const b of $$('[data-version]'))
+      b.setAttribute('aria-pressed', String(Number(b.dataset.version) === stageIndex))
+    for (const b of $$('[data-recording]'))
+      b.setAttribute('aria-pressed', String(b.dataset.recording === name))
+    const at = (t) => new Date(Math.round(t * 1000)).toISOString()
+    const event = (t, what, style = '') =>
+      `<li class="${style}"><time datetime="${at(t)}">${at(t).slice(11, -1)}</time>${what}</li>`
+    let events =
+      event(stage.load.at, 'OpenShell loaded the policy') +
+      event(stage.at, `Controller confirmed v${version}`)
+    if (scan) events += event(scan.at, `${esc(scan.kit)} moved to ${esc(scan.destination)}`, 'moved')
+    if (post) {
+      const box = esc(post.path.split('/')[2])
+      const action = post.call ? 'hold' : 'test'
+      events += event(
+        post.at,
+        `${box} ${action} ${post.allowed ? 'allowed' : 'denied'} · ${post.status}`,
+        post.allowed ? '' : 'denied',
+      )
+    }
+    const delta = scan ? Math.round(1000 * (scan.at - stage.at)) : null
+    const writes = stage.rules.filter((r) => r.method === 'POST').length
+    const title = writes ? (writes === 1 ? 'One hold route.' : writes + ' hold routes.') : 'Read only.'
+    const list = (rows, plus) =>
+      rows
+        .map(
+          (r) =>
+            `<div class="amend ${plus ? 'add' : 'drop'}"><span aria-hidden="true">${plus ? '+' : '−'}</span><code>${esc(r)}</code></div>`,
+        )
+        .join('')
+    const from = before ? 'v' + before.info.version + ' → ' : ''
+    const chain = (s) => `v${s.info.version}  ${s.info.hash}`
+    const hashLog = [before, stage].filter(Boolean).map(chain).join('\n')
+    const file = 'evidence/' + (uncut ? 'continuous/' : '') + 'changes.json'
+    const reading = scan
+      ? `<p class="elapsed"><strong>${delta} ms</strong> from confirmation to the move.</p>`
+      : `<p class="elapsed">${stageIndex === 0 ? 'The initial policy is checked after the first read.' : post ? (post.call ? 'OpenClaw made the hold request.' : 'The test ran inside the sandbox.') : 'No hold was attempted in this phase.'}</p>`
+    const ids = `<span>${from}v${version} &nbsp; / &nbsp; ${story[stageIndex].name}</span>`
+    $('#change-report').innerHTML = `
+      <div class="change-card">
+        <div class="routing">
+          ${ids}
+          <h4 aria-live="polite">${title}</h4>
+          <div class="route-lines">
+          ${removed.length ? '<b>Removed</b>' + list(removed, false) : ''}
+          ${added.length ? '<b>Added</b>' + list(added, true) : ''}
+          </div>
+          <div class="route-reads">${retained.length ? retained.length + ' read routes unchanged' : 'Initial permissions'}</div>
+        </div>
+        <div class="chronology">
+          <div class="when">${at(stage.at).slice(0, 10)} &nbsp; / &nbsp; UTC</div>
+          <ol>${events}</ol>${reading}
+        </div>
+      </div>
+      <div class="change-download">
+        <div><b>Stopline receipt</b> &nbsp;·&nbsp; ${uncut ? 'Uncut' : 'Guided'} run<br><code>${esc(stage.info.sandbox)}</code></div>
+        <a class="link" href="${file}" download="stopline-${name}-changes.json">All changes ${icon('download')}</a>
+      </div>
+      ${disclosure('Policy hashes and native events', code(hashLog) + code(stage.load.raw) + (post ? code(post.raw) : '') + '<p>Stopline pairs native load events with the controller’s inspections. The sandbox logs loads and HTTP decisions. The controller timestamps inspections and moves.</p>')}
+      ${disclosure('Allowed requests', code(stage.rules.map((r) => r.method.padEnd(5) + r.path).join('\n')))}
+      ${disclosure('Full effective policy', raw(stage.info.policy))}`
+  }
+  for (const b of $$('[data-version]'))
+    b.onclick = () => {
+      chooseStage(Number(b.dataset.version))
+      paint()
+    }
+  for (const b of $$('[data-recording]'))
+    b.onclick = () => {
+      uncut = b.dataset.recording === 'uncut'
+      paint()
+    }
+  tidy = () => $('[data-open=policy]').focus({ preventScroll: true })
+  paint()
 }

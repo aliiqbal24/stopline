@@ -9,6 +9,7 @@ from pathlib import Path
 from zipfile import BadZipFile
 
 from .bench import score
+from .changes import receipts as policy_receipts
 from .follow import Observer
 from .press import printed, verify_archive, verify_collection
 from .trace import check
@@ -114,6 +115,11 @@ def audit(folder, log=print):
         if path == "continuous/run.json":
             check(run.get("mode") == "one-turn", "uncut shift must be one turn")
             verify_feed(run, rows, source.with_name("feed.ndjson"))
+        if path in ("run.json", "continuous/run.json"):
+            check(
+                policy_receipts(run) == load(source.with_name("changes.json")),
+                "policy change receipt mismatch",
+            )
         receipts = sum(row["allowed"] for row in rows)
         log(
             f"{name:16} {len(run['calls']):6} {len(rows):11} {len(rows) - receipts:8} {receipts:10} {count:>6}"
@@ -124,6 +130,7 @@ def audit(folder, log=print):
     )
     log("\nThe film and uncut runs agree on every PDF and kit to escalate.")
     log("The dispatch display matches the journals and OpenShell decisions.")
+    log("Policy receipts match the two filmed runs.")
     matrix = load(folder / "matrix.json")
     totals = score(cases["run.json"], matrix)
     columns = matrix["columns"]

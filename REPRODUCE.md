@@ -23,8 +23,11 @@ The checker reads files under `docs/evidence`. It does not execute commands from
 
 ```sh
 python3 -m stopline.verify docs/evidence/continuous/run.json
+python3 -m stopline.changes docs/evidence/continuous/run.json
 python3 -m stopline.handoff my-handoff.html --record docs/evidence/continuous/run.json
 ```
+
+The `changes` command accepts any complete Stopline shift. It verifies the run before emitting the five policy receipts as JSON. [How to read the timestamps](EVIDENCE.md#when-could-the-train-move)
 
 For the full site, including video seeking, use [the hosted demo](https://aliiqbal24.github.io/stopline/). To serve a local copy, run `python3 -m http.server 8080 --bind 127.0.0.1 --directory docs` and visit [localhost](http://127.0.0.1:8080/). A basic file server may need to download the movie before seeking. Opening the HTML as a local file prevents the data requests.
 

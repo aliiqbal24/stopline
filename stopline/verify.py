@@ -164,7 +164,9 @@ def verify(data):
     policies = of("policy")
     check([e["stage"] for e in policies] == PHASES, "missing or reordered policy")
     check(
-        policies[2]["at"] <= changes[0]["at"] <= policies[3]["at"],
+        events.index(policies[2])
+        < events.index(changes[0])
+        < events.index(policies[3]),
         "repacked with write access",
     )
     prev = 0

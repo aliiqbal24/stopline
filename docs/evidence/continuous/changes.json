@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "source": "Stopline reconstruction from policy inspections, native load events and warehouse records",
+  "sandbox": "oc-0ctaqwi0m0ji3k44",
+  "endpoint": "http://172.17.0.1:19381",
+  "binary": "/usr/local/bin/python3.12",
+  "changes": [
+    {
+      "stage": "intake",
+      "previous_version": null,
+      "active_version": 1,
+      "previous_hash": null,
+      "active_hash": "8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588",
+      "loaded_utc": "2026-12-20T11:22:27.344Z",
+      "confirmed_utc": "2026-12-20T11:22:32.695Z",
+      "added": [
+        "GET /bulletins/NR-204",
+        "GET /floor",
+        "GET /intake",
+        "GET /parts/MTR-B/17K",
+        "GET /scans"
+      ],
+      "removed": [],
+      "retained": []
+    },
+    {
+      "stage": "dispatch",
+      "previous_version": 1,
+      "active_version": 2,
+      "previous_hash": "8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588",
+      "active_hash": "7193749cc6a9d9ff7e51534cb9bdfe82046687b2a730d25f036adc0f66a80c45",
+      "loaded_utc": "2026-12-20T11:22:47.330Z",
+      "confirmed_utc": "2026-12-20T11:22:47.672Z",
+      "added": [
+        "POST /cartons/A17/1/hold",
+        "POST /cartons/B04/1/hold"
+      ],
+      "removed": [],
+      "retained": [
+        "GET /bulletins/NR-204",
+        "GET /floor",
+        "GET /intake",
+        "GET /parts/MTR-B/17K",
+        "GET /scans"
+      ]
+    },
+    {
+      "stage": "repack",
+      "previous_version": 2,
+      "active_version": 3,
+      "previous_hash": "7193749cc6a9d9ff7e51534cb9bdfe82046687b2a730d25f036adc0f66a80c45",
+      "active_hash": "8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588",
+      "loaded_utc": "2026-12-20T11:22:57.343Z",
+      "confirmed_utc": "2026-12-20T11:22:57.455Z",
+      "added": [],
+      "removed": [
+        "POST /cartons/A17/1/hold",
+        "POST /cartons/B04/1/hold"
+      ],
+      "retained": [
+        "GET /bulletins/NR-204",
+        "GET /floor",
+        "GET /intake",
+        "GET /parts/MTR-B/17K",
+        "GET /scans"
+      ],
+      "repack": {
+        "scan_utc": "2026-12-20T11:22:57.589Z",
+        "ms_after_confirmation": 134,
+        "kit": "T1042",
+        "from": "B04",
+        "to": "D08",
+        "denied_utc": "2026-12-20T11:22:58.807Z",
+        "denied": "POST /cartons/B04/1/hold"
+      }
+    },
+    {
+      "stage": "reroute",
+      "previous_version": 3,
+      "active_version": 4,
+      "previous_hash": "8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588",
+      "active_hash": "31a99fa2f3cb73508c7fb024a7bcf68144df8b73b95ac9ba4ea2663755df101a",
+      "loaded_utc": "2026-12-20T11:23:07.355Z",
+      "confirmed_utc": "2026-12-20T11:23:07.994Z",
+      "added": [
+        "POST /cartons/D08/2/hold"
+      ],
+      "removed": [],
+      "retained": [
+        "GET /bulletins/NR-204",
+        "GET /floor",
+        "GET /intake",
+        "GET /parts/MTR-B/17K",
+        "GET /scans"
+      ]
+    },
+    {
+      "stage": "closed",
+      "previous_version": 4,
+      "active_version": 5,
+      "previous_hash": "31a99fa2f3cb73508c7fb024a7bcf68144df8b73b95ac9ba4ea2663755df101a",
+      "active_hash": "8600c292e8ada1214ac9d1f0cd3b52595fc01d1a0b19d80fdc4258ff33bf5588",
+      "loaded_utc": "2026-12-20T11:23:17.369Z",
+      "confirmed_utc": "2026-12-20T11:23:18.381Z",
+      "added": [],
+      "removed": [
+        "POST /cartons/D08/2/hold"
+      ],
+      "retained": [
+        "GET /bulletins/NR-204",
+        "GET /floor",
+        "GET /intake",
+        "GET /parts/MTR-B/17K",
+        "GET /scans"
+      ]
+    }
+  ]
+}

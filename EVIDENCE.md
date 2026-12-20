@@ -33,6 +33,14 @@ The agent’s first plan misses A17. The controller rejects it. Once a corrected
 
 The [live display](docs/desk/) reads a [projection](docs/evidence/continuous/feed.ndjson) of controller events, the print journal and native OpenShell decisions. `at` is source time and `t` is observer arrival time in Unix seconds. Logs may arrive after the corresponding receipts. The initial policy is installed at sandbox creation and inspected after the first request. The five times in the display show when the controller recorded its inspections. Use the native `CONFIG:LOADED` entries for enforcement order.
 
+## When could the train move?
+
+[Open the repack receipt.](https://aliiqbal24.github.io/stopline/#policy/3) In the guided run, the native OpenShell log records v3’s policy hash at 09:39:44.725 UTC. The controller recorded that version as effective at 09:39:45.664. The repack followed at 09:39:45.875. The gap between the last two controller events was **211 ms**. [Switch to the uncut shift](https://aliiqbal24.github.io/stopline/#policy/3/uncut) and the gap is **134 ms**. Those are gaps between events in these two runs. They do not measure policy installation latency or a required delay. The controller waits for confirmation, never a fixed interval.
+
+The same read-only policy hash appears three times. The [receipt generator](stopline/changes.py) verifies the run, pairs native loads and controller inspections in order, and shows each version’s rule changes. In the JSON, `loaded_utc` and `denied_utc` come from the sandbox. `confirmed_utc` and `scan_utc` use the controller clock. When controller timestamps tie at millisecond resolution, journal order matters. Stopline reconstructs these records. OpenShell did not issue or sign them.
+
+[Guided receipts](docs/evidence/changes.json) · [Uncut receipts](docs/evidence/continuous/changes.json)
+
 ## Follow one label
 
 1. [B04:1](docs/evidence/prints/B04-1.pdf) originally contains T1042. The initial dispatch grant names this seal.

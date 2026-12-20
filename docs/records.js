@@ -208,3 +208,22 @@ export async function compareLabels(guided, single, onProgress) {
   await Promise.all(Array.from({ length: 4 }, worker))
   return { total: count, bad: bad.sort() }
 }
+
+// Project each permission change from the original run. The offline verifier
+// independently rebuilds the downloadable JSON, including the millisecond gap.
+export function policyChange(recording, position) {
+  const stage = recording.stages[position]
+  const before = recording.stages[position - 1]
+  const routes = (s) => (s?.rules || []).map((r) => r.method + ' ' + r.path).sort()
+  const old = routes(before),
+    next = routes(stage)
+  const added = next.filter((r) => !old.includes(r))
+  const removed = old.filter((r) => !next.includes(r))
+  const retained = next.filter((r) => old.includes(r))
+  const scan = stage.stage === 'repack' ? recording.data.events.find((e) => e.kind === 'scan') : null
+  const post =
+    stage.rows.find((r) => r.method === 'POST' && r.call) || stage.rows.find((r) => r.method === 'POST')
+  need(stage.info.status === 'effective' && stage.info.active_version === stage.info.version)
+  if (scan) need(stage.at <= scan.at && stage.load.at <= scan.at && post?.at >= scan.at && !post.allowed)
+  return { stage, before, added, removed, retained, scan, post }
+}
