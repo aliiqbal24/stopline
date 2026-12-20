@@ -45,9 +45,15 @@ def reconcile(ref, carton, bars, text):
     check(bars == f"CODE-128:{key}", f"{ref} barcode mismatch")
     check(key in text.split(), f"{ref} barcode caption mismatch")
     check(int(seal) == carton["seal"], f"{ref} wrong seal")
-    serials = re.findall(r"\bT[0-9]+\b", text)
+    # Carton T26 also looks like a serial. Read only the manifest between
+    # the unit count and the barcode caption, as printed by press/label.py.
+    _, header, rest = text.partition(f"KIT SERIALS {len(carton['kits']):02d} UNITS ")
+    body, caption, _ = rest.partition(" " + key)
+    serials = body.split()
     check(
-        f"KIT SERIALS {len(serials):02d} UNITS" in text
+        header
+        and caption
+        and all(re.fullmatch(r"T[0-9]+", s) for s in serials)
         and sorted(serials) == sorted(carton["kits"]),
         f"{ref} printed serials differ from carton contents",
     )

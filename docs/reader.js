@@ -39,7 +39,15 @@ async function decode(worker, data, cell, affected) {
     await page.render({ canvas, canvasContext: context, viewport }).promise
     const key = barcode(canvas)
     const { items } = await page.getTextContent()
-    const kits = items.filter((item) => /^T[0-9]+$/.test(item.str))
+    // A carton such as T26 also starts with T. Read the manifest between
+    // the printed unit count and the barcode caption.
+    const words = items.filter((item) => item.str?.trim())
+    const start = words.findIndex((item) => item.str === 'KIT SERIALS')
+    const end = words.findIndex((item) => item.str === key)
+    const count = String(cell.carton.kits.length).padStart(2, '0')
+    if (start < 0 || end <= start + 2 || words[start + 1].str !== `${count} UNITS`)
+      throw Error('Label manifest mismatch')
+    const kits = words.slice(start + 2, end)
     const serials = kits.map((k) => k.str).sort()
     if (
       key !== `SL-${cell.code}-${cell.seal}` ||

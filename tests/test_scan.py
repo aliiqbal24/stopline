@@ -21,6 +21,15 @@ class LabelTests(unittest.TestCase):
             ["T1120", "T1042"],
         )
 
+    def test_carton_with_t_prefix_is_not_a_kit(self):
+        text = "T26 02 CUTOFF 18:45 " + self.text.replace("D08", "T26")
+        bars = self.bars.replace("D08", "T26")
+        self.assertEqual(
+            reconcile("T26:2", self.carton, bars, text), ["T1120", "T1042"]
+        )
+        with self.assertRaises(Mismatch):
+            reconcile("T26:2", self.carton, bars, text.replace("T1120", "T26"))
+
     def test_printed_contents_and_count(self):
         for bad in ["T1120 T1120", "T1120", "T1120 T1042 T1121"]:
             with self.subTest(bad=bad), self.assertRaises(Mismatch):
