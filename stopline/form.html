@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; style-src 'unsafe-inline'">
+<title>Stopline | $notice | Recall handoff</title>
+<style>
+$fonts
+:root{
+  --ink:#092f28;--pine:#0b493c;--red:#ac2d1c;--sub:#405c53;
+  --rule:#b9c2b6;--display:800 1em/.95 Dispatch,Impact,sans-serif;
+  --mono:500 1em/1.45 Plex,monospace;
+}
+@page{size:letter;margin:.51in .55in .42in}
+*{box-sizing:border-box}
+body{font:560 15px/1.47 Manrope,Arial,sans-serif;margin:0;color:var(--ink);background:#fff;font-variant-numeric:tabular-nums}
+header,footer,.sides,.track,.parcel,.receipt,.brand,.state{display:flex;align-items:center;justify-content:space-between}
+p,h1,h2{margin:0}
+header{border-bottom:2px solid var(--ink);padding-bottom:14px}
+.brand,h1,h2,.count,.state{font:var(--display);text-transform:uppercase}
+.brand{font-size:34px;gap:9px;letter-spacing:-.01em}
+.brand svg{height:26px;color:var(--red)}
+small,time,code,td,th,.rail,footer{font:var(--mono)}
+small,footer,time,.rail{text-transform:uppercase;font-size:11px;letter-spacing:.07em;color:var(--sub)}
+small{display:block;font-weight:500;margin-bottom:5px}
+.rail{font-size:12px;letter-spacing:.09em}
+.sides{gap:1em}
+.title{margin:24px 0 22px}
+h1{font-size:62px;letter-spacing:-.015em}
+.state{border:2px solid currentColor;color:var(--red);padding:6px 12px 8px;font-size:25px;letter-spacing:.03em;transform:rotate(-3deg);margin-right:4px;border-radius:3px}
+.track{display:grid;grid-template-columns:1.1fr 1.2fr .84fr 1.95fr;border-block:1px solid var(--rule);padding:12px 0 13px}
+.track b{font-size:16px}
+.track .wide{text-align:right}
+time{color:var(--ink);font-size:13px;letter-spacing:0}
+section{margin-top:26px}
+section h2{font-size:31px;letter-spacing:-.006em}
+h2 span{color:var(--red);margin-right:13px}
+.parcel{color:var(--red);border-inline-start:5px solid var(--red);padding:9px 18px 10px;background:#fbf2e9;justify-content:flex-start;gap:13%;margin-top:17px}
+.parcel small{color:var(--red)}
+.parcel b{font:var(--mono);display:block;font-size:27px;line-height:1.1;overflow-wrap:anywhere}
+p{margin:11px 0 0;font-size:14.5px;letter-spacing:-.004em;max-width:78ch}
+table{width:100%;border-collapse:collapse;margin-top:13px;text-align:left;overflow-wrap:anywhere}
+td,th{padding:8px 8px 8px 0;border-bottom:1px solid var(--rule);font-size:14px}
+thead th{font-size:11px;color:var(--sub);text-transform:uppercase;letter-spacing:.06em;border-bottom:1.5px solid var(--ink);padding:0 0 5px}
+tr>:last-child{text-align:right;padding-right:0}
+tr>:first-child{width:19%}
+.pause{color:var(--pine);font:800 14px/1.2 Manrope,sans-serif}
+.pause::before{content:"";display:inline-block;margin-right:7px;width:3px;height:11px;border-inline:3px solid currentColor}
+code{font-size:.96em}
+.note{margin:14px 0 0;font-weight:600}
+.cut{border-top:1.5px dashed var(--sub);margin-top:34px;padding-top:20px}
+.cut b{font-size:16px}
+.receipt{gap:26px;margin-top:29px}
+.receipt>div{flex:1;border-bottom:1px solid var(--ink);padding-bottom:37px}
+.receipt>div:last-child{flex:.66}
+footer{padding-top:15px;margin-top:27px;border-top:2px solid var(--ink);letter-spacing:.01em;gap:12px}
+footer code{font-size:11px;overflow-wrap:anywhere;text-transform:none}
+.sides,header,footer,tr,.parcel,.cut{break-inside:avoid}
+h2,.title{break-after:avoid}
+@media screen {
+ html{background:#e7ebe5}
+ body{max-width:8.5in;margin:28px auto;padding:clamp(18px,6vw,53px);box-shadow:0 2px 20px #06291a14}
+}
+@media screen and (max-width:670px){
+ body{margin:0 auto}
+ header .rail{font-size:9px;text-align:right;max-width:20ch;text-wrap:balance}
+ .receipt>div{padding-bottom:24px}
+ .cut .sides{align-items:start;flex-direction:column;gap:4px}
+ .brand{font-size:29px}
+ .brand svg{height:22px}
+ h1{font-size:clamp(31px,7.3vw,46px)}
+ section h2{font-size:26px}
+ .state{font-size:clamp(14px,3.4vw,19px);padding:5px 7px;white-space:nowrap}
+ .track{grid-template-columns:1fr 1.6fr;gap:10px}
+ .track .wide{text-align:left}
+ .track b{font-size:14px}
+ time{font-size:11px}
+ .parcel{gap:10%;padding-inline:11px}
+ .parcel b{font-size:19px}
+ td,th{font-size:11px;padding-right:3px}
+ thead th{font-size:10px}
+ td:last-child{width:15%}
+ .pause{font-size:11px}
+ .pause::before{display:none}
+ .receipt{gap:10px}
+ .receipt small{font-size:10px}
+ .cut .rail{font-size:10px}
+ footer{flex-wrap:wrap;gap:4px}
+}
+@media print {
+ body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 56 46" aria-hidden="true"><path fill="currentColor" transform="translate(8.5 0) skewX(-14)" d="M11 0h10v46H11zM30 0h10v46H30zM1 5h49v4H1zM1 16h49v4H1zM1 27h49v4H1zM1 38h49v4H1z"/></svg>
+    Stopline
+  </div>
+  <div class="rail">North Pole Dispatch &nbsp; / &nbsp; Drill</div>
+</header>
+<main>
+  <div class="sides title">
+    <h1>Recall handoff</h1>
+    <div class="state">$status</div>
+  </div>
+  <div class="track">
+    <div><small>Bulletin</small><b>$notice</b></div>
+    <div><small>Part</small><b>$part</b></div>
+    <div><small>Lot</small><b>$lot</b></div>
+    <div class="wide"><small>Queue checked</small><time>$time</time></div>
+  </div>
+  <section>
+    <div class="sides">
+      <h2><span>01</span>Human review</h2>
+      <div class="rail">Sent &nbsp; / &nbsp; $total</div>
+    </div>
+    $sent
+    <p>$task</p>
+  </section>
+  <section>
+    <div class="sides">
+      <h2><span>02</span>On the floor</h2>
+      <div class="rail">Held &nbsp; / &nbsp; $count</div>
+    </div>
+    <table>
+      <thead><tr><th>Carton</th><th>Affected kits</th><th>CUPS job</th><th>Label</th></tr></thead>
+      <tbody>$held</tbody>
+    </table>
+    <p class="note">The scanner recorded <code>$kit</code> moving from <code>$source</code> to <code>$target</code>. The printer delivered <b>$printed labels</b>.</p>
+    <p>Check the code and seal together. The number after the colon is the seal revision.</p>
+  </section>
+  <section class="cut">
+    <div class="sides">
+      <b>Review receipt</b>
+      <div class="rail">$notice &nbsp; / &nbsp; $part &nbsp; / &nbsp; $lot</div>
+    </div>
+    <div class="receipt">
+      <div><small>Assigned to</small></div>
+      <div><small>Reference</small></div>
+      <div><small>Time · UTC</small></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div>Verified run &nbsp; / &nbsp; <code>$sandbox</code></div>
+  <div>Synthetic inventory</div>
+</footer>
+</body>
+</html>
