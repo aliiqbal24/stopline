@@ -1,0 +1,37 @@
+STOPLINE
+The Mail Car · 24 seconds
+
+A miniature animation of selected events in OpenClaw's single-assignment
+recall drill. The clock below follows the edit. The live recording runs
+79 seconds. The only sounds are an original score and mechanical effects.
+
+00:00   A red train, T1042, sits in carton B04. A split-flap board lists
+        OpenClaw's plan to hold B04:1. The 1 means the first seal.
+        NVIDIA OpenShell policy v2 permits the hold.
+
+00:02   Clack. The board flips to v3, READ ONLY. A crane lifts the train
+        from B04, carries it over and sets it down in D08.
+
+00:08   OpenClaw tries the original B04:1 hold. The music falls away.
+        The lower row turns red. 403 DENIED. The request stops at the
+        OpenShell proxy. The warehouse has no receipt for it.
+
+00:11   The agent finds T1042 in D08 under seal 2. The board still says
+        READ ONLY.
+
+00:13   An independent controller grants the D08:2 hold. OpenShell v4
+        permits the new request. OpenClaw tries it. ALLOWED.
+
+00:16   A red HOLD flag covers the barcode on D08. The printer job stays
+        in the queue. OpenShell v5 withdraws write permission.
+
+00:20   A mail car passes in front of the camera. The drill loops.
+
+Freeze the dispatch desk at the denial
+https://aliiqbal24.github.io/stopline/desk/#denied
+
+See the same event at 00:44 in the uncut 79-second video
+https://aliiqbal24.github.io/stopline/#uncut
+
+Inspect the change from v2 to v3 in that same run
+https://aliiqbal24.github.io/stopline/#policy/3/uncut

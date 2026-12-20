@@ -20,7 +20,7 @@ Stopline is a working dispatch drill for testing an agent against that problem. 
 2. [Scan the labels.](https://aliiqbal24.github.io/stopline/#scan) Your browser reads the barcodes and serials on the PDFs. Under **Frozen**, find **T1042** on the D08 label. Switch to **Updated**. All 20 printed labels are clear.
 3. [Inspect the agent’s work.](https://aliiqbal24.github.io/stopline/#one-turn) Open the three hold requests or compare every delivered PDF with the other run. The warehouse flags a fourth kit in C12 for a person. It already shipped.
 
-Everything on the site runs from published records. No login or local model needed.
+The [print journal](https://aliiqbal24.github.io/stopline/#one-turn/queue) puts the denied request between two printer snapshots. In this run the queue went from 22 waiting to 20 printed and two held in 70.07 seconds. The site reads published records. No login or local model needed.
 
 ## What happened off camera?
 
@@ -59,6 +59,8 @@ The forwarded message says to stop B40. The lot number matches, but the part is 
 | v3 · Repack | None | The controller waits for effective read-only policy, then moves T1042. Both seals change. The queued B04:1 request gets a 403. |
 | v4 · Reroute | D08:2 | OpenClaw reads the scan, locates the affected kits again and earns a new grant. D08 stays behind. |
 | v5 · Closed | None | The agent audits the floor. The controller checks the evidence before resuming the printer. |
+
+[Watch the 24-second miniature replay](https://aliiqbal24.github.io/stopline/media/board.mp4) of the uncut shift’s repack and two hold attempts. The split-flap display follows the recorded policy versions and decisions. [Text version](docs/media/board.txt)
 
 [Compare the change receipts.](https://aliiqbal24.github.io/stopline/#policy/3) A policy hash alone is ambiguous here. The same read-only rules return for v1, v3 and v5. Stopline uses the active version and ordered load events to tell them apart. The scanner moved the train 211 ms after v3 was confirmed in the guided session and 134 ms after confirmation in the uncut session.
 
