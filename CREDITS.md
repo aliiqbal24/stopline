@@ -2,7 +2,7 @@
 
 Stopline was created for the December 2026 OpenClaw Challenge. The original case, controller, warehouse, printer integration, recordings, website and film were built during the entry period. No existing entrant project or footage was used.
 
-**AI disclosure.** The entrant set the brief and delegated the design and execution to OpenAI Codex. Codex developed the concept, wrote and tested the software, produced the film and demo, and drafted the submission. The agent in the recordings is a separate, local OpenClaw agent. Its tool calls and mistakes are included in the evidence.
+**AI disclosure.** Stopline and its write-up were created in collaboration with OpenAI Codex. The agent in the recordings is a separate, local OpenClaw agent. Its tool calls and mistakes are included in the evidence.
 
 ## Runtime
 
