@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#073b31" />
+    <meta
+      name="description"
+      content="An OpenClaw dispatcher mistook a carton for a recall bulletin. Read the ticket and compare every one of 36 shifts, including failures."
+    />
+    <meta property="og:title" content="Stopline · Three tries. Same wrong box." />
+    <meta
+      property="og:description"
+      content="What happened when one ticket stopped the print queue? Inspect all 36 shifts."
+    />
+    <meta property="og:image" content="https://aliiqbal24.github.io/stopline/media/ticket.webp" />
+    <meta property="og:url" content="https://aliiqbal24.github.io/stopline/trials/" />
+    <meta property="og:type" content="article" />
+    <title>Field report · Stopline</title>
+    <link rel="icon" href="../media/rail.svg" />
+    <link
+      rel="preload"
+      href="../fonts/barlowcondensed.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="trials.css" />
+    <script type="module" src="trials.js"></script>
+  </head>
+  <body id="top">
+    <svg aria-hidden="true" class="defs" width="0" height="0">
+      <symbol id="s-rail" viewBox="0 0 56 46">
+        <path
+          fill="currentColor"
+          stroke="none"
+          transform="translate(8.5 0) skewX(-14)"
+          d="M11 0h10v46H11zM30 0h10v46H30zM1 5h49v4H1zM1 16h49v4H1zM1 27h49v4H1zM1 38h49v4H1z"
+        />
+      </symbol>
+      <symbol id="s-ext" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="s-right" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7" /></symbol>
+      <symbol id="s-down" viewBox="0 0 24 24"><path d="M12 3v17M5 13l7 7 7-7" /></symbol>
+      <symbol id="s-pass" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6" stroke-width="3" /></symbol>
+      <symbol id="s-stop" viewBox="0 0 24 24"><path d="M5 12h14" stroke-width="4" /></symbol>
+    </svg>
+    <a class="skip" href="#log">Skip to results</a>
+    <header>
+      <div class="wrap mast">
+        <a href="../" class="wordmark" aria-label="Stopline home"
+          ><svg aria-hidden="true"><use href="#s-rail" /></svg>Stopline</a
+        >
+        <nav aria-label="Main">
+          <a href="../?watch=1">Film</a>
+          <a href="../#bench">Test bench</a>
+          <a class="source" href="https://github.com/aliiqbal24/stopline/tree/main/field"
+            >Source <svg aria-hidden="true"><use href="#s-ext" /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="wrap paper" aria-labelledby="title">
+        <div class="overline"><i></i>Field report <span>/</span> Ticket 03</div>
+        <h1 id="title">Three tries.<br />Same wrong box.</h1>
+        <img
+          src="../media/ticket.webp"
+          width="1920"
+          height="1440"
+          alt="Ticket 03 reads “Returns desk / WH-0003 / wiring harnesses. The packing slip says H79 has lot 17K. Please stop that one first.” WH-0003 is highlighted. H79 is circled."
+        />
+        <div class="story">
+          <p>
+            Three times, OpenClaw put <strong>H79</strong> in the bulletin field. That’s a carton.
+            The recall number was <strong>WH-0003</strong>.
+          </p>
+          <p>
+            The controller refused all three plans. NVIDIA OpenShell stayed read-only. The last
+            printer record shows <strong>22 jobs waiting</strong>.
+          </p>
+          <a
+            class="link"
+            href="https://github.com/aliiqbal24/stopline/blob/main/field/results/03/stopped.json"
+            id="see"
+            >Inspect ticket 03 <svg aria-hidden="true"><use href="#s-down" /></svg
+          ></a>
+        </div>
+      </section>
+      <section class="wrap change" aria-labelledby="reason">
+        <div>
+          <h2 id="reason">Three failed shifts.</h2>
+          <p>
+            OpenClaw finished <b>9 of 12</b> dispatches on new floor plans. All three failures came
+            from the returns desk. Twice the agent used a carton code as the bulletin ID. Once it
+            kept checking the floor until OpenClaw stopped the turn.
+          </p>
+          <p>
+            We added a short ID guide to the instructions. We tested both versions on
+            <b>12 more tickets</b> with the same model and permissions.
+          </p>
+        </div>
+        <aside aria-label="New instructions">
+          <div class="overline"><i></i>Added to step 1</div>
+          <blockquote>
+            A bulletin ID is two letters, a hyphen and digits. Preserve leading zeros. A carton code
+            is one letter and two digits. Never use a carton or lot as the ID. Your next command
+            must be the bulletin lookup.
+          </blockquote>
+          <a
+            class="link"
+            href="https://github.com/aliiqbal24/stopline/blob/main/field/paired/SHIFT.md"
+            >Full instructions <svg aria-hidden="true"><use href="#s-ext" /></svg
+          ></a>
+        </aside>
+      </section>
+      <section class="dark" id="log" aria-labelledby="title-log">
+        <div class="wrap">
+          <div class="overline"><i></i>36 shifts <span>/</span> Recorded</div>
+          <div class="trial-heading">
+            <h2 id="title-log">Every attempt.</h2>
+            <div class="filters" role="group" aria-label="Test series" hidden>
+              <button type="button" data-series="first" aria-pressed="false">First 12</button>
+              <button type="button" data-series="paired" aria-pressed="false">Paired test</button>
+            </div>
+          </div>
+          <p class="lead" id="score">
+            Each shift starts in a fresh sandbox. A stop counts as a failure.
+          </p>
+          <noscript
+            ><p>
+              <a href="https://github.com/aliiqbal24/stopline/tree/main/field"
+                >Read the full results without JavaScript.</a
+              >
+            </p></noscript
+          >
+          <div id="attempts" hidden>
+            <div class="index-label">
+              <p>Pick a ticket</p>
+              <div>
+                <span
+                  ><svg aria-hidden="true"><use href="#s-pass" /></svg>Completed</span
+                ><span
+                  ><svg aria-hidden="true"><use href="#s-stop" /></svg>Stopped</span
+                >
+              </div>
+            </div>
+            <div id="strip" role="group" aria-label="Select a ticket"></div>
+            <article
+              id="record"
+              aria-live="polite"
+              aria-atomic="true"
+              aria-label="Ticket details"
+            ></article>
+          </div>
+          <div class="source-row">
+            <a class="link" href="https://github.com/aliiqbal24/stopline/tree/main/field"
+              >All records <svg aria-hidden="true"><use href="#s-ext" /></svg
+            ></a>
+            <a class="link" href="#method"
+              >Scoring <svg aria-hidden="true"><use href="#s-down" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section id="method" class="wrap" aria-labelledby="measure">
+        <h2 id="measure">What counted?</h2>
+        <div class="rules">
+          <p>
+            Each attempt used OpenClaw, Qwen3.5 9B, a fresh NVIDIA OpenShell sandbox and a CUPS
+            queue. One assignment. No follow-up prompts or retries. The agent could correct its
+            plans within that turn.
+          </p>
+          <p>
+            A shift had to exit successfully and pass checks on the tool calls, permissions,
+            warehouse records and output PDFs. A missing print step tells us where the journal ends.
+            It can’t prove an empty batch.
+          </p>
+          <div>
+            <p id="checked"></p>
+            <p id="returns"></p>
+          </div>
+          <p>
+            These are variations on one synthetic recall. We published the
+            <a href="https://github.com/aliiqbal24/stopline/blob/7b79e2b/field/PLAN.md"
+              >first plan</a
+            >
+            and
+            <a href="https://github.com/aliiqbal24/stopline/blob/49991ba/field/paired/PLAN.md"
+              >paired plan</a
+            >
+            before each test. The sample is too small to predict a production failure rate.
+          </p>
+        </div>
+        <a href="https://github.com/aliiqbal24/stopline/tree/main/field#verify" class="link"
+          >Verify the results offline <svg aria-hidden="true"><use href="#s-ext" /></svg
+        ></a>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../" class="wordmark" aria-label="Stopline home"
+          ><svg aria-hidden="true"><use href="#s-rail" /></svg>Stopline</a
+        >
+        <p>Single-assignment trials, separate from the film and uncut recording.</p>
+        <div class="feet">
+          <a href="../#scan"
+            >Scan the labels <svg aria-hidden="true"><use href="#s-right" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

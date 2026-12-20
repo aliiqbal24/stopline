@@ -6,6 +6,7 @@ Pick the smallest experiment that answers your question. All commands start at t
 | --- | --- | --- |
 | Do the published records agree? | [Offline audit](#offline-audit) | Python 3.12+ |
 | Which serials made it onto a label? | [Read the labels](#read-the-labels) | Browser, or Python with Poppler and ZBar |
+| How did OpenClaw handle new cases? | [36 single-assignment attempts](field/README.md#verify) | Python 3.12+ for the audit |
 | Does a fresh printer deliver identical PDFs? | [Print replay](#print-replay) | Python and Docker |
 | Will OpenShell enforce the rules again? | [Seven policy trials](#seven-policy-trials) | Add a local OpenShell gateway |
 | Will OpenClaw make the decisions again? | [New agent shift](#new-agent-shift) | Add Node, the pinned plugin and Ollama |
@@ -42,6 +43,8 @@ python3 -m stopline.scan
 ```
 
 This checks the records first, then reads each distinct PDF once, decodes its Code 128 bars, compares printed unit counts and serials with inventory, and reports any recalled kit on a delivered label. Look for `T1042 in D08:2` under `frozen` and 20 labels with no recalled kits under `reroute`. The blanket policy stopped all printing.
+
+The separate [field report](https://aliiqbal24.github.io/stopline/trials/) covers new ticket formats and floor plans. Run `python3 -m field.report --scan` to verify its two series and scan every delivered label. The original [twelve-attempt protocol](field/PLAN.md) and [paired test](field/paired/PLAN.md) explain how to run them live.
 
 The browser libraries are checked in. To rebuild them with Node 24 and npm, run
 

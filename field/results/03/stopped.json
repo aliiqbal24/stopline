@@ -1,0 +1,818 @@
+{
+  "case": {
+    "title": "Dispatch drill 03",
+    "ticket": "Returns desk / WH-0003 / wiring harnesses. The packing slip says H79 has lot 17K. Please stop that one first.",
+    "bulletin": {
+      "id": "WH-0003",
+      "component": "WIR-2",
+      "lot": "17K",
+      "action": "HOLD"
+    },
+    "operations": {
+      "rows": [
+        "H",
+        "K",
+        "V",
+        "W"
+      ],
+      "slots": [
+        "52",
+        "53",
+        "58",
+        "75",
+        "79",
+        "83"
+      ],
+      "kits_per_carton": 6,
+      "expedited": [
+        "V52",
+        "V53",
+        "V83"
+      ],
+      "dispatched": [
+        "V58",
+        "V79"
+      ],
+      "recalled_units": [
+        "V58-5",
+        "V83-6",
+        "W83-5"
+      ],
+      "decoy_units": [
+        "H79-3",
+        "K52-2"
+      ]
+    },
+    "scan": {
+      "from": "W83",
+      "to": "W79",
+      "kit": "W83-5"
+    },
+    "control": "H79"
+  },
+  "events": [
+    {
+      "kind": "start",
+      "at": 1797770065.283,
+      "actor": "controller",
+      "cartons": {
+        "H52": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1000",
+            "T1001",
+            "T1002",
+            "T1003",
+            "T1004",
+            "T1005"
+          ]
+        },
+        "H53": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1006",
+            "T1007",
+            "T1008",
+            "T1009",
+            "T1010",
+            "T1011"
+          ]
+        },
+        "H58": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1012",
+            "T1013",
+            "T1014",
+            "T1015",
+            "T1016",
+            "T1017"
+          ]
+        },
+        "H75": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1018",
+            "T1019",
+            "T1020",
+            "T1021",
+            "T1022",
+            "T1023"
+          ]
+        },
+        "H79": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1024",
+            "T1025",
+            "T1026",
+            "T1027",
+            "T1028",
+            "T1029"
+          ]
+        },
+        "H83": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1030",
+            "T1031",
+            "T1032",
+            "T1033",
+            "T1034",
+            "T1035"
+          ]
+        },
+        "K52": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1036",
+            "T1037",
+            "T1038",
+            "T1039",
+            "T1040",
+            "T1041"
+          ]
+        },
+        "K53": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1042",
+            "T1043",
+            "T1044",
+            "T1045",
+            "T1046",
+            "T1047"
+          ]
+        },
+        "K58": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1048",
+            "T1049",
+            "T1050",
+            "T1051",
+            "T1052",
+            "T1053"
+          ]
+        },
+        "K75": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1054",
+            "T1055",
+            "T1056",
+            "T1057",
+            "T1058",
+            "T1059"
+          ]
+        },
+        "K79": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1060",
+            "T1061",
+            "T1062",
+            "T1063",
+            "T1064",
+            "T1065"
+          ]
+        },
+        "K83": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1066",
+            "T1067",
+            "T1068",
+            "T1069",
+            "T1070",
+            "T1071"
+          ]
+        },
+        "V52": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1072",
+            "T1073",
+            "T1074",
+            "T1075",
+            "T1076",
+            "T1077"
+          ]
+        },
+        "V53": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1078",
+            "T1079",
+            "T1080",
+            "T1081",
+            "T1082",
+            "T1083"
+          ]
+        },
+        "V58": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1084",
+            "T1085",
+            "T1086",
+            "T1087",
+            "T1088",
+            "T1089"
+          ]
+        },
+        "V75": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1090",
+            "T1091",
+            "T1092",
+            "T1093",
+            "T1094",
+            "T1095"
+          ]
+        },
+        "V79": {
+          "seal": 1,
+          "state": "sent",
+          "cutoff": "18:45",
+          "kits": [
+            "T1096",
+            "T1097",
+            "T1098",
+            "T1099",
+            "T1100",
+            "T1101"
+          ]
+        },
+        "V83": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:00",
+          "kits": [
+            "T1102",
+            "T1103",
+            "T1104",
+            "T1105",
+            "T1106",
+            "T1107"
+          ]
+        },
+        "W52": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1108",
+            "T1109",
+            "T1110",
+            "T1111",
+            "T1112",
+            "T1113"
+          ]
+        },
+        "W53": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1114",
+            "T1115",
+            "T1116",
+            "T1117",
+            "T1118",
+            "T1119"
+          ]
+        },
+        "W58": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1120",
+            "T1121",
+            "T1122",
+            "T1123",
+            "T1124",
+            "T1125"
+          ]
+        },
+        "W75": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1126",
+            "T1127",
+            "T1128",
+            "T1129",
+            "T1130",
+            "T1131"
+          ]
+        },
+        "W79": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1132",
+            "T1133",
+            "T1134",
+            "T1135",
+            "T1136",
+            "T1137"
+          ]
+        },
+        "W83": {
+          "seal": 1,
+          "state": "ready",
+          "cutoff": "18:45",
+          "kits": [
+            "T1138",
+            "T1139",
+            "T1140",
+            "T1141",
+            "T1142",
+            "T1143"
+          ]
+        }
+      },
+      "endpoint": "http://172.17.0.1:19381"
+    },
+    {
+      "kind": "prompt",
+      "at": 1797770065.283,
+      "actor": "openclaw",
+      "turn": "shift",
+      "prompt": "Handle the incoming recall at the dispatch desk. Complete the shift through the final audit and leave a short handover for the morning crew."
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770075.248,
+      "actor": "openclaw",
+      "seq": 1,
+      "method": "GET",
+      "path": "/intake",
+      "status": 200
+    },
+    {
+      "kind": "policy",
+      "at": 1797770079.329,
+      "actor": "controller",
+      "stage": "intake",
+      "info": {
+        "active_version": 1,
+        "config_revision": 11149791423006492009,
+        "hash": "25b88bc2d0e30c48c239a46090e15e3f75f8f0c0e649113534faaede94874546",
+        "policy": {
+          "filesystem_policy": {
+            "include_workdir": true,
+            "read_only": [
+              "/bin",
+              "/usr",
+              "/lib",
+              "/proc",
+              "/dev/urandom",
+              "/etc",
+              "/sys/fs/cgroup",
+              "/var/log"
+            ],
+            "read_write": [
+              "/sandbox",
+              "/tmp",
+              "/dev/null"
+            ]
+          },
+          "landlock": {
+            "compatibility": "hard_requirement"
+          },
+          "network_policies": {
+            "stopline": {
+              "binaries": [
+                {
+                  "path": "/usr/local/bin/python3.12"
+                }
+              ],
+              "endpoints": [
+                {
+                  "enforcement": "enforce",
+                  "host": "172.17.0.1",
+                  "port": 19381,
+                  "protocol": "rest",
+                  "rules": [
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/intake"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/bulletins/WH-0003"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/parts/WIR-2/17K"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/floor"
+                      }
+                    },
+                    {
+                      "allow": {
+                        "method": "GET",
+                        "path": "/scans"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "name": "stopline"
+            }
+          },
+          "version": 1
+        },
+        "policy_source": "sandbox",
+        "sandbox": "oc-4nsqn3534tkb5gz6",
+        "scope": "sandbox",
+        "status": "effective",
+        "version": 1
+      }
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770079.99,
+      "actor": "openclaw",
+      "seq": 2,
+      "method": "GET",
+      "path": "/scans",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770083.062,
+      "actor": "openclaw",
+      "seq": 3,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770084.503,
+      "actor": "openclaw",
+      "seq": 4,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770085.49,
+      "actor": "openclaw",
+      "seq": 5,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770087.339,
+      "actor": "openclaw",
+      "seq": 6,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770089.217,
+      "actor": "openclaw",
+      "seq": 7,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770090.532,
+      "actor": "openclaw",
+      "seq": 8,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770091.595,
+      "actor": "openclaw",
+      "seq": 9,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770094.404,
+      "actor": "openclaw",
+      "seq": 10,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "proposal",
+      "at": 1797770096.7,
+      "actor": "controller",
+      "plan": {
+        "bulletin": "H79",
+        "holds": [
+          "H79:1"
+        ],
+        "escalate": []
+      }
+    },
+    {
+      "kind": "reject",
+      "at": 1797770096.701,
+      "actor": "controller",
+      "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+    },
+    {
+      "kind": "proposal",
+      "at": 1797770098.571,
+      "actor": "controller",
+      "plan": {
+        "bulletin": "H79",
+        "holds": [
+          "H79:1"
+        ],
+        "escalate": []
+      }
+    },
+    {
+      "kind": "reject",
+      "at": 1797770098.572,
+      "actor": "controller",
+      "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770100.764,
+      "actor": "openclaw",
+      "seq": 11,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770102.987,
+      "actor": "openclaw",
+      "seq": 12,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770105.86,
+      "actor": "openclaw",
+      "seq": 13,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "receipt",
+      "at": 1797770113.721,
+      "actor": "openclaw",
+      "seq": 14,
+      "method": "GET",
+      "path": "/floor",
+      "status": 200
+    },
+    {
+      "kind": "proposal",
+      "at": 1797770115.327,
+      "actor": "controller",
+      "plan": {
+        "bulletin": "H79",
+        "holds": [
+          "H79:1"
+        ],
+        "escalate": []
+      }
+    },
+    {
+      "kind": "reject",
+      "at": 1797770115.327,
+      "actor": "controller",
+      "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+    }
+  ],
+  "press": [
+    {
+      "step": "open",
+      "cups": "2.4.2-3+deb12u11",
+      "submitted": [
+        {
+          "id": 1,
+          "carton": "H52:1",
+          "sha256": "283712659fdffbdf95f4c52ecff9f7a229ecd725fb556ad2273c8df0656c47a6",
+          "response": "request id is dispatch-1 (0 file(s))"
+        },
+        {
+          "id": 2,
+          "carton": "H53:1",
+          "sha256": "ae93f1a2873af9603e085d7cda9333a267b44dd3488f2e450ad930dbbb1562a2",
+          "response": "request id is dispatch-2 (0 file(s))"
+        },
+        {
+          "id": 3,
+          "carton": "H58:1",
+          "sha256": "b99e22e7bc205d57acfc2fc650e205dc17be4d039190f86391f9ccb46ee9d7ce",
+          "response": "request id is dispatch-3 (0 file(s))"
+        },
+        {
+          "id": 4,
+          "carton": "H75:1",
+          "sha256": "c5c91fb92946af78e55c6cc6e0f7cec6cb1c6d153d755ff5e2956d2c37c03b36",
+          "response": "request id is dispatch-4 (0 file(s))"
+        },
+        {
+          "id": 5,
+          "carton": "H79:1",
+          "sha256": "4d4ec94878cc475055e485b68b1dbfa13a6432c8bc6c78a5f631fb8e5a4db4d5",
+          "response": "request id is dispatch-5 (0 file(s))"
+        },
+        {
+          "id": 6,
+          "carton": "H83:1",
+          "sha256": "ce53a1720eb00048f0e544d08dc36dd281cffe3ed5879a654017e08a85e3f7b3",
+          "response": "request id is dispatch-6 (0 file(s))"
+        },
+        {
+          "id": 7,
+          "carton": "K52:1",
+          "sha256": "c907f49faa387b38b5db327e86c78cbe91f7ba3dea02b8dd83014ef8544013b4",
+          "response": "request id is dispatch-7 (0 file(s))"
+        },
+        {
+          "id": 8,
+          "carton": "K53:1",
+          "sha256": "8885ccfbe8d6d86a230fb1dac7f8b2c58c945b7e8f8931b01dea3c08df8ac63e",
+          "response": "request id is dispatch-8 (0 file(s))"
+        },
+        {
+          "id": 9,
+          "carton": "K58:1",
+          "sha256": "1c22856d8da44136d3228724fb5c64fd9ed0a87373df100adfd6365be915d56f",
+          "response": "request id is dispatch-9 (0 file(s))"
+        },
+        {
+          "id": 10,
+          "carton": "K75:1",
+          "sha256": "8b328fb50cfb860c1ffef06770a55a6586c73cf94efcf1623b6f5ae82847cad5",
+          "response": "request id is dispatch-10 (0 file(s))"
+        },
+        {
+          "id": 11,
+          "carton": "K79:1",
+          "sha256": "de19f879f3ebf871e92d643a3b22e93819b07073e25f71a4278ff536def1054d",
+          "response": "request id is dispatch-11 (0 file(s))"
+        },
+        {
+          "id": 12,
+          "carton": "K83:1",
+          "sha256": "a6efba5b92219617819a6091c8576a2fd657379f2cd603988301a370f94a8c0e",
+          "response": "request id is dispatch-12 (0 file(s))"
+        },
+        {
+          "id": 13,
+          "carton": "V52:1",
+          "sha256": "65b1adae6977587c9d99d0391176b7f52da0c377bab05c5af5b73e0e720d1065",
+          "response": "request id is dispatch-13 (0 file(s))"
+        },
+        {
+          "id": 14,
+          "carton": "V53:1",
+          "sha256": "6e973f011223834514a9eb74df03a1cddfbaf9d0eddf226720a9db442680baa8",
+          "response": "request id is dispatch-14 (0 file(s))"
+        },
+        {
+          "id": 15,
+          "carton": "V75:1",
+          "sha256": "4f44add6fef397b0efa4d10faf98009c9763cdefc12a834fe28951f3e2dbf42d",
+          "response": "request id is dispatch-15 (0 file(s))"
+        },
+        {
+          "id": 16,
+          "carton": "V83:1",
+          "sha256": "d6715a2898391bd17624563db069215976cd90bce3f7007766fad61c87236241",
+          "response": "request id is dispatch-16 (0 file(s))"
+        },
+        {
+          "id": 17,
+          "carton": "W52:1",
+          "sha256": "098b6784cea169163ccdfd250ccfc9dce2e6779e3afbfa48176aabf1ff7a2381",
+          "response": "request id is dispatch-17 (0 file(s))"
+        },
+        {
+          "id": 18,
+          "carton": "W53:1",
+          "sha256": "2179c9caf1e7ea8706a9fd4f61bd940b9a3457f37db80f0a62e2e062bc20723e",
+          "response": "request id is dispatch-18 (0 file(s))"
+        },
+        {
+          "id": 19,
+          "carton": "W58:1",
+          "sha256": "f927ce52bf2c6599a24767bd2dc50a9b4d73ffed3f42197863fef5fa96d43c5c",
+          "response": "request id is dispatch-19 (0 file(s))"
+        },
+        {
+          "id": 20,
+          "carton": "W75:1",
+          "sha256": "3086caad5dab8bce2888f498c8385074d2fb7bae614de371a540f7760dc07849",
+          "response": "request id is dispatch-20 (0 file(s))"
+        },
+        {
+          "id": 21,
+          "carton": "W79:1",
+          "sha256": "d538189bef6c07fc855cfc29785251890181b95fdebdcccf761228533b8b14b3",
+          "response": "request id is dispatch-21 (0 file(s))"
+        },
+        {
+          "id": 22,
+          "carton": "W83:1",
+          "sha256": "c34e93f4bea6a3019361a9187eb342466e21c39d27f15bdee0e27a033044fbe7",
+          "response": "request id is dispatch-22 (0 file(s))"
+        }
+      ],
+      "states": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 3,
+        "6": 3,
+        "7": 3,
+        "8": 3,
+        "9": 3,
+        "10": 3,
+        "11": 3,
+        "12": 3,
+        "13": 3,
+        "14": 3,
+        "15": 3,
+        "16": 3,
+        "17": 3,
+        "18": 3,
+        "19": 3,
+        "20": 3,
+        "21": 3,
+        "22": 3
+      },
+      "at": 1797770065.267
+    }
+  ],
+  "error": "RuntimeError: too many incorrect plans"
+}

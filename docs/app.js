@@ -668,6 +668,7 @@ function viewOneTurn() {
       <a href="desk/">Interactive replay</a>
       <a href="evidence/continuous/feed.ndjson">Observer log</a>
       <a href="evidence/continuous/labels.zip" download>Label ZIP</a>
+      <a href="trials/">36 more shifts</a>
     </div>`,
   )
   $('#show-uncut').onclick = () => {

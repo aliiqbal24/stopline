@@ -91,6 +91,11 @@ h2,.title{break-after:avoid}
 }
 @media print {
  body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ /* Keep the receipt and run reference with two human-review cartons. */
+ section:has(.parcel + .parcel){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px}
+ section:has(.parcel + .parcel)>:is(.sides,p){grid-column:1/-1}
+ section:has(.parcel + .parcel) .parcel{padding-inline:14px;gap:16px;flex-wrap:wrap}
+ section:has(.parcel + .parcel) .parcel b{font-size:23px}
 }
 </style>
 </head>

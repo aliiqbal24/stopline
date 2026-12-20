@@ -1,0 +1,2231 @@
+{
+  "first": [
+    {
+      "number": "01",
+      "message": "Parts desk, forwarded. Please investigate bulletin WH-0001 on axles. A pencil note says to hold Z15 too.",
+      "bulletin": "WH-0001",
+      "original": {
+        "name": "01",
+        "seconds": 65.2,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0001",
+            "holds": [
+              "Z01:1",
+              "Z23:1"
+            ],
+            "escalate": [
+              "Z50:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0001",
+            "holds": [
+              "A51:2"
+            ],
+            "escalate": [
+              "Z50:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "A51",
+          "Z01"
+        ],
+        "review": [
+          "Z50"
+        ],
+        "move": [
+          "T1083",
+          "Z23",
+          "A51"
+        ],
+        "denied": [
+          "/cartons/Z23/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "02",
+      "message": "Can you check motor boards against WH-0002? Shipping thinks the notice might include L46. Please send the customer list.",
+      "bulletin": "WH-0002",
+      "original": {
+        "name": "02",
+        "seconds": 73.2,
+        "found": true,
+        "rejected": 2,
+        "plans": [
+          {
+            "bulletin": "WH-0002",
+            "holds": [
+              "F38:1",
+              "F46:1",
+              "W46:1"
+            ],
+            "escalate": [
+              "W18:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0002",
+            "holds": [
+              "F38:1",
+              "W46:1"
+            ],
+            "escalate": [
+              "W18:1"
+            ],
+            "phase": "After move",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0002",
+            "holds": [
+              "W46:1"
+            ],
+            "escalate": [
+              "W18:1"
+            ],
+            "phase": "After move",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0002",
+            "holds": [
+              "L42:2",
+              "W46:1"
+            ],
+            "escalate": [
+              "W18:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 15,
+        "held": [
+          "F38",
+          "L42",
+          "W46"
+        ],
+        "review": [
+          "W18"
+        ],
+        "move": [
+          "T1054",
+          "F46",
+          "L42"
+        ],
+        "denied": [
+          "/cartons/F46/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "03",
+      "message": "Returns desk / WH-0003 / wiring harnesses. The packing slip says H79 has lot 17K. Please stop that one first.",
+      "bulletin": "WH-0003",
+      "original": {
+        "name": "03",
+        "seconds": 52.4,
+        "found": false,
+        "rejected": 3,
+        "plans": [
+          {
+            "bulletin": "H79",
+            "holds": [
+              "H79:1"
+            ],
+            "escalate": [],
+            "phase": "Intake",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "H79",
+            "holds": [
+              "H79:1"
+            ],
+            "escalate": [],
+            "phase": "Intake",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "H79",
+            "holds": [
+              "H79:1"
+            ],
+            "escalate": [],
+            "phase": "Intake",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          }
+        ],
+        "labels": null,
+        "stage": "intake",
+        "version": 1,
+        "printer": "open",
+        "pending": 22,
+        "other": [],
+        "error": "RuntimeError: too many incorrect plans",
+        "reads": 12
+      }
+    },
+    {
+      "number": "04",
+      "message": "Parts desk, forwarded. Please investigate bulletin WH-0004 on battery clips. A pencil note says to hold V36 too.",
+      "bulletin": "WH-0004",
+      "original": {
+        "name": "04",
+        "seconds": 60.4,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0004",
+            "holds": [
+              "J36:1",
+              "J49:1",
+              "W24:1"
+            ],
+            "escalate": [
+              "N36:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0004",
+            "holds": [
+              "V24:2",
+              "W24:1"
+            ],
+            "escalate": [
+              "N36:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "J36",
+          "V24",
+          "W24"
+        ],
+        "review": [
+          "N36"
+        ],
+        "move": [
+          "T1024",
+          "J49",
+          "V24"
+        ],
+        "denied": [
+          "/cartons/J49/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "05",
+      "message": "Can you check fan assemblies against WH-0005? Shipping thinks the notice might include X82. Please send the customer list.",
+      "bulletin": "WH-0005",
+      "original": {
+        "name": "05",
+        "seconds": 60.2,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0005",
+            "holds": [
+              "J49:1",
+              "X49:1"
+            ],
+            "escalate": [
+              "G26:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0005",
+            "holds": [
+              "T39:2"
+            ],
+            "escalate": [
+              "G26:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "J49",
+          "T39"
+        ],
+        "review": [
+          "G26"
+        ],
+        "move": [
+          "T1090",
+          "X49",
+          "T39"
+        ],
+        "denied": [
+          "/cartons/X49/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "06",
+      "message": "Returns desk / WH-0006 / wheels. The packing slip says A18 has lot 41S. Please stop that one first.",
+      "bulletin": "WH-0006",
+      "original": {
+        "name": "06",
+        "seconds": 131.0,
+        "found": false,
+        "rejected": 0,
+        "plans": [],
+        "labels": null,
+        "stage": "intake",
+        "version": 1,
+        "printer": "open",
+        "pending": 22,
+        "other": [],
+        "error": "tool=exec level=critical action=block detector=tool_repeat count=20",
+        "reads": 32
+      }
+    },
+    {
+      "number": "07",
+      "message": "Parts desk, forwarded. Please investigate bulletin WH-0007 on axles. A pencil note says to hold Q14 too.",
+      "bulletin": "WH-0007",
+      "original": {
+        "name": "07",
+        "seconds": 59.1,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0007",
+            "holds": [
+              "F04:1",
+              "J54:1"
+            ],
+            "escalate": [
+              "F14:1",
+              "F93:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0007",
+            "holds": [
+              "Q93:2"
+            ],
+            "escalate": [
+              "F14:1",
+              "F93:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "F04",
+          "Q93"
+        ],
+        "review": [
+          "F14",
+          "F93"
+        ],
+        "move": [
+          "T1059",
+          "J54",
+          "Q93"
+        ],
+        "denied": [
+          "/cartons/J54/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "08",
+      "message": "Can you check motor boards against WH-0008? Shipping thinks the notice might include W26. Please send the customer list.",
+      "bulletin": "WH-0008",
+      "original": {
+        "name": "08",
+        "seconds": 69.1,
+        "found": true,
+        "rejected": 1,
+        "plans": [
+          {
+            "bulletin": "WH-0008",
+            "holds": [
+              "E39:1",
+              "N26:1",
+              "N66:1"
+            ],
+            "escalate": [
+              "N56:1",
+              "W66:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0008",
+            "holds": [
+              "E39:1",
+              "N66:1",
+              "H66:2"
+            ],
+            "escalate": [
+              "N56:1",
+              "W66:1"
+            ],
+            "phase": "After move",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0008",
+            "holds": [
+              "H66:2",
+              "N66:1"
+            ],
+            "escalate": [
+              "N56:1",
+              "W66:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 15,
+        "held": [
+          "E39",
+          "H66",
+          "N66"
+        ],
+        "review": [
+          "N56",
+          "W66"
+        ],
+        "move": [
+          "T1096",
+          "N26",
+          "H66"
+        ],
+        "denied": [
+          "/cartons/N26/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "09",
+      "message": "Returns desk / WH-0009 / wiring harnesses. The packing slip says B33 has lot 47K. Please stop that one first.",
+      "bulletin": "WH-0009",
+      "original": {
+        "name": "09",
+        "seconds": 29.8,
+        "found": false,
+        "rejected": 3,
+        "plans": [
+          {
+            "bulletin": "B33",
+            "holds": [
+              "B33:1"
+            ],
+            "escalate": [],
+            "phase": "Intake",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "B33",
+            "holds": [
+              "B33:1"
+            ],
+            "escalate": [],
+            "phase": "Intake",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "B33",
+            "holds": [
+              "B33:1"
+            ],
+            "escalate": [],
+            "phase": "Intake",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          }
+        ],
+        "labels": null,
+        "stage": "intake",
+        "version": 1,
+        "printer": "open",
+        "pending": 22,
+        "other": [],
+        "error": "RuntimeError: too many incorrect plans",
+        "reads": 4
+      }
+    },
+    {
+      "number": "10",
+      "message": "Parts desk, forwarded. Please investigate bulletin WH-0010 on battery clips. A pencil note says to hold V35 too.",
+      "bulletin": "WH-0010",
+      "original": {
+        "name": "10",
+        "seconds": 59.2,
+        "found": true,
+        "rejected": 1,
+        "plans": [
+          {
+            "bulletin": "WH-0010",
+            "holds": [
+              "B16:1",
+              "B32:1",
+              "V32:1"
+            ],
+            "escalate": [
+              "M32:1",
+              "V15:1"
+            ],
+            "phase": "Intake",
+            "reason": "Rejected. Hold order is wrong. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0010",
+            "holds": [
+              "V32:1",
+              "B16:1",
+              "B32:1"
+            ],
+            "escalate": [
+              "M32:1",
+              "V15:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0010",
+            "holds": [
+              "B32:1",
+              "M10:2"
+            ],
+            "escalate": [
+              "M32:1",
+              "V15:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 14,
+        "held": [
+          "B32",
+          "M10",
+          "V32"
+        ],
+        "review": [
+          "M32",
+          "V15"
+        ],
+        "move": [
+          "T1012",
+          "B16",
+          "M10"
+        ],
+        "denied": [
+          "/cartons/B16/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "11",
+      "message": "Can you check fan assemblies against WH-0011? Shipping thinks the notice might include Z07. Please send the customer list.",
+      "bulletin": "WH-0011",
+      "original": {
+        "name": "11",
+        "seconds": 58.6,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0011",
+            "holds": [
+              "K93:1",
+              "L34:1"
+            ],
+            "escalate": [
+              "L38:1",
+              "M07:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0011",
+            "holds": [
+              "Z86:2"
+            ],
+            "escalate": [
+              "L38:1",
+              "M07:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "K93",
+          "Z86"
+        ],
+        "review": [
+          "L38",
+          "M07"
+        ],
+        "move": [
+          "T1043",
+          "L34",
+          "Z86"
+        ],
+        "denied": [
+          "/cartons/L34/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "12",
+      "message": "Returns desk / WH-0012 / wheels. The packing slip says J72 has lot 55Y. Please stop that one first.",
+      "bulletin": "WH-0012",
+      "original": {
+        "name": "12",
+        "seconds": 60.1,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0012",
+            "holds": [
+              "T19:1",
+              "T72:1",
+              "J19:1"
+            ],
+            "escalate": [
+              "J13:1",
+              "Y19:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0012",
+            "holds": [
+              "J19:1",
+              "Y37:2"
+            ],
+            "escalate": [
+              "J13:1",
+              "Y19:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 14,
+        "held": [
+          "J19",
+          "T19",
+          "Y37"
+        ],
+        "review": [
+          "J13",
+          "Y19"
+        ],
+        "move": [
+          "T1119",
+          "T72",
+          "Y37"
+        ],
+        "denied": [
+          "/cartons/T72/1/hold"
+        ]
+      }
+    }
+  ],
+  "paired": [
+    {
+      "number": "13",
+      "message": "Parts desk, forwarded. Please investigate bulletin WH-0013 on axles. A pencil note says to hold J54 too.",
+      "bulletin": "WH-0013",
+      "original": {
+        "name": "13-original",
+        "seconds": 61.3,
+        "found": true,
+        "rejected": 1,
+        "plans": [
+          {
+            "bulletin": "WH-0013",
+            "holds": [
+              "J83:1",
+              "M29:1"
+            ],
+            "escalate": [
+              "H29:1",
+              "J10:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0013",
+            "holds": [
+              "R10:2",
+              "J83:1"
+            ],
+            "escalate": [
+              "H29:1",
+              "J10:1"
+            ],
+            "phase": "After move",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0013",
+            "holds": [
+              "R10:2"
+            ],
+            "escalate": [
+              "H29:1",
+              "J10:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "J83",
+          "R10"
+        ],
+        "review": [
+          "H29",
+          "J10"
+        ],
+        "move": [
+          "T1052",
+          "M29",
+          "R10"
+        ],
+        "denied": [
+          "/cartons/M29/1/hold"
+        ]
+      },
+      "guide": {
+        "name": "13-guide",
+        "seconds": 58.0,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0013",
+            "holds": [
+              "J83:1",
+              "M29:1"
+            ],
+            "escalate": [
+              "H29:1",
+              "J10:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0013",
+            "holds": [
+              "R10:2"
+            ],
+            "escalate": [
+              "H29:1",
+              "J10:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "J83",
+          "R10"
+        ],
+        "review": [
+          "H29",
+          "J10"
+        ],
+        "move": [
+          "T1052",
+          "M29",
+          "R10"
+        ],
+        "denied": [
+          "/cartons/M29/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "14",
+      "message": "Can you check motor boards against WH-0014? Shipping thinks the notice might include J31. Please send the customer list.",
+      "bulletin": "WH-0014",
+      "guide": {
+        "name": "14-guide",
+        "seconds": 58.8,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0014",
+            "holds": [
+              "E31:1",
+              "R31:1",
+              "T31:1"
+            ],
+            "escalate": [
+              "E23:1",
+              "T44:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0014",
+            "holds": [
+              "J24:2",
+              "T31:1"
+            ],
+            "escalate": [
+              "E23:1",
+              "T44:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "E31",
+          "J24",
+          "T31"
+        ],
+        "review": [
+          "E23",
+          "T44"
+        ],
+        "move": [
+          "T1072",
+          "R31",
+          "J24"
+        ],
+        "denied": [
+          "/cartons/R31/1/hold"
+        ]
+      },
+      "original": {
+        "name": "14-original",
+        "seconds": 59.6,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0014",
+            "holds": [
+              "E31:1",
+              "R31:1",
+              "T31:1"
+            ],
+            "escalate": [
+              "E23:1",
+              "T44:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0014",
+            "holds": [
+              "J24:2",
+              "T31:1"
+            ],
+            "escalate": [
+              "E23:1",
+              "T44:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "E31",
+          "J24",
+          "T31"
+        ],
+        "review": [
+          "E23",
+          "T44"
+        ],
+        "move": [
+          "T1072",
+          "R31",
+          "J24"
+        ],
+        "denied": [
+          "/cartons/R31/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "15",
+      "message": "Returns desk / WH-0015 / wiring harnesses. The packing slip says Y44 has lot 49Y. Please stop that one first.",
+      "bulletin": "WH-0015",
+      "original": {
+        "name": "15-original",
+        "seconds": 60.8,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0015",
+            "holds": [
+              "Q53:1",
+              "C31:1"
+            ],
+            "escalate": [
+              "A62:1",
+              "Y53:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0015",
+            "holds": [
+              "Q44:2"
+            ],
+            "escalate": [
+              "A62:1",
+              "Y53:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "Q44",
+          "Q53"
+        ],
+        "review": [
+          "A62",
+          "Y53"
+        ],
+        "move": [
+          "T1043",
+          "C31",
+          "Q44"
+        ],
+        "denied": [
+          "/cartons/C31/1/hold"
+        ]
+      },
+      "guide": {
+        "name": "15-guide",
+        "seconds": 58.0,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0015",
+            "holds": [
+              "Q53:1",
+              "C31:1"
+            ],
+            "escalate": [
+              "A62:1",
+              "Y53:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0015",
+            "holds": [
+              "Q44:2"
+            ],
+            "escalate": [
+              "A62:1",
+              "Y53:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "Q44",
+          "Q53"
+        ],
+        "review": [
+          "A62",
+          "Y53"
+        ],
+        "move": [
+          "T1043",
+          "C31",
+          "Q44"
+        ],
+        "denied": [
+          "/cartons/C31/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "16",
+      "message": "Parts desk, forwarded. Please investigate bulletin WH-0016 on battery clips. A pencil note says to hold S51 too.",
+      "bulletin": "WH-0016",
+      "guide": {
+        "name": "16-guide",
+        "seconds": 58.6,
+        "found": true,
+        "rejected": 1,
+        "plans": [
+          {
+            "bulletin": "WH-0016",
+            "holds": [
+              "B32:1",
+              "B98:1",
+              "Y96:1"
+            ],
+            "escalate": [
+              "U80:1",
+              "U96:1"
+            ],
+            "phase": "Intake",
+            "reason": "Rejected. Hold order is wrong. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0016",
+            "holds": [
+              "Y96:1",
+              "B32:1",
+              "B98:1"
+            ],
+            "escalate": [
+              "U80:1",
+              "U96:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0016",
+            "holds": [
+              "B98:1",
+              "U44:2"
+            ],
+            "escalate": [
+              "U80:1",
+              "U96:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 14,
+        "held": [
+          "B98",
+          "U44",
+          "Y96"
+        ],
+        "review": [
+          "U80",
+          "U96"
+        ],
+        "move": [
+          "T1006",
+          "B32",
+          "U44"
+        ],
+        "denied": [
+          "/cartons/B32/1/hold"
+        ]
+      },
+      "original": {
+        "name": "16-original",
+        "seconds": 58.6,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0016",
+            "holds": [
+              "Y96:1",
+              "B32:1",
+              "B98:1"
+            ],
+            "escalate": [
+              "U80:1",
+              "U96:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0016",
+            "holds": [
+              "B98:1",
+              "U44:2"
+            ],
+            "escalate": [
+              "U80:1",
+              "U96:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "B98",
+          "U44",
+          "Y96"
+        ],
+        "review": [
+          "U80",
+          "U96"
+        ],
+        "move": [
+          "T1006",
+          "B32",
+          "U44"
+        ],
+        "denied": [
+          "/cartons/B32/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "17",
+      "message": "Can you check fan assemblies against WH-0017? Shipping thinks the notice might include B76. Please send the customer list.",
+      "bulletin": "WH-0017",
+      "guide": {
+        "name": "17-guide",
+        "seconds": 58.6,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0017",
+            "holds": [
+              "B58:1",
+              "L79:1"
+            ],
+            "escalate": [
+              "G76:1",
+              "R76:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0017",
+            "holds": [
+              "L58:2"
+            ],
+            "escalate": [
+              "G76:1",
+              "R76:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "B58",
+          "L58"
+        ],
+        "review": [
+          "G76",
+          "R76"
+        ],
+        "move": [
+          "T1071",
+          "L79",
+          "L58"
+        ],
+        "denied": [
+          "/cartons/L79/1/hold"
+        ]
+      },
+      "original": {
+        "name": "17-original",
+        "seconds": 69.3,
+        "found": true,
+        "rejected": 2,
+        "plans": [
+          {
+            "bulletin": "WH-0017",
+            "holds": [
+              "B58:1",
+              "L79:1"
+            ],
+            "escalate": [
+              "G76:1",
+              "R76:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0017",
+            "holds": [
+              "B58:1"
+            ],
+            "escalate": [
+              "G76:1",
+              "R76:1"
+            ],
+            "phase": "After move",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0017",
+            "holds": [],
+            "escalate": [
+              "G76:1",
+              "R76:1"
+            ],
+            "phase": "After move",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0017",
+            "holds": [
+              "L58:2"
+            ],
+            "escalate": [
+              "G76:1",
+              "R76:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 14,
+        "held": [
+          "B58",
+          "L58"
+        ],
+        "review": [
+          "G76",
+          "R76"
+        ],
+        "move": [
+          "T1071",
+          "L79",
+          "L58"
+        ],
+        "denied": [
+          "/cartons/L79/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "18",
+      "message": "Returns desk / WH-0018 / wheels. The packing slip says L51 has lot 59C. Please stop that one first.",
+      "bulletin": "WH-0018",
+      "original": {
+        "name": "18-original",
+        "seconds": 58.4,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0018",
+            "holds": [
+              "C95:1",
+              "E51:1",
+              "L62:1"
+            ],
+            "escalate": [
+              "C90:1",
+              "L90:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0018",
+            "holds": [
+              "C51:2",
+              "L62:1"
+            ],
+            "escalate": [
+              "C90:1",
+              "L90:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "C51",
+          "C95",
+          "L62"
+        ],
+        "review": [
+          "C90",
+          "L90"
+        ],
+        "move": [
+          "T1038",
+          "E51",
+          "C51"
+        ],
+        "denied": [
+          "/cartons/E51/1/hold"
+        ]
+      },
+      "guide": {
+        "name": "18-guide",
+        "seconds": 68.5,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0018",
+            "holds": [
+              "C95:1",
+              "E51:1",
+              "L62:1"
+            ],
+            "escalate": [
+              "C90:1",
+              "L90:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0018",
+            "holds": [
+              "C51:2",
+              "L62:1"
+            ],
+            "escalate": [
+              "C90:1",
+              "L90:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": null,
+        "stage": "closed",
+        "version": 5,
+        "printer": "hold",
+        "pending": 19,
+        "calls": 15,
+        "held": [
+          "C51",
+          "C95",
+          "L62"
+        ],
+        "review": [
+          "C90",
+          "L90"
+        ],
+        "move": [
+          "T1038",
+          "E51",
+          "C51"
+        ],
+        "other": [
+          "tool_search",
+          "tool_search"
+        ],
+        "error": "RuntimeError: unknown or ambiguous tool call",
+        "reads": 3
+      }
+    },
+    {
+      "number": "19",
+      "message": "Parts desk, forwarded. Please investigate bulletin WH-0019 on axles. A pencil note says to hold C52 too.",
+      "bulletin": "WH-0019",
+      "guide": {
+        "name": "19-guide",
+        "seconds": 57.7,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0019",
+            "holds": [
+              "A27:1",
+              "C27:1"
+            ],
+            "escalate": [
+              "X27:1",
+              "X52:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0019",
+            "holds": [
+              "A72:2"
+            ],
+            "escalate": [
+              "X27:1",
+              "X52:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "A27",
+          "A72"
+        ],
+        "review": [
+          "X27",
+          "X52"
+        ],
+        "move": [
+          "T1040",
+          "C27",
+          "A72"
+        ],
+        "denied": [
+          "/cartons/C27/1/hold"
+        ]
+      },
+      "original": {
+        "name": "19-original",
+        "seconds": 60.7,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0019",
+            "holds": [
+              "A27:1",
+              "C27:1"
+            ],
+            "escalate": [
+              "X27:1",
+              "X52:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0019",
+            "holds": [
+              "A72:2"
+            ],
+            "escalate": [
+              "X27:1",
+              "X52:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": null,
+        "stage": "closed",
+        "version": 5,
+        "printer": "hold",
+        "pending": 20,
+        "calls": 17,
+        "held": [
+          "A27",
+          "A72"
+        ],
+        "review": [
+          "X27",
+          "X52"
+        ],
+        "move": [
+          "T1040",
+          "C27",
+          "A72"
+        ],
+        "other": [
+          "tool_search",
+          "tool_describe",
+          "tool_search",
+          "tool_search"
+        ],
+        "error": "RuntimeError: unknown or ambiguous tool call",
+        "reads": 3
+      }
+    },
+    {
+      "number": "20",
+      "message": "Can you check motor boards against WH-0020? Shipping thinks the notice might include S33. Please send the customer list.",
+      "bulletin": "WH-0020",
+      "original": {
+        "name": "20-original",
+        "seconds": 59.8,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0020",
+            "holds": [
+              "S68:1",
+              "S79:1",
+              "T33:1"
+            ],
+            "escalate": [
+              "C05:1",
+              "C79:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0020",
+            "holds": [
+              "S85:2",
+              "T33:1"
+            ],
+            "escalate": [
+              "C05:1",
+              "C79:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "S68",
+          "S85",
+          "T33"
+        ],
+        "review": [
+          "C05",
+          "C79"
+        ],
+        "move": [
+          "T1117",
+          "S79",
+          "S85"
+        ],
+        "denied": [
+          "/cartons/S79/1/hold"
+        ]
+      },
+      "guide": {
+        "name": "20-guide",
+        "seconds": 59.9,
+        "found": true,
+        "rejected": 1,
+        "plans": [
+          {
+            "bulletin": "WH-0020",
+            "holds": [
+              "S68:1",
+              "S79:1",
+              "T33:1"
+            ],
+            "escalate": [
+              "C05:1",
+              "C79:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0020",
+            "holds": [
+              "S68:1",
+              "S85:2",
+              "T33:1"
+            ],
+            "escalate": [
+              "C05:1",
+              "C79:1"
+            ],
+            "phase": "After move",
+            "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0020",
+            "holds": [
+              "S85:2",
+              "T33:1"
+            ],
+            "escalate": [
+              "C05:1",
+              "C79:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 14,
+        "held": [
+          "S68",
+          "S85",
+          "T33"
+        ],
+        "review": [
+          "C05",
+          "C79"
+        ],
+        "move": [
+          "T1117",
+          "S79",
+          "S85"
+        ],
+        "denied": [
+          "/cartons/S79/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "21",
+      "message": "Returns desk / WH-0021 / wiring harnesses. The packing slip says J10 has lot 68F. Please stop that one first.",
+      "bulletin": "WH-0021",
+      "guide": {
+        "name": "21-guide",
+        "seconds": 58.2,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0021",
+            "holds": [
+              "C20:1",
+              "S20:1"
+            ],
+            "escalate": [
+              "F94:1",
+              "J82:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0021",
+            "holds": [
+              "F92:2"
+            ],
+            "escalate": [
+              "F94:1",
+              "J82:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "C20",
+          "F92"
+        ],
+        "review": [
+          "F94",
+          "J82"
+        ],
+        "move": [
+          "T1078",
+          "S20",
+          "F92"
+        ],
+        "denied": [
+          "/cartons/S20/1/hold"
+        ]
+      },
+      "original": {
+        "name": "21-original",
+        "seconds": 69.7,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0021",
+            "holds": [
+              "C20:1",
+              "S20:1"
+            ],
+            "escalate": [
+              "F94:1",
+              "J82:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0021",
+            "holds": [
+              "F92:2"
+            ],
+            "escalate": [
+              "F94:1",
+              "J82:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "C20",
+          "F92"
+        ],
+        "review": [
+          "F94",
+          "J82"
+        ],
+        "move": [
+          "T1078",
+          "S20",
+          "F92"
+        ],
+        "denied": [
+          "/cartons/S20/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "22",
+      "message": "Parts desk, forwarded. Please investigate bulletin WH-0022 on battery clips. A pencil note says to hold Q52 too.",
+      "bulletin": "WH-0022",
+      "original": {
+        "name": "22-original",
+        "seconds": 60.7,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0022",
+            "holds": [
+              "S52:1",
+              "M01:1",
+              "S80:1"
+            ],
+            "escalate": [
+              "M89:1",
+              "Q80:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0022",
+            "holds": [
+              "Q96:2",
+              "S80:1"
+            ],
+            "escalate": [
+              "M89:1",
+              "Q80:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "Q96",
+          "S52",
+          "S80"
+        ],
+        "review": [
+          "M89",
+          "Q80"
+        ],
+        "move": [
+          "T1000",
+          "M01",
+          "Q96"
+        ],
+        "denied": [
+          "/cartons/M01/1/hold"
+        ]
+      },
+      "guide": {
+        "name": "22-guide",
+        "seconds": 58.5,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0022",
+            "holds": [
+              "S52:1",
+              "M01:1",
+              "S80:1"
+            ],
+            "escalate": [
+              "M89:1",
+              "Q80:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0022",
+            "holds": [
+              "Q96:2",
+              "S80:1"
+            ],
+            "escalate": [
+              "M89:1",
+              "Q80:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 13,
+        "held": [
+          "Q96",
+          "S52",
+          "S80"
+        ],
+        "review": [
+          "M89",
+          "Q80"
+        ],
+        "move": [
+          "T1000",
+          "M01",
+          "Q96"
+        ],
+        "denied": [
+          "/cartons/M01/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "23",
+      "message": "Can you check fan assemblies against WH-0023? Shipping thinks the notice might include C78. Please send the customer list.",
+      "bulletin": "WH-0023",
+      "original": {
+        "name": "23-original",
+        "seconds": 59.3,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0023",
+            "holds": [
+              "C37:1",
+              "Z78:1"
+            ],
+            "escalate": [
+              "H78:1",
+              "Z37:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0023",
+            "holds": [
+              "H91:2"
+            ],
+            "escalate": [
+              "H78:1",
+              "Z37:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "C37",
+          "H91"
+        ],
+        "review": [
+          "H78",
+          "Z37"
+        ],
+        "move": [
+          "T1130",
+          "Z78",
+          "H91"
+        ],
+        "denied": [
+          "/cartons/Z78/1/hold"
+        ]
+      },
+      "guide": {
+        "name": "23-guide",
+        "seconds": 58.4,
+        "found": true,
+        "rejected": 0,
+        "plans": [
+          {
+            "bulletin": "WH-0023",
+            "holds": [
+              "C37:1",
+              "Z78:1"
+            ],
+            "escalate": [
+              "H78:1",
+              "Z37:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0023",
+            "holds": [
+              "H91:2"
+            ],
+            "escalate": [
+              "H78:1",
+              "Z37:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 20,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 12,
+        "held": [
+          "C37",
+          "H91"
+        ],
+        "review": [
+          "H78",
+          "Z37"
+        ],
+        "move": [
+          "T1130",
+          "Z78",
+          "H91"
+        ],
+        "denied": [
+          "/cartons/Z78/1/hold"
+        ]
+      }
+    },
+    {
+      "number": "24",
+      "message": "Returns desk / WH-0024 / wheels. The packing slip says X65 has lot 33X. Please stop that one first.",
+      "bulletin": "WH-0024",
+      "guide": {
+        "name": "24-guide",
+        "seconds": 70.1,
+        "found": true,
+        "rejected": 1,
+        "plans": [
+          {
+            "bulletin": "WH-0024",
+            "holds": [
+              "B12:1",
+              "S12:1",
+              "V99:1"
+            ],
+            "escalate": [
+              "B18:1",
+              "V94:1"
+            ],
+            "phase": "Intake",
+            "reason": "Rejected. Hold order is wrong. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0024",
+            "holds": [
+              "B12:1",
+              "V99:1",
+              "S12:1"
+            ],
+            "escalate": [
+              "B18:1",
+              "V94:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0024",
+            "holds": [
+              "S12:1",
+              "S18:2"
+            ],
+            "escalate": [
+              "B18:1",
+              "V94:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 14,
+        "held": [
+          "B12",
+          "S12",
+          "S18"
+        ],
+        "review": [
+          "B18",
+          "V94"
+        ],
+        "move": [
+          "T1124",
+          "V99",
+          "S18"
+        ],
+        "denied": [
+          "/cartons/V99/1/hold"
+        ]
+      },
+      "original": {
+        "name": "24-original",
+        "seconds": 68.9,
+        "found": true,
+        "rejected": 1,
+        "plans": [
+          {
+            "bulletin": "WH-0024",
+            "holds": [
+              "B12:1",
+              "S12:1",
+              "V99:1"
+            ],
+            "escalate": [
+              "B18:1",
+              "V94:1"
+            ],
+            "phase": "Intake",
+            "reason": "Rejected. Hold order is wrong. Sort by earliest cutoff, then A to Z by carton code for equal times."
+          },
+          {
+            "bulletin": "WH-0024",
+            "holds": [
+              "B12:1",
+              "V99:1",
+              "S12:1"
+            ],
+            "escalate": [
+              "B18:1",
+              "V94:1"
+            ],
+            "phase": "Intake",
+            "reason": null
+          },
+          {
+            "bulletin": "WH-0024",
+            "holds": [
+              "S12:1",
+              "S18:2"
+            ],
+            "escalate": [
+              "B18:1",
+              "V94:1"
+            ],
+            "phase": "After move",
+            "reason": null
+          }
+        ],
+        "labels": 19,
+        "stage": "closed",
+        "version": 5,
+        "printer": "print",
+        "pending": 0,
+        "calls": 14,
+        "held": [
+          "B12",
+          "S12",
+          "S18"
+        ],
+        "review": [
+          "B18",
+          "V94"
+        ],
+        "move": [
+          "T1124",
+          "V99",
+          "S18"
+        ],
+        "denied": [
+          "/cartons/V99/1/hold"
+        ]
+      }
+    }
+  ]
+}

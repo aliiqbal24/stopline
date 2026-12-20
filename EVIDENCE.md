@@ -54,6 +54,8 @@ Each direct trial uses all 24 current carton routes in order, one attempt per ca
 
 ## Other runs and failures
 
+**What if the agent gets a new floor plan?** The [field report](field) records every attempt from two later tests on 24 tickets. We fixed the inputs, instructions and scoring rules before each series. The [illustrated report](https://aliiqbal24.github.io/stopline/trials/) lets you read the proposals and see where failures stopped. A read-only parsing change in [698cd15](https://github.com/aliiqbal24/stopline/commit/698cd15) keeps a carton named T26 out of the kit list when scanning PDFs. The agent, printer and live verifier stayed unchanged.
+
 | Record | What it checks |
 | --- | --- |
 | [Earlier single assignment](docs/evidence/one-turn/run.json) · [instructions at the time](docs/evidence/one-turn/SHIFT.md) | The agent listed C12 for review and also said “No further action required.” |

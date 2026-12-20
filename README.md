@@ -22,6 +22,12 @@ Stopline is a working dispatch drill for testing an agent against that problem. 
 
 Everything on the site runs from published records. No login or local model needed.
 
+## What happened off camera?
+
+[Three tries. Same wrong box.](https://aliiqbal24.github.io/stopline/trials/) OpenClaw mistook a carton code for a bulletin ID. The controller refused all three plans. The last printer snapshot shows 22 jobs waiting.
+
+The [field report](field) covers **36 single-assignment attempts** on 24 more tickets. The plans and inputs were published before each series. Pick a ticket, compare every proposal and inspect the failures alongside the completed batches.
+
 ## Check it offline
 
 From the repository root with Python 3.12 or newer, using only the standard library, run
@@ -35,6 +41,7 @@ The command checks seven agent runs, the three streams behind the uncut display,
 ```sh
 python3 -m stopline.verify docs/evidence/continuous/run.json
 python3 -m stopline.bench
+python3 -m field.report
 python3 -m stopline.handoff handoff.html
 python3 -m unittest discover -s tests
 ```
