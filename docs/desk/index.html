@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#062e28" />
+    <title>Stopline · Dispatch desk</title>
+    <link rel="icon" href="../media/rail.svg" />
+    <link rel="stylesheet" href="desk.css" />
+    <script defer src="desk.js"></script>
+  </head>
+  <body>
+    <main id="panel">
+      <header>
+        <a href="../" aria-label="Stopline home"
+          ><svg viewBox="0 0 56 46" width="54" height="45" aria-hidden="true">
+            <path
+              fill="#ff775f"
+              transform="translate(8.5 0) skewX(-14)"
+              d="M11 0h10v46H11zM30 0h10v46H30zM1 5h49v4H1zM1 16h49v4H1zM1 27h49v4H1zM1 38h49v4H1z"
+            /></svg
+          >Stopline</a
+        >
+        <div class="strap">Dispatch desk <small>/</small> One OpenClaw turn</div>
+        <div class="clock">
+          <span id="mode">Connecting</span>
+          <span id="utc">—</span>
+          <time id="timer">00:00</time>
+        </div>
+      </header>
+      <div id="workspace">
+        <section id="queue">
+          <div class="queue-head">
+            <h1>CUPS <span>/ dispatch</span></h1>
+            <div id="paused">Opening</div>
+          </div>
+          <div class="counts">
+            <div><b id="waiting">–</b>Waiting</div>
+            <div class="red"><b id="held">–</b>Held</div>
+            <div><b id="printed">–</b>Printed</div>
+          </div>
+          <div id="floor" role="list" aria-label="Print jobs by carton"></div>
+          <div class="scanner">
+            <span class="bar" aria-hidden="true"></span>
+            <div>
+              <small>Scanner</small>
+              <div id="scan">No moves yet</div>
+            </div>
+          </div>
+        </section>
+        <section id="desk">
+          <div id="opening">
+            <small class="eyebrow">OpenClaw / Assignment</small>
+            <blockquote id="assignment">One assignment. No follow-up prompts.</blockquote>
+            <div class="steps">
+              <h2>Warehouse receipts</h2>
+              <div id="reads">No requests yet</div>
+            </div>
+          </div>
+          <div id="activity" hidden>
+            <div class="title">
+              <h2>NVIDIA OpenShell</h2>
+              <code id="sandbox"></code>
+            </div>
+            <div id="phases"></div>
+            <div class="permission"><small>Hold access</small><code id="writes"></code></div>
+            <div class="title subtitle">
+              <h2>Hold requests</h2>
+              <small>Proxy &nbsp; / &nbsp; Warehouse</small>
+            </div>
+            <div id="posts"></div>
+          </div>
+          <div class="progress" role="status">
+            <small id="progress">Shift status</small>
+            <b id="message">Watch for a hold without a receipt.</b>
+          </div>
+        </section>
+      </div>
+      <footer>
+        <div class="stream-title">
+          <small class="eyebrow" id="line-type">OpenShell / Native decisions</small>
+          <small id="totals">No decisions yet</small>
+        </div>
+        <code id="log">Listening for the first decision</code>
+        <div class="base">
+          <span
+            >Synthetic inventory &nbsp; / &nbsp; Virtual printer &nbsp; · &nbsp; Superscript = seal</span
+          >
+          <span id="hash">Read-only observer</span>
+        </div>
+      </footer>
+    </main>
+    <nav id="transport" hidden aria-label="Replay">
+      <button id="play">Pause</button>
+      <input type="range" step=".001" min="0" max="1" value="0" aria-label="Seek in recording" />
+      <select id="rate" aria-label="Playback speed">
+        <option value="1">1×</option>
+        <option value="2">2×</option>
+        <option value="5">5×</option>
+      </select>
+      <div class="moments" role="group" aria-label="Jump to a moment">
+        <button data-moment="reject">Plan</button>
+        <button data-moment="move">Move</button>
+        <button data-moment="denied">Denial</button>
+        <button data-moment="retry">Retry</button>
+        <button data-moment="final">Print</button>
+      </div>
+      <a href="../#one-turn">Inspect run <span aria-hidden="true">↗</span></a>
+    </nav>
+  </body>
+</html>

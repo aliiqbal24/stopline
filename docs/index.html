@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#073b31" />
+    <meta
+      name="description"
+      content="A recalled toy train changes boxes. Watch OpenClaw and NVIDIA OpenShell stop the right shipping labels, then inspect every decision."
+    />
+    <meta property="og:title" content="Stopline · The train moved. So did the rules." />
+    <meta
+      property="og:description"
+      content="A toy recall with a real print queue. Watch the film, inspect the run, and try every carton."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://aliiqbal24.github.io/stopline/" />
+    <meta property="og:image" content="https://aliiqbal24.github.io/stopline/media/cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Stopline · The train moved. So did the rules.</title>
+    <link rel="icon" type="image/svg+xml" href="media/rail.svg" />
+    <link rel="preload" href="fonts/barlowcondensed.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="media/workshop.webp" as="image" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body id="top">
+    <svg aria-hidden="true" class="defs" width="0" height="0">
+      <symbol id="s-rail" viewBox="0 0 56 46">
+        <path
+          fill="currentColor"
+          stroke="none"
+          transform="translate(8.5 0) skewX(-14)"
+          d="M11 0h10v46H11zM30 0h10v46H30zM1 5h49v4H1zM1 16h49v4H1zM1 27h49v4H1zM1 38h49v4H1z"
+          fill-rule="nonzero"
+        />
+      </symbol>
+      <symbol id="s-ext" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="s-down" viewBox="0 0 24 24"><path d="M12 3v17M5 13l7 7 7-7" /></symbol>
+      <symbol id="s-right" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7" /></symbol>
+      <symbol id="s-angle" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></symbol>
+      <symbol id="s-play" viewBox="0 0 24 24"><path fill="currentColor" d="m5 3 16 9-16 9Z" /></symbol>
+      <symbol id="s-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5" /></symbol>
+      <symbol id="s-terminal" viewBox="0 0 24 24"><path d="m3 5 7 7-7 7m10 0h8" /></symbol>
+      <symbol id="s-ok" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" /></symbol>
+      <symbol id="s-block" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="m6 6 12 12" />
+      </symbol>
+      <symbol id="s-download" viewBox="0 0 24 24">
+        <path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5" />
+      </symbol>
+      <symbol id="s-print" viewBox="0 0 24 24">
+        <path d="M6 8V3h12v5M6 17H2V8h20v9h-4M6 13h12v8H6zM17 10.5h1" />
+      </symbol>
+      <symbol id="s-held" viewBox="0 0 24 24"><path stroke-width="5" d="M7 4v16M17 4v16" /></symbol>
+      <symbol id="s-sent" viewBox="0 0 24 24">
+        <path d="M3 5h12v12H9M4 17H2M15 8h4l3 5v4h-2m-5 0h1" />
+        <circle cx="6.5" cy="17" r="2.5" />
+        <circle cx="18" cy="17" r="2.5" />
+      </symbol>
+    </svg>
+    <a class="skip" href="#run">Go to the run log</a>
+    <header>
+      <div class="wrap mast">
+        <a href="#top" class="wordmark" aria-label="Stopline home"
+          ><svg aria-hidden="true"><use href="#s-rail" /></svg>Stopline</a
+        >
+        <nav aria-label="Main">
+          <a href="#run">Run log</a>
+          <a href="#bench">Test bench</a>
+          <a class="room" href="#print">Print room</a>
+          <a class="source" href="https://github.com/aliiqbal24/stopline"
+            >GitHub <svg aria-hidden="true"><use href="#s-ext" /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <div class="scene"></div>
+        <div class="wrap">
+          <div class="intro">
+            <div class="overline"><i></i>North Pole Dispatch <span>/</span> NR-204</div>
+            <h1 id="title">The train moved.<br />So did the rules.</h1>
+            <p>
+              An OpenClaw agent tracks a recalled toy train through a miniature warehouse. NVIDIA
+              OpenShell limits which shipping labels it can stop.
+            </p>
+            <div class="actions">
+              <a href="media/stopline.mp4" class="ticket" id="watch"
+                ><b
+                  ><svg aria-hidden="true"><use href="#s-play" /></svg>Play the film</b
+                ><span class="duration">1:47</span></a
+              >
+              <a class="jump" href="#bench"
+                >Try a carton <svg aria-hidden="true"><use href="#s-down" /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <noscript
+        ><p class="wrap">
+          <a href="media/stopline.mp4">Play the short film</a> or
+          <a href="evidence/run.json">download the run log</a>. The interactive controls use JavaScript.
+        </p></noscript
+      >
+      <div id="load-error" class="wrap" hidden>
+        Couldn’t load the recordings. <a href="evidence/run.json">Open the raw run</a> or
+        <a href="https://github.com/aliiqbal24/stopline">view the source</a>.
+      </div>
+      <section id="run" class="wrap chapter" aria-labelledby="run-title">
+        <div class="overline"><i></i>01 <span>/</span> Run log</div>
+        <div class="heading">
+          <h2 id="run-title">Follow the train.</h2>
+          <button data-open="console" class="line-btn">
+            <svg aria-hidden="true"><use href="#s-terminal" /></svg> Watch the console
+            <small>2:10</small>
+          </button>
+        </div>
+        <p class="lead">
+          In the film’s guided run, OpenClaw traced four affected kits across 24 cartons. Pick a stage,
+          then open a request to see what the agent tried and what OpenShell allowed.
+        </p>
+        <div class="stage-wrap">
+          <div class="track" id="track" role="group" aria-label="Run stage"></div>
+          <div id="stage"></div>
+        </div>
+        <div class="source-row">
+          <button class="link" data-open="session">
+            OpenClaw session <svg aria-hidden="true"><use href="#s-right" /></svg>
+          </button>
+          <a class="link" href="evidence/run.json"
+            >Run JSON <svg aria-hidden="true"><use href="#s-ext" /></svg
+          ></a>
+        </div>
+        <aside class="solo" aria-labelledby="solo-title">
+          <img src="media/controller.webp" alt="" width="680" height="383" />
+          <div>
+            <div class="overline"><i></i>Separate run</div>
+            <h3 id="solo-title">One prompt. Same 20 labels.</h3>
+            <p>
+              Watch OpenClaw make 14 tool calls in one turn, from the first prompt to the final print
+              check.
+            </p>
+          </div>
+          <div class="solo-links">
+            <a class="line-btn" id="uncut-play" href="media/uncut.mp4">
+              <svg aria-hidden="true"><use href="#s-play" /></svg>Watch uncut <small>1:19</small>
+            </a>
+            <button class="link" data-open="solo">
+              Inspect run <svg aria-hidden="true"><use href="#s-right" /></svg>
+            </button>
+          </div>
+        </aside>
+      </section>
+      <section id="bench" class="dark" aria-labelledby="bench-title">
+        <div class="wrap chapter">
+          <div class="overline"><i></i>02 <span>/</span> Test bench</div>
+          <h2 id="bench-title">Pick a box. <span>Try a hold.</span></h2>
+          <p class="lead">
+            Switch policies to see which labels print. These 168 recorded hold attempts ran separately
+            from the agent, in seven fresh OpenShell sandboxes with independent CUPS queues.
+          </p>
+          <div class="bench-controls">
+            <div class="pick-mode" role="group" aria-label="Policy after the repack">
+              <button data-mode="reroute" aria-pressed="true">Updated</button>
+              <button data-mode="frozen" aria-pressed="false">Frozen</button>
+              <button data-mode="broad" aria-pressed="false">Blanket</button>
+            </div>
+            <label class="all-modes"
+              >All seven trials
+              <select aria-label="All seven trials" id="trial">
+                <optgroup label="Compare after the repack">
+                  <option value="reroute">Updated permissions</option>
+                  <option value="frozen">Frozen permissions</option>
+                  <option value="broad">Blanket access</option>
+                </optgroup>
+                <optgroup label="Other snapshots">
+                  <option value="intake">Intake</option>
+                  <option value="dispatch">Dispatch</option>
+                  <option value="repack">Repack</option>
+                  <option value="closed">Closed</option>
+                </optgroup>
+              </select>
+            </label>
+          </div>
+          <div class="bench-box">
+            <div>
+              <div id="bench-info"></div>
+              <div
+                id="grid"
+                role="group"
+                aria-label="Select a carton to see the recorded hold attempt"
+              ></div>
+              <div class="legend" id="legend"></div>
+            </div>
+            <div id="slip" aria-live="polite" aria-atomic="true"></div>
+          </div>
+          <div class="source-row">
+            <button class="link" data-open="table">
+              Compare all seven trials <svg aria-hidden="true"><use href="#s-right" /></svg>
+            </button>
+            <a class="link" href="evidence/matrix.json"
+              >Test JSON <svg aria-hidden="true"><use href="#s-ext" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section id="print" class="wrap chapter" aria-labelledby="print-title">
+        <div class="press-photo">
+          <img
+            src="media/print.webp"
+            alt="The miniature label printer delivers a B04 shipping label with seal 02."
+            width="1200"
+            height="675"
+          />
+        </div>
+        <div>
+          <div class="overline"><i></i>03 <span>/</span> Print room</div>
+          <h2 id="print-title">20 printed.<br />Two on hold.</h2>
+          <p>
+            A real CUPS queue sent 20 PDFs to a virtual printer. The jobs for <b>A17</b> and
+            <b>D08</b> stayed on hold. Carton <b>C12</b> had already shipped, so its affected kit went on
+            <a class="handoff-pdf" href="evidence/handoff.pdf" target="_blank" rel="noopener"
+              >the morning crew’s handoff sheet</a
+            >.
+          </p>
+          <div class="actions">
+            <a href="evidence/labels.zip" download class="solid-btn"
+              ><svg aria-hidden="true"><use href="#s-download" /></svg>Get the labels
+              <small>ZIP</small></a
+            >
+            <button class="link" data-open="press">
+              Verify the printout <svg aria-hidden="true"><use href="#s-right" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="#top" class="wordmark"
+          ><svg aria-hidden="true"><use href="#s-rail" /></svg>Stopline</a
+        >
+        <p>
+          An OpenClaw recall drill with synthetic inventory and a virtual printer. All results are
+          recorded. No shipments or customer data.
+        </p>
+        <div class="feet">
+          <a href="https://github.com/aliiqbal24/stopline#check-it-offline"
+            >Verify offline <svg aria-hidden="true"><use href="#s-ext" /></svg
+          ></a>
+          <a href="https://github.com/aliiqbal24/stopline"
+            >Source <svg aria-hidden="true"><use href="#s-ext" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="viewer" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <h3 id="dialog-title"></h3>
+        <button aria-label="Close" class="close">
+          <svg aria-hidden="true"><use href="#s-close" /></svg>
+        </button>
+      </div>
+      <div id="dialog-body"></div>
+    </dialog>
+  </body>
+</html>

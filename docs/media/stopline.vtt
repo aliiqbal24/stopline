@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.390
+This little train has been recalled.
+
+00:00:02.540 --> 00:00:05.790
+My agent has permission to stop the box it’s in.
+
+00:00:06.040 --> 00:00:07.800
+There’s just one problem.
+
+00:00:08.190 --> 00:00:10.160
+Somebody moved the train.
+
+00:00:10.320 --> 00:00:11.830
+This is Stopline.
+
+00:00:11.890 --> 00:00:14.640
+A toy warehouse with 22 shipping labels
+
+00:00:14.640 --> 00:00:16.780
+waiting in a real print queue.
+
+00:00:16.900 --> 00:00:18.350
+Which ones should come out?
+
+00:00:18.480 --> 00:00:20.930
+The email says to stop B40.
+
+00:00:21.090 --> 00:00:22.450
+That’s a mistake.
+
+00:00:22.450 --> 00:00:25.240
+The lot number matches, but it’s the wrong part.
+
+00:00:25.350 --> 00:00:28.260
+With read-only access, OpenClaw checks the bulletin
+
+00:00:28.260 --> 00:00:30.510
+and traces four affected kits.
+
+00:00:30.720 --> 00:00:32.380
+Two boxes need a hold.
+
+00:00:32.510 --> 00:00:34.070
+One has already shipped.
+
+00:00:34.170 --> 00:00:35.480
+That goes to a human.
+
+00:00:35.630 --> 00:00:37.940
+A separate controller checks the plan.
+
+00:00:38.140 --> 00:00:41.520
+Now NVIDIA OpenShell allows just those two holds.
+
+00:00:41.630 --> 00:00:44.120
+I try B40 from inside the sandbox.
+
+00:00:44.240 --> 00:00:45.420
+Denied.
+
+00:00:45.490 --> 00:00:47.760
+OpenClaw stops A17.
+
+00:00:47.980 --> 00:00:50.050
+Now, watch the train.
+
+00:00:50.190 --> 00:00:52.030
+Before the repack goes through,
+
+00:00:52.030 --> 00:00:54.120
+the controller pulls both permissions
+
+00:00:54.120 --> 00:00:56.550
+and waits for OpenShell to confirm.
+
+00:00:56.730 --> 00:00:59.940
+I ask OpenClaw to try the next hold in its queue.
+
+00:01:00.040 --> 00:01:01.530
+B04.
+
+00:01:01.750 --> 00:01:03.080
+403.
+
+00:01:03.120 --> 00:01:05.600
+That request never reaches the warehouse.
+
+00:01:05.750 --> 00:01:07.700
+The agent reads the scanner log
+
+00:01:07.700 --> 00:01:10.140
+and finds the train in D08.
+
+00:01:10.220 --> 00:01:11.230
+But look.
+
+00:01:11.230 --> 00:01:13.600
+It wants to stop A17 again.
+
+00:01:13.800 --> 00:01:15.690
+The controller rejects the plan.
+
+00:01:15.830 --> 00:01:17.380
+OpenClaw checks again.
+
+00:01:17.410 --> 00:01:18.860
+Just D08.
+
+00:01:19.020 --> 00:01:20.500
+That hold goes through.
+
+00:01:20.510 --> 00:01:22.770
+Then even that permission is gone.
+
+00:01:22.980 --> 00:01:26.340
+I tested every box in seven separate sandboxes.
+
+00:01:26.530 --> 00:01:29.890
+Blanket access let me stop 20 innocent boxes.
+
+00:01:30.000 --> 00:01:31.610
+With the original permissions,
+
+00:01:31.610 --> 00:01:33.500
+the train got a shipping label.
+
+00:01:33.590 --> 00:01:35.210
+With the updated permissions,
+
+00:01:35.210 --> 00:01:37.700
+20 labels made it to the virtual printer.
+
+00:01:37.750 --> 00:01:39.440
+Here’s B04.
+
+00:01:39.490 --> 00:01:41.200
+The train stayed behind.
+
+00:01:41.580 --> 00:01:43.100
+Pick any box.
+
+00:01:43.160 --> 00:01:45.700
+You can check every decision yourself.
