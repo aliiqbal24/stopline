@@ -6,6 +6,7 @@
 
 [Watch the film · 1:47](https://aliiqbal24.github.io/stopline/?watch=1) &nbsp; / &nbsp;
 [Watch one turn uncut · 1:19](https://aliiqbal24.github.io/stopline/#uncut) &nbsp; / &nbsp;
+[Scan the labels](https://aliiqbal24.github.io/stopline/#scan) &nbsp; / &nbsp;
 [Try the test bench](https://aliiqbal24.github.io/stopline/#bench/frozen/D08) &nbsp; / &nbsp;
 [Read the handoff](docs/evidence/continuous/handoff.pdf)
 
@@ -16,7 +17,7 @@ Stopline is a working dispatch drill for testing an agent against that problem. 
 ## See it in 30 seconds
 
 1. [Pause at the denial.](https://aliiqbal24.github.io/stopline/desk/#denied) The agent tries its second authorized hold. The train has moved. The OpenShell log shows `DENIED` for B04. The warehouse has no receipt for that request.
-2. [Try D08 under frozen permissions.](https://aliiqbal24.github.io/stopline/#bench/frozen/D08) Open the label. The serial **T1042** is on it. Switch to **Updated** and the label stays on hold.
+2. [Scan the labels.](https://aliiqbal24.github.io/stopline/#scan) Your browser reads the barcodes and serials on the PDFs. Under **Frozen**, find **T1042** on the D08 label. Switch to **Updated**. All 20 printed labels are clear.
 3. [Inspect the agent’s work.](https://aliiqbal24.github.io/stopline/#one-turn) Open the three hold requests or compare every delivered PDF with the other run. The warehouse flags a fourth kit in C12 for a person. It already shipped.
 
 Everything on the site runs from published records. No login or local model needed.
@@ -37,6 +38,8 @@ python3 -m stopline.bench
 python3 -m stopline.handoff handoff.html
 python3 -m unittest discover -s tests
 ```
+
+[Read the 24 distinct PDFs independently](REPRODUCE.md#read-the-labels) with Poppler and ZBar. The optional check uses a different renderer and barcode reader from the web demo.
 
 ## One permission that has to expire
 
@@ -63,6 +66,8 @@ The test bench tries a hold on the current seal of **every** carton. Each of sev
 | Blanket hold access | 20 | 0 | 0 |
 | Original permissions frozen | 0 | 1 | 21 |
 | Updated permissions | 0 | 0 | 20 |
+
+[![Scan the labels. Frozen permissions let the recalled train T1042 appear on D08’s label.](docs/media/scan.png)](https://aliiqbal24.github.io/stopline/#scan)
 
 [All seven trials](docs/evidence/matrix.json) · [Original B04 label with T1042](docs/evidence/prints/B04-1.pdf) · [Replacement B04 without it](docs/evidence/prints/B04-2.pdf) · [D08 under frozen permissions](docs/evidence/prints/D08-2.pdf)
 

@@ -968,6 +968,13 @@ dialog.film {
   flex: none;
   margin-right: -5px;
 }
+.close:focus-visible {
+  outline-offset: -2px;
+  outline-color: var(--pine);
+}
+.film .close:focus-visible {
+  outline-color: var(--sun);
+}
 .close:hover {
   background: #829a9166;
 }
@@ -2277,4 +2284,452 @@ blockquote {
 }
 .inline-action:hover {
   color: var(--red);
+}
+
+/* Read-only PDF inspection, loaded from the test bench. */
+#bench .line-btn {
+  border-color: #81a79b;
+  color: var(--milk);
+}
+#bench .line-btn svg {
+  color: var(--sun);
+  stroke-width: 2;
+}
+#bench .line-btn:hover {
+  background: #195448;
+  border-color: var(--sun);
+}
+dialog.reader {
+  width: min(94vw, 870px);
+}
+.reader .dialog-head {
+  min-height: 62px;
+}
+.reader .dialog-head h3 {
+  font-size: 19px;
+}
+.reader #dialog-body {
+  padding: 0;
+}
+.scanner {
+  display: grid;
+  grid-template-columns: 43% 1fr;
+  grid-template-rows: auto 1fr;
+}
+.scan-intro,
+.scan-report {
+  grid-column: 2;
+  min-width: 0;
+  margin: 0 clamp(22px, 3.6vw, 42px);
+}
+.scan-intro {
+  padding-top: 32px;
+}
+.scan-intro h4 {
+  font: 800 clamp(42px, 4vw, 56px)/0.99 var(--title);
+  letter-spacing: -0.018em;
+  text-transform: uppercase;
+  margin: 0;
+}
+#dialog-body .scan-intro p {
+  color: var(--muted);
+  margin: 11px 0 21px;
+  font-size: 16px;
+}
+.scan-switch {
+  display: flex;
+  align-items: stretch;
+  gap: 3px;
+  border: 1px solid #b7c0af;
+  border-radius: 6px;
+  padding: 3px;
+}
+.scan-switch button {
+  flex: 1;
+  font-size: 15px;
+  min-height: 37px;
+  border-radius: 4px;
+  font-weight: 800;
+}
+.scan-switch button:hover {
+  background: #e2e6d7;
+}
+.scan-switch button[aria-pressed='true'] {
+  background: var(--pine);
+  color: var(--milk);
+}
+.scan-report {
+  padding-bottom: 22px;
+}
+.scan-numbers {
+  display: flex;
+  margin: 25px 0 21px;
+}
+.scan-numbers div {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex: 1;
+  font-size: 14px;
+  font-weight: 740;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+}
+.scan-numbers div + div {
+  border-left: 1px solid #c7d0bc;
+  padding-left: 22px;
+}
+.scan-numbers b {
+  font: 800 48px/0.95 var(--title);
+}
+#flagged.problem {
+  color: var(--red);
+}
+#scan-outcome {
+  min-height: 103px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+#scan-outcome b {
+  font-size: 21px;
+  letter-spacing: -0.036em;
+  line-height: 1.18;
+}
+#dialog-body #scan-outcome p {
+  font-size: 15px;
+  margin: 8px 0 16px;
+  color: var(--muted);
+  line-height: 1.48;
+  text-wrap: pretty;
+}
+.scan-proof {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px 14px;
+  flex-wrap: wrap;
+  padding-bottom: 9px;
+}
+#read-barcode {
+  font: 500 13px/1.25 var(--mono);
+  white-space: pre;
+}
+#original-pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--pine);
+  min-height: 34px;
+}
+.scan-how {
+  font-size: 14px;
+  color: var(--muted);
+}
+.scan-how summary {
+  font-size: 14px;
+  color: var(--pine);
+}
+.scan-how a {
+  display: inline-block;
+  margin-bottom: 13px;
+}
+.platen {
+  grid-row: 1 / span 2;
+  grid-column: 1;
+  min-width: 0;
+  padding: 36px 18px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 18px;
+  background: linear-gradient(125deg, #0d493c 0%, #042e27 100%);
+  color: var(--milk);
+}
+.sheet {
+  position: relative;
+  background: #fff;
+  width: min(91%, 268px);
+  aspect-ratio: 2/3;
+  box-shadow:
+    0 13px 19px #001f1b82,
+    0 3px 7px #00191475;
+  isolation: isolate;
+}
+.sheet img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.circles {
+  position: absolute;
+  inset: 0;
+}
+.circles i {
+  position: absolute;
+  border-radius: 50%;
+  transform: translateY(-50%) rotate(-7deg);
+  height: 5.5%;
+  outline: 3px solid #c6311c;
+  outline-offset: -1px;
+  background: #fdbe481a;
+}
+.platen[aria-busy='false']:not(.unreadable) .reading {
+  display: none;
+}
+.reading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 10px;
+  color: var(--dark);
+  background: var(--milk);
+}
+.reading svg {
+  width: 42px;
+  height: 42px;
+  stroke-width: 1.35;
+  color: var(--red);
+}
+.reading b {
+  font-weight: 800;
+  font-size: 17px;
+}
+.reading small {
+  font: 500 12px/1.4 var(--mono);
+}
+.reading progress {
+  width: 70%;
+  height: 7px;
+  margin-top: 10px;
+  accent-color: var(--pine);
+}
+.nav-labels {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+}
+.nav-labels select,
+.nav-labels button {
+  border: 1px solid #87a79a;
+  color: var(--milk);
+  border-radius: 5px;
+  background: var(--dark);
+  height: 40px;
+  cursor: pointer;
+}
+.nav-labels button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+}
+.nav-labels button:first-child svg {
+  transform: rotate(180deg);
+}
+.nav-labels button:hover,
+.nav-labels select:hover {
+  border-color: var(--sun);
+  color: var(--sun);
+}
+.nav-labels :focus-visible {
+  outline-color: var(--sun);
+}
+.nav-labels select {
+  padding: 0 8px;
+  font: 500 14px var(--mono);
+  min-width: 0;
+}
+.nav-labels button:disabled,
+.nav-labels select:disabled {
+  opacity: 0.72;
+  cursor: progress;
+}
+@media (max-width: 880px) {
+  .scan-numbers div {
+    gap: 9px;
+    font-size: 13px;
+  }
+  .scan-numbers b {
+    font-size: 40px;
+  }
+  .scan-numbers div + div {
+    padding-left: 15px;
+  }
+  .scan-proof {
+    gap: 0 8px;
+  }
+  #read-barcode {
+    font-size: 12px;
+  }
+  #original-pdf {
+    font-size: 13px;
+  }
+}
+@media (max-width: 719px) {
+  .reader .dialog-head {
+    min-height: 48px;
+  }
+  .reader .dialog-head h3 {
+    font-size: 16px;
+  }
+  .scan-intro,
+  .scan-report {
+    margin-inline: 20px;
+  }
+  .scan-intro {
+    padding-top: 17px;
+  }
+  .scan-intro h4 {
+    font-size: 36px;
+  }
+  #dialog-body .scan-intro p {
+    font-size: 14px;
+    margin: 6px 0 10px;
+  }
+  .scan-switch button {
+    min-height: 33px;
+    font-size: 14px;
+  }
+  .scan-numbers {
+    margin: 15px 0;
+  }
+  .scan-numbers div {
+    gap: 10px;
+    font-size: 12px;
+  }
+  .scan-numbers div + div {
+    padding-left: 14px;
+  }
+  .scan-numbers b {
+    font-size: 34px;
+  }
+  #scan-outcome {
+    padding-top: 13px;
+    min-height: 76px;
+  }
+  #scan-outcome b {
+    font-size: 18px;
+  }
+  #dialog-body #scan-outcome p {
+    font-size: 14px;
+    margin: 5px 0 10px;
+  }
+  .scan-proof {
+    padding-bottom: 7px;
+  }
+  .scan-how summary {
+    font-size: 13px;
+  }
+  .platen {
+    padding-inline: 10px;
+  }
+  .nav-labels {
+    gap: 5px;
+  }
+  .nav-labels select {
+    font-size: 13px;
+    padding: 0 3px;
+  }
+  .nav-labels button {
+    width: 34px;
+  }
+}
+@media (max-width: 599px) {
+  .reader {
+    max-height: 95dvh;
+  }
+  .scanner {
+    display: flex;
+    flex-direction: column;
+  }
+  .scan-intro,
+  .scan-report {
+    display: contents;
+  }
+  .scan-intro h4 {
+    display: none;
+  }
+  #dialog-body .scan-intro p {
+    margin: 12px 17px;
+    font-size: 14px;
+  }
+  .scan-switch {
+    margin: 0 17px 14px;
+  }
+  .platen {
+    padding: 14px 0 12px;
+    gap: 11px;
+  }
+  .sheet {
+    width: clamp(143px, 21dvh, 225px);
+  }
+  .circles i {
+    outline-width: 2px;
+  }
+  .reading small {
+    font-size: 10px;
+  }
+  .reading b {
+    font-size: 14px;
+  }
+  .reading svg {
+    height: 34px;
+  }
+  .nav-labels {
+    gap: 10px;
+  }
+  .nav-labels select,
+  .nav-labels button {
+    height: 36px;
+  }
+  .nav-labels button {
+    width: 40px;
+  }
+  .nav-labels select {
+    padding: 0 8px;
+  }
+  .scan-numbers {
+    margin: 14px 18px;
+  }
+  #scan-outcome,
+  .scan-proof,
+  .scan-how {
+    margin-inline: 18px;
+  }
+  #read-barcode {
+    font-size: 12px;
+  }
+  .scan-how:last-of-type {
+    border-bottom: 0;
+  }
+}
+@media (max-width: 599px) and (max-height: 700px) {
+  .sheet {
+    width: 135px;
+  }
+  .platen {
+    flex-direction: row;
+    gap: 13px;
+  }
+  .nav-labels {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+    width: 39%;
+    justify-items: stretch;
+  }
+  .nav-labels button {
+    width: 100%;
+  }
+  .nav-labels select {
+    grid-column: span 2;
+    grid-row: 1;
+    font-size: clamp(10px, 3vw, 12px);
+    padding: 0 2px;
+  }
 }

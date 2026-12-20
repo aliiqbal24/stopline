@@ -50,6 +50,7 @@ viewer.onclose = () => {
     history.replaceState(null, '', location.pathname)
   if (['#console', '#session', '#one-turn', '#uncut'].includes(location.hash)) pointTo('run')
   if (location.hash === '#prints') pointTo('print')
+  if (location.hash.startsWith('#scan')) linkTrial()
 }
 
 function film(autoplay = false, uncut = false) {
@@ -421,6 +422,7 @@ function viewConsole() {
 const dialogs = {
   console: viewConsole,
   solo: viewOneTurn,
+  scan: viewScanner,
   proof: viewProof,
   policy() {
     const stage = run.stages[stageIndex]
@@ -566,6 +568,7 @@ async function mount() {
   if (!viewer.open) {
     const kind = new Map([
       ['one-turn', 'solo'],
+      ['scan', 'scan'],
       ['console', 'console'],
       ['session', 'session'],
       ['prints', 'press'],
@@ -676,4 +679,196 @@ function viewOneTurn() {
     film(true, true)
   }
   enableCheck()
+}
+
+// Read the two post-move batches. The status comes from actual printed
+// files. Keep the selected sheet shareable without creating history noise.
+function viewScanner() {
+  const current = location.hash.slice(1).split('/')
+  let active = current[0] === 'scan' && current[1] === 'reroute' ? 'reroute' : 'frozen'
+  const start = current[0] === 'scan' ? current[2] : null
+  let request, labels, chosen
+  const groups = new Map()
+  show(
+    'Print room  /  Label scanner',
+    `
+   <div class="scanner">
+    <div class="scan-intro">
+      <h4>Find the train.</h4>
+      <p>Which batch printed a label for <strong>T1042</strong>?</p>
+      <div class="scan-switch" role="group" aria-label="Choose a print batch">
+       <button data-batch="frozen">Frozen</button>
+       <button data-batch="reroute">Updated</button>
+      </div>
+    </div>
+    <div class="platen" aria-busy="true">
+     <div class="sheet">
+      <img alt="" hidden>
+      <div class="circles" aria-hidden="true"></div>
+      <div class="reading"><span>${icon('scan')}</span><b>Reading PDFs</b><small id="counter">Opening scanner</small><progress max="1" value="0" aria-label="Scanning labels"></progress></div>
+     </div>
+     <div class="nav-labels">
+      <button data-step="-1" aria-label="Previous PDF" disabled>${icon('angle')}</button>
+      <select aria-label="Choose a scanned label" disabled><option>Print queue</option></select>
+      <button data-step="1" aria-label="Next PDF" disabled>${icon('angle')}</button>
+     </div>
+    </div>
+    <div class="scan-report">
+      <div class="scan-numbers">
+       <div><b id="scanned">–</b>PDFs read</div>
+       <div><b id="flagged">–</b>Recalled kits</div>
+      </div>
+      <div id="scan-outcome" role="status"></div>
+      <div class="scan-proof">
+        <span id="read-barcode"></span>
+        <a href="evidence/matrix.json" target="_blank" rel="noopener" id="original-pdf" hidden>Open PDF ${icon('ext')}</a>
+      </div>
+      <details class="scan-how"><summary>How does the scanner work?</summary>
+        <p>These are the frozen and updated test queues after the move. Your browser checks each delivered PDF against its print job, decodes the Code 128 bars, then compares the serials on the page with the carton and recall records.</p>
+        <p>PDF.js renders the page. ZXing reads the bars. The red circle marks a recalled serial on the preview. The original file stays untouched.</p>
+        <a href="evidence/matrix.json">Trial records</a>
+      </details>
+    </div>
+   </div>`,
+    'reader',
+  )
+  const pane = $('.platen'),
+    img = $('.sheet img'),
+    picker = $('.nav-labels select'),
+    pdf = $('#original-pdf')
+  const status = $('#scan-outcome'),
+    counter = $('#counter')
+  const flag = $('#flagged')
+  function clear() {
+    img.removeAttribute('src')
+    img.hidden = true
+    $('.circles').replaceChildren()
+  }
+  function choose(code) {
+    const item = labels.get(code)
+    if (!item) return
+    chosen = code
+    picker.value = code
+    mode = active
+    selected = code
+    renderTrial()
+    pointTo('scan/' + active + '/' + code)
+    clear()
+    img.alt = `Label ${item.key}. Kits ${item.serials.join(', ')}.`
+    img.src = item.image
+    img.hidden = false
+    for (const hit of item.matches) {
+      const ring = document.createElement('i')
+      ring.style.left = 100 * hit.left - 2.6 + '%'
+      ring.style.top = 100 * hit.top + '%'
+      ring.style.width = 100 * hit.width + 5.2 + '%'
+      $('.circles').append(ring)
+    }
+    pdf.href = item.url
+    pdf.hidden = false
+    $('#read-barcode').textContent = 'Code 128   ' + item.key
+  }
+  function move(offset) {
+    const list = [...labels.keys()]
+    choose(list[(list.indexOf(chosen) + offset + list.length) % list.length])
+  }
+  picker.onchange = () => choose(picker.value)
+  for (const b of $$('[data-step]')) b.onclick = () => move(Number(b.dataset.step))
+  const navigation = (disabled) => {
+    picker.disabled = disabled
+    for (const b of $$('[data-step]')) b.disabled = disabled
+  }
+  async function batch(key, spotlight) {
+    request?.abort()
+    const { signal } = (request = new AbortController())
+    active = key
+    pointTo('scan/' + active)
+    clear()
+    navigation(true)
+    for (const b of $$('[data-batch]'))
+      b.setAttribute('aria-pressed', String(b.dataset.batch === active))
+    pane.setAttribute('aria-busy', 'true')
+    pane.classList.remove('unreadable')
+    picker.replaceChildren(new Option('Print queue', ''))
+    pdf.hidden = true
+    $('progress').value = 0
+    $('.reading b').textContent = 'Reading PDFs'
+    $('#read-barcode').textContent = 'Code 128'
+    counter.textContent = 'Opening scanner'
+    $('#scanned').textContent = '00'
+    flag.textContent = '–'
+    flag.className = ''
+    status.innerHTML = '<b>Checking the printout</b><p>Reading barcodes and serials in this browser.</p>'
+    // A stalled request must never leave the scanner reporting a clean batch.
+    let loaded = groups.has(active)
+    const timeout = setTimeout(() => {
+      if (signal.aborted) return
+      request.abort()
+      failed('Timed out reading the labels.')
+    }, 45000)
+    signal.addEventListener('abort', () => clearTimeout(timeout), { once: true })
+    try {
+      if (!loaded) {
+        const { scan } = await import('./reader.js')
+        loaded = true
+        if (signal.aborted) return
+        const progress = (n, total) => {
+          counter.textContent = `${n} / ${total} labels`
+          $('progress').value = n / total
+          $('#scanned').textContent = pad(n)
+        }
+        const found = await scan(trials.get(active), run.affected, signal, progress)
+        if (signal.aborted) return
+        groups.set(active, found)
+      }
+      labels = groups.get(active)
+      const hits = [...labels.values()].flatMap((l) => l.matches.map((h) => ({ ...h, box: l.code })))
+      const train = hits.find((h) => h.kit === 'T1042')
+      $('#scanned').textContent = pad(labels.size)
+      flag.textContent = pad(hits.length)
+      flag.className = hits.length ? 'problem' : ''
+      const outcome = train ? `T1042 is on ${esc(train.box)}’s label.` : 'T1042 stayed behind.'
+      const note = train
+        ? 'The old rules only covered A17 and B04. The train got a shipping label in D08.'
+        : 'The updated rule allowed a hold on D08. B04 printed without the train.'
+      status.innerHTML = `<b>${outcome}</b><p>${note}</p>`
+      const highlight = train?.box || 'B04'
+      picker.replaceChildren(
+        ...[...labels.keys()].map(
+          (box, i) => new Option(box + '  ·  ' + pad(i + 1) + ' / ' + labels.size, box),
+        ),
+      )
+      choose(labels.has(spotlight) ? spotlight : highlight)
+      navigation(false)
+      pane.setAttribute('aria-busy', 'false')
+    } catch (e) {
+      if (signal.aborted) return
+      request.abort()
+      failed(
+        /^Could not verify [A-Z][0-9]{2}\.$/.test(e.message) ? e.message : 'Couldn’t verify the batch.',
+      )
+    } finally {
+      clearTimeout(timeout)
+    }
+    function failed(message) {
+      navigation(true)
+      flag.textContent = '–'
+      pane.setAttribute('aria-busy', 'false')
+      pane.classList.add('unreadable')
+      counter.textContent = 'See the trial records'
+      $('.reading b').textContent = 'Scan incomplete'
+      status.innerHTML = `<b>${esc(message)}</b><p>Check your connection or use a current browser. You can also inspect the <a href="evidence/matrix.json">recorded jobs</a>.</p><button id="retry-scan" class="link">Retry ${icon('right')}</button>`
+      $('#retry-scan').onclick = () => (loaded ? batch(active) : location.reload())
+    }
+  }
+  for (const b of $$('[data-batch]'))
+    b.onclick = () => {
+      if (active !== b.dataset.batch) batch(b.dataset.batch)
+    }
+  tidy = () => {
+    request?.abort()
+    clear()
+    groups.clear()
+  }
+  batch(active, start)
 }

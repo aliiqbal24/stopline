@@ -5,6 +5,7 @@ Pick the smallest experiment that answers your question. All commands start at t
 | Question | What to run | Requirements |
 | --- | --- | --- |
 | Do the published records agree? | [Offline audit](#offline-audit) | Python 3.12+ |
+| Which serials made it onto a label? | [Read the labels](#read-the-labels) | Browser, or Python with Poppler and ZBar |
 | Does a fresh printer deliver identical PDFs? | [Print replay](#print-replay) | Python and Docker |
 | Will OpenShell enforce the rules again? | [Seven policy trials](#seven-policy-trials) | Add a local OpenShell gateway |
 | Will OpenClaw make the decisions again? | [New agent shift](#new-agent-shift) | Add Node, the pinned plugin and Ollama |
@@ -26,6 +27,26 @@ python3 -m stopline.handoff my-handoff.html --record docs/evidence/continuous/ru
 ```
 
 For the full site, including video seeking, use [the hosted demo](https://aliiqbal24.github.io/stopline/). To serve a local copy, run `python3 -m http.server 8080 --bind 127.0.0.1 --directory docs` and visit [localhost](http://127.0.0.1:8080/). A basic file server may need to download the movie before seeking. Opening the HTML as a local file prevents the data requests.
+
+## Read the labels
+
+[Open the scanner](https://aliiqbal24.github.io/stopline/#scan) in a current browser. The two post-move queues use the original training PDFs. All rendering and barcode reading happens on your device. The scanner loads its libraries only when opened. It needs HTTPS or localhost.
+
+To check every trial with a different PDF renderer and barcode reader, install `poppler-utils` and `zbar-tools` on Ubuntu 24.04. Then run
+
+```sh
+python3 -m stopline.scan
+```
+
+This checks the records first, then reads each distinct PDF once, decodes its Code 128 bars, compares printed unit counts and serials with inventory, and reports any recalled kit on a delivered label. Look for `T1042 in D08:2` under `frozen` and 20 labels with no recalled kits under `reroute`. The blanket policy stopped all printing.
+
+The browser libraries are checked in. To rebuild them with Node 24 and npm, run
+
+```sh
+npm ci --prefix scanner --ignore-scripts --no-audit --no-fund
+npm --prefix scanner run build
+git diff --exit-code -- docs/vendor
+```
 
 ## Disposable Linux environment
 

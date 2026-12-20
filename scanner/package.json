@@ -1,0 +1,13 @@
+{
+  "name": "stopline-label-reader",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@zxing/library": "0.23.0",
+    "esbuild": "0.28.2",
+    "pdfjs-dist": "6.5.438"
+  }
+}

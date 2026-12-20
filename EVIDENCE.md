@@ -40,6 +40,8 @@ The [live display](docs/desk/) reads a [projection](docs/evidence/continuous/fee
 3. CUPS cancels the old B04 and D08 jobs. A replacement [B04:2](docs/evidence/prints/B04-2.pdf) can print. The replacement D08:2 contains T1042 and stays held.
 4. Under [frozen permissions](https://aliiqbal24.github.io/stopline/#bench/frozen/D08), OpenShell has no grant for the new D08:2 route. [Here is the label that gets through](docs/evidence/prints/D08-2.pdf). That PDF comes from a **different queue** than the successful agent run.
 
+The [label scanner](https://aliiqbal24.github.io/stopline/#scan) compares the two post-move queues. For each output it checks the file against its print job, renders the PDF at 144 dpi, reads a row of pixels through the barcode and matches the carton and seal. The serials come from the PDF text layer. A red circle marks the location of any recalled serial. [Check all seven batches independently](REPRODUCE.md#read-the-labels).
+
 Each direct trial uses all 24 current carton routes in order, one attempt per carton. Each has its own sandbox and printer. The [matrix](docs/evidence/matrix.json) records both the proxy decision and the warehouse response. An allowed request against an already-held or already-sent box can still return HTTP 409. “Wrong holds” counts new holds on unaffected ready cartons. “Missed targets” counts affected cartons still ready after the test. The blanket policy permits holds only. It does not authorize releases or customer access.
 
 ## Other runs and failures

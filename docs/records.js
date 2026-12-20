@@ -1,6 +1,6 @@
 // Read-only projection of the published run. All verdicts come from native logs.
-const read = async (path) => {
-  const response = await fetch('evidence/' + path)
+const read = async (path, signal) => {
+  const response = await fetch('evidence/' + path, { signal })
   if (!response.ok) throw new Error(`Cannot read ${path}`)
   return response
 }
@@ -168,6 +168,18 @@ export async function recordings() {
 // Verify the files that can be opened from this page. The CLI separately
 // checks the ZIP archives and reconstructs each full inventory and run.
 // A digest comparison checks byte consistency, not provenance.
+export async function loadLabel(job, signal) {
+  need(job.printed && /^[A-Z][0-9]{2}:[1-9][0-9]*$/.test(job.carton))
+  const path = 'prints/' + job.carton.replace(':', '-') + '.pdf'
+  const file = await read(path, signal)
+  const bytes = await file.arrayBuffer()
+  if (bytes.byteLength > 1024 * 1024) throw Error('Label is too large')
+  const digest = await crypto.subtle.digest('SHA-256', bytes)
+  const hash = Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, '0')).join('')
+  if (hash !== job.sha256) throw Error('PDF differs from print job')
+  return { bytes, hash, url: 'evidence/' + path }
+}
+
 export async function compareLabels(guided, single, onProgress) {
   const printed = (run) => [...run.jobs.values()].filter((job) => job.printed)
   const files = printed(guided)
@@ -184,12 +196,9 @@ export async function compareLabels(guided, single, onProgress) {
       need(/^[A-Z][0-9]{2}:[1-9][0-9]*$/.test(id))
       const peer = single.jobs.get(id)
       try {
-        const file = await read('prints/' + id.replace(':', '-') + '.pdf')
-        const bytes = await file.arrayBuffer()
-        const hash = await crypto.subtle.digest('SHA-256', bytes)
-        const hex = Array.from(new Uint8Array(hash), (b) => b.toString(16).padStart(2, '0')).join('')
+        const { hash } = await loadLabel(job)
         // jobHistory checked the submission against the CUPS output already.
-        if (!peer?.printed || [job, peer].some((j) => j.sha256 !== hex)) bad.push(id)
+        if (!peer?.printed || peer.sha256 !== hash) bad.push(id)
       } catch {
         bad.push(id)
       }
