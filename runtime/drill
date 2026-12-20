@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Use only the CLI + plugin pair installed by npm ci in this directory.
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd -P)
+bins="$here/node_modules/.bin"
+plugin="$here/node_modules/@openclaw/openshell-sandbox"
+if [[ ! -x "$bins/openclaw" || ! -f "$plugin/package.json" ]]; then
+  echo 'Install the pinned live runtime first. See REPRODUCE.md.' >&2
+  exit 1
+fi
+export PATH="$bins:$PATH"
+export STOPLINE_PLUGIN="$plugin"
+cd "$here/.."
+exec python3 -u -m stopline.drill "$@"

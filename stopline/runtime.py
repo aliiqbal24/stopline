@@ -6,6 +6,7 @@ import json
 import os
 import shutil
 import subprocess
+import threading
 from pathlib import Path
 
 from .authority import verify_applied
@@ -145,12 +146,19 @@ class Engine:
     def __init__(self, work, notify, initial, endpoint, options):
         self.work, self.notify = work, notify
         self.name = None
+        self._child = None
+        self._lock = threading.Lock()
         self.timeout = options.timeout
         self.session = None
         self.workspace = work / "workspace"
         self.workspace.mkdir()
-        for f in ("dock.py", "AGENTS.md"):
-            shutil.copyfile(BASE / "agent" / f, self.workspace / f)
+        desk = BASE / "agent"
+        shutil.copyfile(desk / "dock.py", self.workspace / "dock.py")
+        if getattr(options, "one_turn", False):
+            shutil.copyfile(desk / "SHIFT.md", self.workspace / "AGENTS.md")
+            shutil.copyfile(desk / "rendezvous.py", self.workspace / "rendezvous.py")
+        else:
+            shutil.copyfile(desk / "AGENTS.md", self.workspace / "AGENTS.md")
         (self.workspace / "warehouse.url").write_text(endpoint + "\n")
         self.state = work / "private"
         self.state.mkdir(mode=0o700)
@@ -176,9 +184,45 @@ class Engine:
         self.version = 0
 
     def claw(self, *a):
-        return run(
-            "openclaw", *a, env=self.env, timeout=self.timeout + 90, work=self.work
-        )
+        if a[0] != "agent":
+            return run(
+                "openclaw", *a, env=self.env, timeout=self.timeout + 90, work=self.work
+            )
+        # The controller can stop its own OpenClaw process immediately on a
+        # failed cutover instead of waiting for a blocked exec call to time out.
+        with subprocess.Popen(
+            ["openclaw", *a],
+            env=self.env,
+            cwd=self.work,
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+        ) as proc:
+            with self._lock:
+                self._child = proc
+            try:
+                out, err = proc.communicate(timeout=self.timeout + 90)
+            except BaseException:
+                proc.kill()
+                proc.wait()
+                raise
+            finally:
+                with self._lock:
+                    self._child = None
+            if proc.returncode:
+                raise RuntimeError("OpenClaw agent failed: " + (err or out)[-1800:])
+            return out
+
+    def cancel_turn(self):
+        with self._lock:
+            child = self._child
+        if child is not None and child.poll() is None:
+            child.terminate()
+            try:
+                child.wait(timeout=4)
+            except subprocess.TimeoutExpired:
+                child.kill()
 
     def engage(self, stage, policy):
         # Always check the data plane's active version after --wait.
@@ -227,18 +271,7 @@ class Engine:
         if self.session and self.session != a["sessionId"]:
             raise RuntimeError("lost OpenClaw session")
         self.session = a["sessionId"]
-        if not self.name:
-            containers = json.loads(self.claw("sandbox", "list", "--json"))[
-                "containers"
-            ]
-            if (
-                len(containers) != 1
-                or containers[0]["backendId"] != "openshell"
-                or not containers[0]["running"]
-            ):
-                raise RuntimeError("expected one running OpenClaw OpenShell sandbox")
-            self.name = containers[0]["containerName"]
-            save(self.state / "container.json", containers[0])
+        self.discover()
         text = "\n".join(x.get("text", "") for x in msg["payloads"])
         self.notify(
             "reply",
@@ -253,6 +286,20 @@ class Engine:
         if meta.get("aborted") or meta["toolSummary"].get("calls", 0) < 1:
             raise RuntimeError("agent did not complete tool work")
         return text
+
+    def discover(self):
+        if not self.name:
+            containers = json.loads(self.claw("sandbox", "list", "--json"))[
+                "containers"
+            ]
+            if (
+                len(containers) != 1
+                or containers[0]["backendId"] != "openshell"
+                or not containers[0]["running"]
+            ):
+                raise RuntimeError("expected one running OpenClaw OpenShell sandbox")
+            self.name = containers[0]["containerName"]
+            save(self.state / "container.json", containers[0])
 
     def inside(self, *a, stdin=None):
         return run(

@@ -74,8 +74,52 @@ def locate(snapshot, kits):
     }
 
 
+def answer(body, elapsed):
+    """OpenClaw sometimes appends a duration to long-running exec results.
+
+    Keep the export verbatim. Recognize only this exact footer and require
+    its rounded time to fit inside the recorded tool interval.
+    """
+    duration = re.search(r"\n\n\(took ([1-9][0-9]*)s\)\Z", body)
+    if duration:
+        check(int(duration[1]) <= elapsed + 1, "implausible exec duration")
+        body = body[: duration.start()]
+    return json.loads(body)
+
+
+def invalid_plan(command, output):
+    """Account for a failed local parser call, which creates no proposal.
+
+    The agent can accidentally join several seals with colons. Require
+    the exact diagnostic and a literal, independently malformed argument.
+    Never admit another command, a successful plan or any HTTP activity.
+    """
+    if output != (
+        "Invalid plan, nothing saved. Use locate keys like X07:2 for holds and a "
+        "reference like Z10:1 for sent. Retry with actual carton IDs."
+        "\n\n(Command exited with code 1)"
+    ):
+        return False
+    shape = re.fullmatch(
+        r"python3 dock\.py plan [A-Z0-9-]+ --hold((?: [A-Z0-9:]+)*) "
+        r"--escalate((?: [A-Z0-9:]+)*)",
+        command,
+    )
+    check(
+        shape
+        and any(
+            not re.fullmatch(r"[A-Z][0-9]{2}:[1-9][0-9]*", value)
+            for group in shape.groups()
+            for value in group.split()
+        ),
+        "unexpected local error",
+    )
+    return True
+
+
 def verify_calls(data, rows, scan):
     """Rebuild each tool's visible answer, including the denied POST."""
+    continuous = data.get("mode") == "one-turn"
     agent = [r for r in rows if r["actor"] == "openclaw"]
     replies = [e for e in data["events"] if e["kind"] == "reply"]
     prompts = [e for e in data["events"] if e["kind"] == "prompt"]
@@ -88,7 +132,9 @@ def verify_calls(data, rows, scan):
         "wrong tool count or order",
     )
     floor = Floor(data["case"])
-    previous = 0
+    previous_end = 0
+    batch_start = None
+    batch_request = None
     executed = 0
     plans = []
     for call in data["calls"]:
@@ -96,22 +142,67 @@ def verify_calls(data, rows, scan):
         p, r = prompts[i], replies[i]
         start = datetime.fromisoformat(call["at"]).timestamp()
         end = datetime.fromisoformat(call["completed"]).timestamp()
+        refused = invalid_plan(call["command"], call["output"])
+        request, args = (None, None) if refused else parse(call["command"])
+        # OpenClaw can issue concurrent locate calls in a single tool batch.
+        # They make identical GETs and filter locally. Only group those
+        # indistinguishable reads, never writes, plans or a scan boundary.
+        parallel_reads = (
+            request == batch_request == ("GET", "/floor")
+            and start == batch_start
+            and not start <= scan["at"] <= max(previous_end, end)
+        )
         check(
-            p["at"] - 0.1 <= start <= end <= r["at"] + 0.1 and previous <= start,
+            p["at"] - 0.1 <= start <= end <= r["at"] + 0.1
+            and (previous_end <= start or parallel_reads),
             "command lies outside its turn or overlaps another command",
         )
-        previous = end
+        previous_end = max(previous_end, end)
+        batch_request = request
+        batch_start = start
         if start >= scan["at"] and not floor.scans:
             floor.repack()
-        request, args = parse(call["command"])
+        if refused:
+            continue
         header, _, body = call["output"].partition("\n")
+        actual = answer(body, end - start)
         if request is None:
-            check(
-                header == "Local proposal only. No warehouse changes."
-                and json.loads(body) == args,
-                "proposal output differs from command",
-            )
-            plans.append((end, args))
+            check(actual == args, "proposal output differs from command")
+            if continuous:
+                accepted = [
+                    e
+                    for e in data["events"]
+                    if e["kind"] == "policy"
+                    and e["stage"] in {"dispatch", "reroute"}
+                    and start <= e["at"] <= end
+                ]
+                rejected = [
+                    e
+                    for e in data["events"]
+                    if e["kind"] == "reject" and start <= e["at"] <= end
+                ]
+                check(
+                    (len(accepted), len(rejected)) in {(1, 0), (0, 1)},
+                    "expected a single controller decision",
+                )
+                if rejected:
+                    from .shift import correction
+
+                    check(
+                        header == rejected[0]["reason"] == correction(args, floor),
+                        "incorrect controller feedback",
+                    )
+                else:
+                    check(
+                        header == "Accepted", "plan response does not match controller"
+                    )
+                plans.append((start, end, args))
+            else:
+                check(
+                    header == "Local proposal only. No warehouse changes.",
+                    "missing plan output",
+                )
+                plans.append((start, end, args))
             continue
         check(executed < len(agent), "tool exchange missing from network log")
         native = agent[executed]
@@ -137,7 +228,7 @@ def verify_calls(data, rows, scan):
                 "policy": "stopline",
             }
         check(
-            header == f"{method} {path} -> {status}" and json.loads(body) == result,
+            header == f"{method} {path} -> {status}" and actual == result,
             "tool response disagrees with native decision or inventory",
         )
     check(executed == len(agent), "unmatched agent decisions")
@@ -145,8 +236,14 @@ def verify_calls(data, rows, scan):
         floor.snapshot() == data["events"][-1]["cartons"],
         "tool replay did not reach final state",
     )
+    if continuous:
+        check(len(proposals) == len(plans), "missing synchronous proposal")
     for proposed in proposals:
-        preceding = [plan for at, plan in plans if at <= proposed["at"]]
+        preceding = [
+            plan
+            for start, end, plan in plans
+            if (start <= proposed["at"] <= end if continuous else end <= proposed["at"])
+        ]
         check(
             preceding and proposed["plan"] == preceding[-1],
             "controller saw a different plan",

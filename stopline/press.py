@@ -25,8 +25,9 @@ def key(code, row):
 class Press:
     """Only the host side of the warehouse can call the printer."""
 
-    def __init__(self, floor):
+    def __init__(self, floor, journal=None):
         self.floor = floor
+        self.journal = journal
         self.name = "sl-press-" + uuid.uuid4().hex[:12]
         self.jobs = {}
         self.history = []
@@ -61,6 +62,9 @@ class Press:
             )
             self.jobs[ref] = item["id"]
         self.history.append({"step": step, **result})
+        if self.journal:
+            with self.journal.open("a") as dst:
+                dst.write(json.dumps(self.history[-1]) + "\n")
         return result
 
     def __enter__(self):

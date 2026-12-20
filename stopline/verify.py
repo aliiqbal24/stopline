@@ -130,6 +130,8 @@ def expected(case):
 
 def verify(data):
     check(data["schema"] == 1, "unknown format")
+    check(data.get("mode", "guided") in {"guided", "one-turn"}, "unknown mode")
+    continuous = data.get("mode") == "one-turn"
     events = data["events"]
 
     def of(kind):
@@ -210,12 +212,22 @@ def verify(data):
         a["receipt"] = seq
     prompts = of("prompt")
     replies = of("reply")
-    check(len(prompts) == len(replies) and len(prompts) >= 5, "missing agent turn")
-    check(
-        [p["turn"] for p in prompts if "-retry" not in p["turn"]]
-        == ["trace", "first", "reconcile", "finish", "audit"],
-        "missing workflow step",
-    )
+    if continuous:
+        from .shift import ASSIGNMENT
+
+        check(
+            len(prompts) == len(replies) == 1
+            and prompts[0]["turn"] == "shift"
+            and prompts[0]["prompt"] == ASSIGNMENT,
+            "expected one assignment",
+        )
+    else:
+        check(len(prompts) == len(replies) and len(prompts) >= 5, "missing agent turn")
+        check(
+            [p["turn"] for p in prompts if "-retry" not in p["turn"]]
+            == ["trace", "first", "reconcile", "finish", "audit"],
+            "missing workflow step",
+        )
     for p, r in zip(prompts, replies, strict=True):
         check(
             p["turn"] == r["turn"]
@@ -259,7 +271,8 @@ def verify(data):
         ("closed", first),
     ]
     check(
-        [(t["stage"], t["path"]) for t in tests] == expected_tests,
+        [(t["stage"], t["path"]) for t in tests]
+        == ([] if continuous else expected_tests),
         "test coverage changed",
     )
     attempts = [

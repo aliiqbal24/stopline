@@ -1,0 +1,11 @@
+{
+  "name": "stopline-runtime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pinned OpenClaw CLI and sandbox plugin for live runs only",
+  "engines": { "node": "24.x" },
+  "dependencies": {
+    "@openclaw/openshell-sandbox": "2026.12.16",
+    "openclaw": "2026.12.16"
+  }
+}

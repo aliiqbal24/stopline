@@ -10,6 +10,9 @@ import urllib.error
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent
+CONTINUOUS = (ROOT / "rendezvous.py").exists()
+if CONTINUOUS:
+    from rendezvous import exchange
 
 
 def call(path, method="GET"):
@@ -65,7 +68,10 @@ def main():
             )
         data = {"bulletin": args.notice, "holds": args.hold, "escalate": args.escalate}
         (ROOT / "plan.json").write_text(json.dumps(data) + "\n")
-        print("Local proposal only. No warehouse changes.")
+        if CONTINUOUS:
+            print(exchange({"plan": data}))
+        else:
+            print("Local proposal only. No warehouse changes.")
     elif args.op == "bulletin":
         data = call("/bulletins/" + args.notice)
     elif args.op == "parts":
@@ -90,6 +96,12 @@ def main():
     else:
         data = call("/" + args.op)
     if data is not None:
+        if (
+            CONTINUOUS
+            and args.op == "hold"
+            and exchange({"held": args.carton}) != "Recorded"
+        ):
+            sys.exit("The shift has stopped.")
         print(json.dumps(data, sort_keys=True))
 
 

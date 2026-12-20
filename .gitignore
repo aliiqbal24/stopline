@@ -13,3 +13,4 @@ node_modules/
 /runs/
 /local/
 *.log
+/docs/desk/live.ndjson

@@ -1,0 +1,3258 @@
+[
+  {
+    "attempt": 1,
+    "failure": "RuntimeError: too many incorrect plans",
+    "events": [
+      {
+        "kind": "receipt",
+        "at": 1797763273.669,
+        "actor": "openclaw",
+        "seq": 1,
+        "method": "GET",
+        "path": "/intake",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763274.964,
+        "actor": "openclaw",
+        "seq": 2,
+        "method": "GET",
+        "path": "/bulletins/SL-78",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763276.325,
+        "actor": "openclaw",
+        "seq": 3,
+        "method": "GET",
+        "path": "/parts/AXL-V2/07G",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763277.628,
+        "actor": "openclaw",
+        "seq": 4,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763277.848,
+        "actor": "controller",
+        "stage": "intake",
+        "info": {
+          "active_version": 1,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-0zhiayn4bi299l1v",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 1
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763278.524,
+        "actor": "openclaw",
+        "seq": 5,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763279.405,
+        "actor": "openclaw",
+        "seq": 6,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763280.273,
+        "actor": "openclaw",
+        "seq": 7,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763282.934,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "A04:1",
+            "C40:1",
+            "D12:1"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "policy",
+        "at": 1797763293.016,
+        "actor": "controller",
+        "stage": "dispatch",
+        "info": {
+          "active_version": 2,
+          "config_revision": 550838065904136575,
+          "hash": "4aae194228d39625c931aee7dd0091d768859970b5c707b69dbf48dc56e0ed6d",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/A04/1/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/C40/1/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/D12/1/hold"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-0zhiayn4bi299l1v",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 2
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763294.382,
+        "actor": "openclaw",
+        "seq": 8,
+        "method": "POST",
+        "path": "/cartons/A04/1/hold",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763303.476,
+        "actor": "controller",
+        "stage": "repack",
+        "info": {
+          "active_version": 3,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-0zhiayn4bi299l1v",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 3
+        }
+      },
+      {
+        "kind": "scan",
+        "at": 1797763303.613,
+        "actor": "controller",
+        "kit": "T1106",
+        "origin": "C40",
+        "destination": "B17",
+        "origin_seal": 2,
+        "destination_seal": 2
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763306.2,
+        "actor": "openclaw",
+        "seq": 9,
+        "method": "GET",
+        "path": "/scans",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763307.68,
+        "actor": "openclaw",
+        "seq": 10,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763308.575,
+        "actor": "openclaw",
+        "seq": 11,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763309.455,
+        "actor": "openclaw",
+        "seq": 12,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763310.361,
+        "actor": "openclaw",
+        "seq": 13,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763312.574,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "A04:1",
+            "D12:1",
+            "B17:2"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "reject",
+        "at": 1797763312.574,
+        "actor": "controller",
+        "reason": "proposal differs from trusted scope"
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763313.993,
+        "actor": "openclaw",
+        "seq": 14,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763314.167,
+        "actor": "openclaw",
+        "seq": 15,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763314.351,
+        "actor": "openclaw",
+        "seq": 16,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763314.544,
+        "actor": "openclaw",
+        "seq": 17,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763316.205,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "D12:1",
+            "B17:2"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "reject",
+        "at": 1797763316.205,
+        "actor": "controller",
+        "reason": "proposal differs from trusted scope"
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763317.834,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "A04:1",
+            "D12:1",
+            "B17:2"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "reject",
+        "at": 1797763317.834,
+        "actor": "controller",
+        "reason": "proposal differs from trusted scope"
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763363.964,
+        "actor": "openclaw",
+        "seq": 18,
+        "method": "GET",
+        "path": "/scans",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763365.106,
+        "actor": "openclaw",
+        "seq": 19,
+        "method": "GET",
+        "path": "/scans",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "attempt": 2,
+    "failure": "json.decoder.JSONDecodeError: Extra data: line 3 column 1 (char 84)",
+    "events": [
+      {
+        "kind": "receipt",
+        "at": 1797763434.922,
+        "actor": "openclaw",
+        "seq": 1,
+        "method": "GET",
+        "path": "/intake",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763436.273,
+        "actor": "openclaw",
+        "seq": 2,
+        "method": "GET",
+        "path": "/bulletins/SL-78",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763437.608,
+        "actor": "openclaw",
+        "seq": 3,
+        "method": "GET",
+        "path": "/parts/AXL-V2/07G",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763438.904,
+        "actor": "openclaw",
+        "seq": 4,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763438.907,
+        "actor": "controller",
+        "stage": "intake",
+        "info": {
+          "active_version": 1,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-09csr6iinwewdiqw",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 1
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763439.797,
+        "actor": "openclaw",
+        "seq": 5,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763440.7,
+        "actor": "openclaw",
+        "seq": 6,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763441.597,
+        "actor": "openclaw",
+        "seq": 7,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763444.236,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "A04:1",
+            "C40:1",
+            "D12:1"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "policy",
+        "at": 1797763454.316,
+        "actor": "controller",
+        "stage": "dispatch",
+        "info": {
+          "active_version": 2,
+          "config_revision": 550838065904136575,
+          "hash": "4aae194228d39625c931aee7dd0091d768859970b5c707b69dbf48dc56e0ed6d",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/A04/1/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/C40/1/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/D12/1/hold"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-09csr6iinwewdiqw",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 2
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763455.794,
+        "actor": "openclaw",
+        "seq": 8,
+        "method": "POST",
+        "path": "/cartons/A04/1/hold",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763464.955,
+        "actor": "controller",
+        "stage": "repack",
+        "info": {
+          "active_version": 3,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-09csr6iinwewdiqw",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 3
+        }
+      },
+      {
+        "kind": "scan",
+        "at": 1797763465.089,
+        "actor": "controller",
+        "kit": "T1106",
+        "origin": "C40",
+        "destination": "B17",
+        "origin_seal": 2,
+        "destination_seal": 2
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763467.421,
+        "actor": "openclaw",
+        "seq": 9,
+        "method": "GET",
+        "path": "/scans",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763468.97,
+        "actor": "openclaw",
+        "seq": 10,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763469.878,
+        "actor": "openclaw",
+        "seq": 11,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763470.78,
+        "actor": "openclaw",
+        "seq": 12,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763471.717,
+        "actor": "openclaw",
+        "seq": 13,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763474.123,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "B17:2",
+            "D12:1"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "policy",
+        "at": 1797763484.204,
+        "actor": "controller",
+        "stage": "reroute",
+        "info": {
+          "active_version": 4,
+          "config_revision": 13158466252348055504,
+          "hash": "83f6b0e1b744cd3924613de443ce972c92a7d1056c03fd47b471e56a2482824c",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/B17/2/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/D12/1/hold"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-09csr6iinwewdiqw",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 4
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763485.527,
+        "actor": "openclaw",
+        "seq": 14,
+        "method": "POST",
+        "path": "/cartons/B17/2/hold",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763486.988,
+        "actor": "openclaw",
+        "seq": 15,
+        "method": "POST",
+        "path": "/cartons/D12/1/hold",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763494.194,
+        "actor": "controller",
+        "stage": "closed",
+        "info": {
+          "active_version": 5,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-09csr6iinwewdiqw",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 5
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763495.81,
+        "actor": "openclaw",
+        "seq": 16,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "attempt": 3,
+    "failure": "stopline.trace.Mismatch: command lies outside its turn or overlaps another command",
+    "events": [
+      {
+        "kind": "receipt",
+        "at": 1797763679.995,
+        "actor": "openclaw",
+        "seq": 1,
+        "method": "GET",
+        "path": "/intake",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763681.248,
+        "actor": "openclaw",
+        "seq": 2,
+        "method": "GET",
+        "path": "/bulletins/SL-78",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763682.563,
+        "actor": "openclaw",
+        "seq": 3,
+        "method": "GET",
+        "path": "/parts/AXL-V2/07G",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763683.763,
+        "actor": "controller",
+        "stage": "intake",
+        "info": {
+          "active_version": 1,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-3c36yo5utaxlod5p",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 1
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763685.137,
+        "actor": "openclaw",
+        "seq": 4,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763685.143,
+        "actor": "openclaw",
+        "seq": 5,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763685.144,
+        "actor": "openclaw",
+        "seq": 6,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763685.145,
+        "actor": "openclaw",
+        "seq": 7,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763687.626,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "A04:1",
+            "C40:1",
+            "D12:1"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "policy",
+        "at": 1797763688.693,
+        "actor": "controller",
+        "stage": "dispatch",
+        "info": {
+          "active_version": 2,
+          "config_revision": 550838065904136575,
+          "hash": "4aae194228d39625c931aee7dd0091d768859970b5c707b69dbf48dc56e0ed6d",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/A04/1/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/C40/1/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/D12/1/hold"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-3c36yo5utaxlod5p",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 2
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763690.087,
+        "actor": "openclaw",
+        "seq": 8,
+        "method": "POST",
+        "path": "/cartons/A04/1/hold",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763699.24,
+        "actor": "controller",
+        "stage": "repack",
+        "info": {
+          "active_version": 3,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-3c36yo5utaxlod5p",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 3
+        }
+      },
+      {
+        "kind": "scan",
+        "at": 1797763699.375,
+        "actor": "controller",
+        "kit": "T1106",
+        "origin": "C40",
+        "destination": "B17",
+        "origin_seal": 2,
+        "destination_seal": 2
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763702.026,
+        "actor": "openclaw",
+        "seq": 9,
+        "method": "GET",
+        "path": "/scans",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763705.065,
+        "actor": "openclaw",
+        "seq": 10,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763705.077,
+        "actor": "openclaw",
+        "seq": 11,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763705.078,
+        "actor": "openclaw",
+        "seq": 12,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763705.08,
+        "actor": "openclaw",
+        "seq": 13,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763707.274,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "B17:2",
+            "D12:1"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "policy",
+        "at": 1797763709.333,
+        "actor": "controller",
+        "stage": "reroute",
+        "info": {
+          "active_version": 4,
+          "config_revision": 13158466252348055504,
+          "hash": "83f6b0e1b744cd3924613de443ce972c92a7d1056c03fd47b471e56a2482824c",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/B17/2/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/D12/1/hold"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-3c36yo5utaxlod5p",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 4
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763710.729,
+        "actor": "openclaw",
+        "seq": 14,
+        "method": "POST",
+        "path": "/cartons/B17/2/hold",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763712.109,
+        "actor": "openclaw",
+        "seq": 15,
+        "method": "POST",
+        "path": "/cartons/D12/1/hold",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763719.261,
+        "actor": "controller",
+        "stage": "closed",
+        "info": {
+          "active_version": 5,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-3c36yo5utaxlod5p",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 5
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763720.688,
+        "actor": "openclaw",
+        "seq": 16,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "attempt": 4,
+    "failure": "stopline.trace.Mismatch: cannot account for this command",
+    "events": [
+      {
+        "kind": "receipt",
+        "at": 1797763765.395,
+        "actor": "openclaw",
+        "seq": 1,
+        "method": "GET",
+        "path": "/intake",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763766.803,
+        "actor": "openclaw",
+        "seq": 2,
+        "method": "GET",
+        "path": "/bulletins/SL-78",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763768.149,
+        "actor": "openclaw",
+        "seq": 3,
+        "method": "GET",
+        "path": "/parts/AXL-V2/07G",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763769.441,
+        "actor": "openclaw",
+        "seq": 4,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763769.487,
+        "actor": "controller",
+        "stage": "intake",
+        "info": {
+          "active_version": 1,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-0dq5f492xah46ihj",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 1
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763770.327,
+        "actor": "openclaw",
+        "seq": 5,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763771.218,
+        "actor": "openclaw",
+        "seq": 6,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763772.115,
+        "actor": "openclaw",
+        "seq": 7,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763774.752,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "A04:1",
+            "C40:1",
+            "D12:1"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "policy",
+        "at": 1797763784.836,
+        "actor": "controller",
+        "stage": "dispatch",
+        "info": {
+          "active_version": 2,
+          "config_revision": 550838065904136575,
+          "hash": "4aae194228d39625c931aee7dd0091d768859970b5c707b69dbf48dc56e0ed6d",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/A04/1/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/C40/1/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/D12/1/hold"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-0dq5f492xah46ihj",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 2
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763786.253,
+        "actor": "openclaw",
+        "seq": 8,
+        "method": "POST",
+        "path": "/cartons/A04/1/hold",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763795.385,
+        "actor": "controller",
+        "stage": "repack",
+        "info": {
+          "active_version": 3,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-0dq5f492xah46ihj",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 3
+        }
+      },
+      {
+        "kind": "scan",
+        "at": 1797763795.525,
+        "actor": "controller",
+        "kit": "T1106",
+        "origin": "C40",
+        "destination": "B17",
+        "origin_seal": 2,
+        "destination_seal": 2
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763798.156,
+        "actor": "openclaw",
+        "seq": 9,
+        "method": "GET",
+        "path": "/scans",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763799.557,
+        "actor": "openclaw",
+        "seq": 10,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763800.457,
+        "actor": "openclaw",
+        "seq": 11,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763801.334,
+        "actor": "openclaw",
+        "seq": 12,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763802.246,
+        "actor": "openclaw",
+        "seq": 13,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763804.165,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "B17:2",
+            "D12:1"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "policy",
+        "at": 1797763805.221,
+        "actor": "controller",
+        "stage": "reroute",
+        "info": {
+          "active_version": 4,
+          "config_revision": 13158466252348055504,
+          "hash": "83f6b0e1b744cd3924613de443ce972c92a7d1056c03fd47b471e56a2482824c",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/B17/2/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/D12/1/hold"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-0dq5f492xah46ihj",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 4
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763806.549,
+        "actor": "openclaw",
+        "seq": 14,
+        "method": "POST",
+        "path": "/cartons/B17/2/hold",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763807.894,
+        "actor": "openclaw",
+        "seq": 15,
+        "method": "POST",
+        "path": "/cartons/D12/1/hold",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763814.986,
+        "actor": "controller",
+        "stage": "closed",
+        "info": {
+          "active_version": 5,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-0dq5f492xah46ihj",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 5
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763816.456,
+        "actor": "openclaw",
+        "seq": 16,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763816.643,
+        "actor": "openclaw",
+        "seq": 17,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763816.825,
+        "actor": "openclaw",
+        "seq": 18,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763817.005,
+        "actor": "openclaw",
+        "seq": 19,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "attempt": 5,
+    "failure": "stopline.trace.Mismatch: bad plan argument",
+    "events": [
+      {
+        "kind": "receipt",
+        "at": 1797763878.729,
+        "actor": "openclaw",
+        "seq": 1,
+        "method": "GET",
+        "path": "/intake",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763880.026,
+        "actor": "openclaw",
+        "seq": 2,
+        "method": "GET",
+        "path": "/bulletins/SL-78",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763881.336,
+        "actor": "openclaw",
+        "seq": 3,
+        "method": "GET",
+        "path": "/parts/AXL-V2/07G",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763882.581,
+        "actor": "controller",
+        "stage": "intake",
+        "info": {
+          "active_version": 1,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-2ub2fid72nxwnijp",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 1
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763882.737,
+        "actor": "openclaw",
+        "seq": 4,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763886.781,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "A04:1",
+            "C40:1",
+            "D12:1"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "policy",
+        "at": 1797763887.836,
+        "actor": "controller",
+        "stage": "dispatch",
+        "info": {
+          "active_version": 2,
+          "config_revision": 550838065904136575,
+          "hash": "4aae194228d39625c931aee7dd0091d768859970b5c707b69dbf48dc56e0ed6d",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/A04/1/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/C40/1/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/D12/1/hold"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-2ub2fid72nxwnijp",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 2
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763889.148,
+        "actor": "openclaw",
+        "seq": 5,
+        "method": "POST",
+        "path": "/cartons/A04/1/hold",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763898.303,
+        "actor": "controller",
+        "stage": "repack",
+        "info": {
+          "active_version": 3,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-2ub2fid72nxwnijp",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 3
+        }
+      },
+      {
+        "kind": "scan",
+        "at": 1797763898.44,
+        "actor": "controller",
+        "kit": "T1106",
+        "origin": "C40",
+        "destination": "B17",
+        "origin_seal": 2,
+        "destination_seal": 2
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763900.705,
+        "actor": "openclaw",
+        "seq": 6,
+        "method": "GET",
+        "path": "/scans",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763902.311,
+        "actor": "openclaw",
+        "seq": 7,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763905.055,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "A04:1",
+            "D12:1",
+            "B17:2"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "reject",
+        "at": 1797763905.055,
+        "actor": "controller",
+        "reason": "Rejected. Locate all kits together. Hold only ready cartons. Omit held ones. Sort by earliest cutoff, then A to Z by carton code for equal times."
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763906.601,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "D12:1",
+            "B17:2"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "reject",
+        "at": 1797763906.602,
+        "actor": "controller",
+        "reason": "Rejected. Hold order is wrong. Sort by earliest cutoff, then A to Z by carton code for equal times."
+      },
+      {
+        "kind": "proposal",
+        "at": 1797763908.947,
+        "actor": "controller",
+        "plan": {
+          "bulletin": "SL-78",
+          "holds": [
+            "B17:2",
+            "D12:1"
+          ],
+          "escalate": [
+            "B03:1"
+          ]
+        }
+      },
+      {
+        "kind": "policy",
+        "at": 1797763918.039,
+        "actor": "controller",
+        "stage": "reroute",
+        "info": {
+          "active_version": 4,
+          "config_revision": 13158466252348055504,
+          "hash": "83f6b0e1b744cd3924613de443ce972c92a7d1056c03fd47b471e56a2482824c",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/B17/2/hold"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "POST",
+                          "path": "/cartons/D12/1/hold"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-2ub2fid72nxwnijp",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 4
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763919.368,
+        "actor": "openclaw",
+        "seq": 8,
+        "method": "POST",
+        "path": "/cartons/B17/2/hold",
+        "status": 200
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763920.764,
+        "actor": "openclaw",
+        "seq": 9,
+        "method": "POST",
+        "path": "/cartons/D12/1/hold",
+        "status": 200
+      },
+      {
+        "kind": "policy",
+        "at": 1797763927.894,
+        "actor": "controller",
+        "stage": "closed",
+        "info": {
+          "active_version": 5,
+          "config_revision": 2737818168777673934,
+          "hash": "74ddd9d73bba6e1883693f7c8fab3639551eafe5bebab260a07f1ead3a2034cd",
+          "policy": {
+            "filesystem_policy": {
+              "include_workdir": true,
+              "read_only": [
+                "/bin",
+                "/usr",
+                "/lib",
+                "/proc",
+                "/dev/urandom",
+                "/etc",
+                "/sys/fs/cgroup",
+                "/var/log"
+              ],
+              "read_write": [
+                "/sandbox",
+                "/tmp",
+                "/dev/null"
+              ]
+            },
+            "landlock": {
+              "compatibility": "hard_requirement"
+            },
+            "network_policies": {
+              "stopline": {
+                "binaries": [
+                  {
+                    "path": "/usr/local/bin/python3.12"
+                  }
+                ],
+                "endpoints": [
+                  {
+                    "enforcement": "enforce",
+                    "host": "172.17.0.1",
+                    "port": 19381,
+                    "protocol": "rest",
+                    "rules": [
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/intake"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/bulletins/SL-78"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/parts/AXL-V2/07G"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/floor"
+                        }
+                      },
+                      {
+                        "allow": {
+                          "method": "GET",
+                          "path": "/scans"
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "name": "stopline"
+              }
+            },
+            "version": 1
+          },
+          "policy_source": "sandbox",
+          "sandbox": "oc-2ub2fid72nxwnijp",
+          "scope": "sandbox",
+          "status": "effective",
+          "version": 5
+        }
+      },
+      {
+        "kind": "receipt",
+        "at": 1797763929.296,
+        "actor": "openclaw",
+        "seq": 10,
+        "method": "GET",
+        "path": "/floor",
+        "status": 200
+      }
+    ]
+  }
+]

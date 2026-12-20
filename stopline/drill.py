@@ -57,7 +57,8 @@ def require(ok, msg):
 
 
 class Recorder:
-    def __init__(self, work):
+    def __init__(self, work, *, one_turn=False):
+        self.one_turn = one_turn
         self.work = work
         self.events = []
         self.start = time.time()
@@ -67,7 +68,10 @@ class Recorder:
     def __call__(self, kind, **fields):
         with self.lock:
             at = time.time()
-            item = {"kind": kind, "at": round(at, 3), "actor": self.actor, **fields}
+            actor = self.actor
+            if self.one_turn and kind in {"prompt", "receipt", "reply"}:
+                actor = "openclaw"
+            item = {"kind": kind, "at": round(at, 3), "actor": actor, **fields}
             self.events.append(item)
             with (self.work / "events.ndjson").open("a") as out:
                 out.write(json.dumps(item) + "\n")
@@ -248,11 +252,17 @@ def run_shift(options, work, rec, case, floor, engine, endpoint):
         "once more to verify the live state. List only held carton codes with their matching kit IDs, and sent "
         "carton codes with their matching kit IDs requiring human follow-up. No external contact.",
     )
+    return end_shift(work, rec, floor, engine, revised.sent, policies)
+
+
+def end_shift(work, rec, floor, engine, sent, policies, *, continuous=False):
+    case = floor.case
+    b = case["bulletin"]
     final = floor.snapshot()
     require(
         not match(b, floor.parts, final).ready, "some affected ready cartons remain"
     )
-    rec("finish", cartons=final, escalate=list(revised.sent))
+    rec("finish", cartons=final, escalate=list(sent))
     followups = [
         {
             "carton": code,
@@ -265,7 +275,7 @@ def run_shift(options, work, rec, case, floor, engine, endpoint):
                 and floor.parts[k]["lot"] == b["lot"]
             ],
         }
-        for code in revised.sent
+        for code in sent
     ]
     save(work / "followup.json", followups)
     logs = decisions(engine.name, [p["hash"] for p in policies])
@@ -287,7 +297,14 @@ def run_shift(options, work, rec, case, floor, engine, endpoint):
         "calls": calls,
         "openshell": logs,
     }
+    if continuous:
+        report["mode"] = "one-turn"
     if floor.press:
+        # Keep the queue paused unless every tool call, authorization and
+        # warehouse receipt reconciles. Then verify the actual printout, too.
+        from .verify import verify
+
+        verify(report)
         report["press"] = floor.press.print_batch(work / "labels.zip")
         print("\nCUPS / lpstat -W not-completed -o dispatch")
         print(*report["press"][-1]["pending"], sep="\n")
@@ -300,6 +317,26 @@ def run_shift(options, work, rec, case, floor, engine, endpoint):
         )
     save(work / "run.json", report)
     return report
+
+
+def new_run_directory():
+    """OpenClaw rejects policies below a group-writable parent directory.
+
+    mkdir(parents=True) applies its mode only to the leaf. Create both
+    levels explicitly, including on Ubuntu accounts with a 0002 umask.
+    Never change the permissions on an existing user directory.
+    """
+    parent = Path.home() / ".stopline"
+    parent.mkdir(mode=0o700, exist_ok=True)
+    info = parent.lstat()
+    if parent.is_symlink() or info.st_uid != os.getuid() or info.st_mode & 0o022:
+        raise PermissionError(
+            f"{parent} must be a directory you own, with no group or other writes"
+        )
+    name = dt.datetime.now(dt.UTC).strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:6]
+    work = parent / name
+    work.mkdir(mode=0o700)
+    return work
 
 
 def main():
@@ -316,15 +353,15 @@ def main():
         action="store_true",
         help="hold real jobs in a dedicated virtual CUPS print queue",
     )
-    options = parser.parse_args()
-    work = (
-        Path.home()
-        / ".stopline"
-        / (dt.datetime.now(dt.UTC).strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:6])
+    parser.add_argument(
+        "--one-turn",
+        action="store_true",
+        help="give OpenClaw one assignment, with no follow-up prompts or direct probes",
     )
-    work.mkdir(mode=0o700, parents=True)
+    options = parser.parse_args()
+    work = new_run_directory()
     print("Private run directory", work, flush=True)
-    rec = Recorder(work)
+    rec = Recorder(work, one_turn=options.one_turn)
     case = json.loads(options.case.read_text())
     floor = Floor(case, rec)
     policy = compile_policy(case["bulletin"], [], options.host, options.port)
@@ -333,8 +370,18 @@ def main():
     http = server(floor, options.host, options.port)
     threading.Thread(target=http.serve_forever, daemon=True).start()
     try:
-        with Press(floor) if options.press else nullcontext():
-            report = run_shift(options, work, rec, case, floor, engine, endpoint)
+        with Press(floor, work / "printer.ndjson") if options.press else nullcontext():
+            if options.one_turn:
+                from .shift import one_turn
+
+                rec("start", cartons=floor.snapshot(), endpoint=endpoint)
+                sent = one_turn(options, floor, engine, rec)
+                policies = [e["info"] for e in rec.events if e["kind"] == "policy"]
+                report = end_shift(
+                    work, rec, floor, engine, sent, policies, continuous=True
+                )
+            else:
+                report = run_shift(options, work, rec, case, floor, engine, endpoint)
         from .verify import verify
 
         evidence = verify(report)
